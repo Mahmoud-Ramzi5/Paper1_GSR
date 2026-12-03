@@ -1,0 +1,12 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['ball', 'goalkeeper', 'player', 'referee']
+
+roboflow:
+  workspace: mohamad-ghassan
+  project: my-first-project-p64ib
+  version: 4
+  license: CC BY 4.0
