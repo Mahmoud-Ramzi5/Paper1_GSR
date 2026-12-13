@@ -54,12 +54,6 @@ of a recipe wrote one folder, `evidence/store/runs/<recipe>/<UTC time>/`:
 [`evidence/store/ledger.jsonl`](evidence/store/ledger.jsonl) lists the 100 runs in order, and each line contains the
 hash of the line before it. Changing a result, or deleting or inserting a run, breaks that chain.
 
-**Computer.** 91 runs were made on a laptop with an NVIDIA RTX 4080 Laptop GPU (12 GB) and an AMD Ryzen 9 7940HS,
-set to a low-power mode: the GPU was limited to 80 W (recorded in every run's `manifest.json`), although this laptop
-allows up to 125 W. Other laptops run the RTX 4080 Laptop GPU at up to 175 W; we did not test those. The other 9 runs,
-including the runtime of the full chain in the paper, were made on a laptop with an NVIDIA RTX 3050 Laptop GPU (4 GB)
-and an AMD Ryzen 7 5800H; see [RTX3050_RERUN.md](RTX3050_RERUN.md).
-
 **Find the run behind a number.** Look the number up in [EVIDENCE_MAP.md](EVIDENCE_MAP.md); it gives the run folder
 and the key in that run's `metrics.json`. Numbers computed from several runs (for example the 76.3% over four matches)
 name their formula in [the report](evidence/store/reports/paper1.md). Values quoted from other papers, with the exact
