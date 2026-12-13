@@ -1,0 +1,69 @@
+{
+  "clips": {
+    "F_20220220_1_1680_1710": {
+      "frames": 750,
+      "wall_time_s": 74,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1710_1740": {
+      "frames": 750,
+      "wall_time_s": 79,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1740_1770": {
+      "frames": 750,
+      "wall_time_s": 74,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1770_1800": {
+      "frames": 750,
+      "wall_time_s": 66,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1800_1830": {
+      "frames": 750,
+      "wall_time_s": 69,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1830_1860": {
+      "frames": 750,
+      "wall_time_s": 71,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1860_1890": {
+      "frames": 750,
+      "wall_time_s": 76,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1890_1920": {
+      "frames": 750,
+      "wall_time_s": 74,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1920_1950": {
+      "frames": 750,
+      "wall_time_s": 79,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "F_20220220_1_1950_1980": {
+      "frames": 750,
+      "wall_time_s": 74,
+      "warmup": 30,
+      "with_h": 0
+    }
+  },
+  "fps": 10.190217391304348,
+  "frames": 7500,
+  "imgsz": 4064,
+  "tier": "accurate",
+  "wall_time_s": 736
+}

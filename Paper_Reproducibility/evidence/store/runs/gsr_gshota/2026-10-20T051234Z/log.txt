@@ -1,0 +1,610 @@
+[evidence] run gsr_gshota/2026-10-20T051234Z  params={'split': 'test', 'limit': 3, 'trackeval_ref': '', 'tracker': ''}
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_soccernet_gs.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_gshota\trackers --TRACKERS_TO_EVAL matchlens --SPLIT_TO_EVAL test --USE_PARALLEL False --PRINT_CONFIG False --SEQ_INFO SNGS-116 SNGS-117 SNGS-118   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+Initializing the dataset class for the SoccerNet Game State Reconstruction task.
+IMPORTANT: The official evaluation metric for the task, i.e. the 'GS-HOTA' will appear under the 'HOTA' name in the evaluation script output.
+This happen because GS-HOTA mainly uses the same logic as the HOTA metric, the HOTA evaluation class is therefore not forked but re-used.
+The key practical difference between the GS-HOTA and the HOTA is actually the similarity metric used to match predictions with ground truth.Since this similarity score is computed outside the HOTA class (i.e. inside the SoccerNetGS dataset class), there was no need to fork it into a GS-HOTA class.
+Please refer to the official paper for more information.
+Using a sigma of 2.042694913268175 for the gaussian similarity metric, based on a distance tolerance of 5 meters.
+
+Identity Config:
+METRICS              : ['HOTA', 'Identity']          
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 3 sequence(s) for 1 class(es) on SoccerNetGS dataset using the following metrics: HOTA, Identity, Count
+
+
+Evaluating matchlens
+
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-116)                      0.3395 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0270 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(SNGS-116, matchlens)                                     0.3745 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-117)                      0.2180 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0230 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(SNGS-117, matchlens)                                     0.2446 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-118)                      0.2418 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0340 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(SNGS-118, matchlens)                                     0.2835 sec
+
+All sequences for matchlens finished in 0.90 seconds
+
+HOTA: matchlens-person             HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+SNGS-116                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-117                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-118                           0         0         0         0         0         0         0         100       0         0         100       0         
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-person         IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+SNGS-116                           0         0         0         0         10567     0         
+SNGS-117                           0         0         0         0         6847      0         
+SNGS-118                           0         0         0         0         9784      0         
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-person            Dets      GT_Dets   IDs       GT_IDs    
+SNGS-116                           0         10567     0         26        
+SNGS-117                           0         6847      0         29        
+SNGS-118                           0         9784      0         23        
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_cls_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_cls_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_cls_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_det_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_det_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_det_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+Timing analysis:
+SoccerNetGS.get_raw_seq_data                                           0.7993 sec
+SoccerNetGS.get_preprocessed_seq_data                                  0.0840 sec
+HOTA.eval_sequence                                                     0.0001 sec
+Identity.eval_sequence                                                 0.0000 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          0.9026 sec
+Evaluator.evaluate                                                     2.3681 sec
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_soccernet_gs.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_gshota\trackers --TRACKERS_TO_EVAL matchlens --SPLIT_TO_EVAL test --USE_PARALLEL False --PRINT_CONFIG False --SEQ_INFO SNGS-116 SNGS-117 SNGS-118 --USE_ROLES False --USE_TEAMS False --USE_JERSEY_NUMBERS False   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+Initializing the dataset class for the SoccerNet Game State Reconstruction task.
+IMPORTANT: The official evaluation metric for the task, i.e. the 'GS-HOTA' will appear under the 'HOTA' name in the evaluation script output.
+This happen because GS-HOTA mainly uses the same logic as the HOTA metric, the HOTA evaluation class is therefore not forked but re-used.
+The key practical difference between the GS-HOTA and the HOTA is actually the similarity metric used to match predictions with ground truth.Since this similarity score is computed outside the HOTA class (i.e. inside the SoccerNetGS dataset class), there was no need to fork it into a GS-HOTA class.
+Please refer to the official paper for more information.
+Using a sigma of 2.042694913268175 for the gaussian similarity metric, based on a distance tolerance of 5 meters.
+
+Identity Config:
+METRICS              : ['HOTA', 'Identity']          
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 3 sequence(s) for 1 class(es) on SoccerNetGS dataset using the following metrics: HOTA, Identity, Count
+
+
+Evaluating matchlens
+
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-116)                      0.3107 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0404 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(SNGS-116, matchlens)                                     0.3537 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-117)                      0.2113 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0200 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(SNGS-117, matchlens)                                     0.2331 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-118)                      0.2549 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0310 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(SNGS-118, matchlens)                                     0.2883 sec
+
+All sequences for matchlens finished in 0.88 seconds
+
+HOTA: matchlens-person             HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+SNGS-116                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-117                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-118                           0         0         0         0         0         0         0         100       0         0         100       0         
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-person         IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+SNGS-116                           0         0         0         0         10567     0         
+SNGS-117                           0         0         0         0         6847      0         
+SNGS-118                           0         0         0         0         9784      0         
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-person            Dets      GT_Dets   IDs       GT_IDs    
+SNGS-116                           0         10567     0         26        
+SNGS-117                           0         6847      0         29        
+SNGS-118                           0         9784      0         23        
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_cls_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_cls_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_cls_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_det_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_det_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_det_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+Timing analysis:
+SoccerNetGS.get_raw_seq_data                                           0.7769 sec
+SoccerNetGS.get_preprocessed_seq_data                                  0.0914 sec
+HOTA.eval_sequence                                                     0.0001 sec
+Identity.eval_sequence                                                 0.0000 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          0.8751 sec
+Evaluator.evaluate                                                     2.0906 sec
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_soccernet_gs.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_gshota\trackers --TRACKERS_TO_EVAL matchlens --SPLIT_TO_EVAL test --USE_PARALLEL False --PRINT_CONFIG False --SEQ_INFO SNGS-116 SNGS-117 SNGS-118 --USE_TEAMS False --USE_JERSEY_NUMBERS False   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+Initializing the dataset class for the SoccerNet Game State Reconstruction task.
+IMPORTANT: The official evaluation metric for the task, i.e. the 'GS-HOTA' will appear under the 'HOTA' name in the evaluation script output.
+This happen because GS-HOTA mainly uses the same logic as the HOTA metric, the HOTA evaluation class is therefore not forked but re-used.
+The key practical difference between the GS-HOTA and the HOTA is actually the similarity metric used to match predictions with ground truth.Since this similarity score is computed outside the HOTA class (i.e. inside the SoccerNetGS dataset class), there was no need to fork it into a GS-HOTA class.
+Please refer to the official paper for more information.
+Using a sigma of 2.042694913268175 for the gaussian similarity metric, based on a distance tolerance of 5 meters.
+
+Identity Config:
+METRICS              : ['HOTA', 'Identity']          
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 3 sequence(s) for 1 class(es) on SoccerNetGS dataset using the following metrics: HOTA, Identity, Count
+
+
+Evaluating matchlens
+
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-116)                      0.2921 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0220 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(SNGS-116, matchlens)                                     0.3188 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-117)                      0.1777 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0173 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(SNGS-117, matchlens)                                     0.1987 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-118)                      0.2543 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0244 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(SNGS-118, matchlens)                                     0.2848 sec
+
+All sequences for matchlens finished in 0.80 seconds
+
+HOTA: matchlens-person             HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+SNGS-116                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-117                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-118                           0         0         0         0         0         0         0         100       0         0         100       0         
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-person         IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+SNGS-116                           0         0         0         0         10567     0         
+SNGS-117                           0         0         0         0         6847      0         
+SNGS-118                           0         0         0         0         9784      0         
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-person            Dets      GT_Dets   IDs       GT_IDs    
+SNGS-116                           0         10567     0         26        
+SNGS-117                           0         6847      0         29        
+SNGS-118                           0         9784      0         23        
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_cls_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_cls_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_cls_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_det_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_det_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_det_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+Timing analysis:
+SoccerNetGS.get_raw_seq_data                                           0.7241 sec
+SoccerNetGS.get_preprocessed_seq_data                                  0.0637 sec
+HOTA.eval_sequence                                                     0.0001 sec
+Identity.eval_sequence                                                 0.0000 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          0.8024 sec
+Evaluator.evaluate                                                     1.9933 sec
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_soccernet_gs.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_gshota\trackers --TRACKERS_TO_EVAL matchlens --SPLIT_TO_EVAL test --USE_PARALLEL False --PRINT_CONFIG False --SEQ_INFO SNGS-116 SNGS-117 SNGS-118 --USE_ROLES False --USE_JERSEY_NUMBERS False   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+Initializing the dataset class for the SoccerNet Game State Reconstruction task.
+IMPORTANT: The official evaluation metric for the task, i.e. the 'GS-HOTA' will appear under the 'HOTA' name in the evaluation script output.
+This happen because GS-HOTA mainly uses the same logic as the HOTA metric, the HOTA evaluation class is therefore not forked but re-used.
+The key practical difference between the GS-HOTA and the HOTA is actually the similarity metric used to match predictions with ground truth.Since this similarity score is computed outside the HOTA class (i.e. inside the SoccerNetGS dataset class), there was no need to fork it into a GS-HOTA class.
+Please refer to the official paper for more information.
+Using a sigma of 2.042694913268175 for the gaussian similarity metric, based on a distance tolerance of 5 meters.
+
+Identity Config:
+METRICS              : ['HOTA', 'Identity']          
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 3 sequence(s) for 1 class(es) on SoccerNetGS dataset using the following metrics: HOTA, Identity, Count
+
+
+Evaluating matchlens
+
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-116)                      0.2712 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0219 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(SNGS-116, matchlens)                                     0.2990 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-117)                      0.2045 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0193 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(SNGS-117, matchlens)                                     0.2280 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-118)                      0.2540 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0366 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(SNGS-118, matchlens)                                     0.2972 sec
+
+All sequences for matchlens finished in 0.83 seconds
+
+HOTA: matchlens-person             HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+SNGS-116                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-117                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-118                           0         0         0         0         0         0         0         100       0         0         100       0         
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-person         IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+SNGS-116                           0         0         0         0         10567     0         
+SNGS-117                           0         0         0         0         6847      0         
+SNGS-118                           0         0         0         0         9784      0         
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-person            Dets      GT_Dets   IDs       GT_IDs    
+SNGS-116                           0         10567     0         26        
+SNGS-117                           0         6847      0         29        
+SNGS-118                           0         9784      0         23        
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_cls_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_cls_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_cls_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_det_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_det_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_det_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+Timing analysis:
+SoccerNetGS.get_raw_seq_data                                           0.7297 sec
+SoccerNetGS.get_preprocessed_seq_data                                  0.0779 sec
+HOTA.eval_sequence                                                     0.0001 sec
+Identity.eval_sequence                                                 0.0000 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          0.8242 sec
+Evaluator.evaluate                                                     2.1612 sec
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_soccernet_gs.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_gshota\trackers --TRACKERS_TO_EVAL matchlens --SPLIT_TO_EVAL test --USE_PARALLEL False --PRINT_CONFIG False --SEQ_INFO SNGS-116 SNGS-117 SNGS-118 --USE_ROLES False --USE_TEAMS False   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+Initializing the dataset class for the SoccerNet Game State Reconstruction task.
+IMPORTANT: The official evaluation metric for the task, i.e. the 'GS-HOTA' will appear under the 'HOTA' name in the evaluation script output.
+This happen because GS-HOTA mainly uses the same logic as the HOTA metric, the HOTA evaluation class is therefore not forked but re-used.
+The key practical difference between the GS-HOTA and the HOTA is actually the similarity metric used to match predictions with ground truth.Since this similarity score is computed outside the HOTA class (i.e. inside the SoccerNetGS dataset class), there was no need to fork it into a GS-HOTA class.
+Please refer to the official paper for more information.
+Using a sigma of 2.042694913268175 for the gaussian similarity metric, based on a distance tolerance of 5 meters.
+
+Identity Config:
+METRICS              : ['HOTA', 'Identity']          
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 3 sequence(s) for 1 class(es) on SoccerNetGS dataset using the following metrics: HOTA, Identity, Count
+
+
+Evaluating matchlens
+
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-116)                      0.2404 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0222 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(SNGS-116, matchlens)                                     0.2679 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-117)                      0.1696 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0273 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(SNGS-117, matchlens)                                     0.2010 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-118)                      0.2567 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0250 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(SNGS-118, matchlens)                                     0.2863 sec
+
+All sequences for matchlens finished in 0.76 seconds
+
+HOTA: matchlens-person             HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+SNGS-116                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-117                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-118                           0         0         0         0         0         0         0         100       0         0         100       0         
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-person         IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+SNGS-116                           0         0         0         0         10567     0         
+SNGS-117                           0         0         0         0         6847      0         
+SNGS-118                           0         0         0         0         9784      0         
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-person            Dets      GT_Dets   IDs       GT_IDs    
+SNGS-116                           0         10567     0         26        
+SNGS-117                           0         6847      0         29        
+SNGS-118                           0         9784      0         23        
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_cls_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_cls_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_cls_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_det_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_det_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_det_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+Timing analysis:
+SoccerNetGS.get_raw_seq_data                                           0.6667 sec
+SoccerNetGS.get_preprocessed_seq_data                                  0.0746 sec
+HOTA.eval_sequence                                                     0.0001 sec
+Identity.eval_sequence                                                 0.0000 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          0.7551 sec
+Evaluator.evaluate                                                     1.9334 sec
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_soccernet_gs.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_gshota\trackers --TRACKERS_TO_EVAL matchlens --SPLIT_TO_EVAL test --USE_PARALLEL False --PRINT_CONFIG False --SEQ_INFO SNGS-116 SNGS-117 SNGS-118 --USE_JERSEY_NUMBERS False   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+Initializing the dataset class for the SoccerNet Game State Reconstruction task.
+IMPORTANT: The official evaluation metric for the task, i.e. the 'GS-HOTA' will appear under the 'HOTA' name in the evaluation script output.
+This happen because GS-HOTA mainly uses the same logic as the HOTA metric, the HOTA evaluation class is therefore not forked but re-used.
+The key practical difference between the GS-HOTA and the HOTA is actually the similarity metric used to match predictions with ground truth.Since this similarity score is computed outside the HOTA class (i.e. inside the SoccerNetGS dataset class), there was no need to fork it into a GS-HOTA class.
+Please refer to the official paper for more information.
+Using a sigma of 2.042694913268175 for the gaussian similarity metric, based on a distance tolerance of 5 meters.
+
+Identity Config:
+METRICS              : ['HOTA', 'Identity']          
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 3 sequence(s) for 1 class(es) on SoccerNetGS dataset using the following metrics: HOTA, Identity, Count
+
+
+Evaluating matchlens
+
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-116)                      0.2592 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0297 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(SNGS-116, matchlens)                                     0.2940 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-117)                      0.2101 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0203 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(SNGS-117, matchlens)                                     0.2352 sec
+    SoccerNetGS.get_raw_seq_data(matchlens, SNGS-118)                      0.2536 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0294 sec
+    HOTA.eval_sequence()                                                   0.0000 sec
+    Identity.eval_sequence()                                               0.0000 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(SNGS-118, matchlens)                                     0.2882 sec
+
+All sequences for matchlens finished in 0.82 seconds
+
+HOTA: matchlens-person             HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+SNGS-116                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-117                           0         0         0         0         0         0         0         100       0         0         100       0         
+SNGS-118                           0         0         0         0         0         0         0         100       0         0         100       0         
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-person         IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+SNGS-116                           0         0         0         0         10567     0         
+SNGS-117                           0         0         0         0         6847      0         
+SNGS-118                           0         0         0         0         9784      0         
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-person            Dets      GT_Dets   IDs       GT_IDs    
+SNGS-116                           0         10567     0         26        
+SNGS-117                           0         6847      0         29        
+SNGS-118                           0         9784      0         23        
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_cls_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_cls_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_cls_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+HOTA: matchlens-cls_comb_det_av    HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           0         0         0         0         0         0         0         100       0         0         100       0         
+
+Identity: matchlens-cls_comb_det_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           0         0         0         0         27198     0         
+
+Count: matchlens-cls_comb_det_av   Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           0         27198     0         78        
+
+Timing analysis:
+SoccerNetGS.get_raw_seq_data                                           0.7230 sec
+SoccerNetGS.get_preprocessed_seq_data                                  0.0794 sec
+HOTA.eval_sequence                                                     0.0001 sec
+Identity.eval_sequence                                                 0.0000 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          0.8173 sec
+Evaluator.evaluate                                                     2.1269 sec
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_soccernet_gs.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_gshota\trackers --TRACKERS_TO_EVAL matchlens_image --SPLIT_TO_EVAL test --USE_PARALLEL False --PRINT_CONFIG False --SEQ_INFO SNGS-116 SNGS-117 SNGS-118 --EVAL_SPACE image --EVAL_SIMILARITY_METRIC iou --USE_ROLES False --USE_TEAMS False --USE_JERSEY_NUMBERS False --METRICS HOTA Identity CLEAR   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+Initializing the dataset class for the SoccerNet Game State Reconstruction task.
+IMPORTANT: The official evaluation metric for the task, i.e. the 'GS-HOTA' will appear under the 'HOTA' name in the evaluation script output.
+This happen because GS-HOTA mainly uses the same logic as the HOTA metric, the HOTA evaluation class is therefore not forked but re-used.
+The key practical difference between the GS-HOTA and the HOTA is actually the similarity metric used to match predictions with ground truth.Since this similarity score is computed outside the HOTA class (i.e. inside the SoccerNetGS dataset class), there was no need to fork it into a GS-HOTA class.
+Please refer to the official paper for more information.
+Using a sigma of 2.042694913268175 for the gaussian similarity metric, based on a distance tolerance of 5 meters.
+
+CLEAR Config:
+METRICS              : ['HOTA', 'Identity', 'CLEAR'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'Identity', 'CLEAR'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 3 sequence(s) for 1 class(es) on SoccerNetGS dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating matchlens_image
+
+    SoccerNetGS.get_raw_seq_data(matchlens_image, SNGS-116)                0.3759 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0455 sec
+    HOTA.eval_sequence()                                                   0.1767 sec
+    CLEAR.eval_sequence()                                                  0.0231 sec
+    Identity.eval_sequence()                                               0.0065 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(SNGS-116, matchlens_image)                               0.6306 sec
+    SoccerNetGS.get_raw_seq_data(matchlens_image, SNGS-117)                0.2884 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0319 sec
+    HOTA.eval_sequence()                                                   0.1744 sec
+    CLEAR.eval_sequence()                                                  0.0233 sec
+    Identity.eval_sequence()                                               0.0090 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(SNGS-117, matchlens_image)                               0.5309 sec
+    SoccerNetGS.get_raw_seq_data(matchlens_image, SNGS-118)                0.4223 sec
+    SoccerNetGS.get_preprocessed_seq_data(person)                          0.0455 sec
+    HOTA.eval_sequence()                                                   0.1586 sec
+    CLEAR.eval_sequence()                                                  0.0280 sec
+    Identity.eval_sequence()                                               0.0081 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(SNGS-118, matchlens_image)                               0.6684 sec
+
+All sequences for matchlens_image finished in 1.83 seconds
+
+HOTA: matchlens_image-person       HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+SNGS-116                           27.712    42.055    18.477    45.157    73.479    28.971    36.938    79.911    28.822    37.201    73.607    27.382    
+SNGS-117                           35.471    53.015    24.102    58.43     71.942    40.03     37.294    79.209    37.433    49.34     72.081    35.564    
+SNGS-118                           49.883    61.01     40.859    66.104    74.426    47.582    57.807    79.333    51.962    70.306    73.496    51.672    
+COMBINED                           38.944    51.659    29.524    56.034    73.463    39.878    46.004    79.483    40.658    54.065    73.153    39.55     
+
+CLEAR: matchlens_image-person      MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+SNGS-116                           49.286    76.806    49.986    55.721    90.668    15.385    84.615    0         36.361    5888      4679      606       74        4         22        0         222       
+SNGS-117                           61.56     76.074    62.933    72.075    88.743    24.138    65.517    10.345    44.315    4935      1912      626       94        7         19        3         232       
+SNGS-118                           74.775    76.299    75.715    82.267    92.624    56.522    34.783    8.6957    55.277    8049      1735      641       92        13        8         2         328       
+COMBINED                           61.545    76.398    62.501    69.387    90.971    30.769    62.821    6.4103    45.168    18872     8326      1873      260       24        49        5         782       
+
+Identity: matchlens_image-person   IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+SNGS-116                           37.618    30.368    49.415    3209      7358      3285      
+SNGS-117                           40.2      36.425    44.848    2494      4353      3067      
+SNGS-118                           65.476    61.815    69.597    6048      3736      2642      
+COMBINED                           49.021    43.205    56.645    11751     15447     8994      
+
+Count: matchlens_image-person      Dets      GT_Dets   IDs       GT_IDs    
+SNGS-116                           6494      10567     24        26        
+SNGS-117                           5561      6847      26        29        
+SNGS-118                           8690      9784      26        23        
+COMBINED                           20745     27198     76        78        
+
+HOTA: matchlens_image-cls_comb_cls_avHOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           38.944    51.659    29.524    56.034    73.463    39.878    46.004    79.483    40.658    54.065    73.153    39.55     
+
+CLEAR: matchlens_image-cls_comb_cls_avMOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+COMBINED                           61.545    76.398    62.501    69.387    90.971    30.769    62.821    6.4103    45.168    18872     8326      1873      260       24        49        5         782       
+
+Identity: matchlens_image-cls_comb_cls_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           49.021    43.205    56.645    11751     15447     8994      
+
+Count: matchlens_image-cls_comb_cls_avDets      GT_Dets   IDs       GT_IDs    
+COMBINED                           20745     27198     76        78        
+
+HOTA: matchlens_image-cls_comb_det_avHOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           38.944    51.659    29.524    56.034    73.463    39.878    46.004    79.483    40.658    54.065    73.153    39.55     
+
+CLEAR: matchlens_image-cls_comb_det_avMOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+COMBINED                           61.545    76.398    62.501    69.387    90.971    30.769    62.821    6.4103    45.168    18872     8326      1873      260       24        49        5         782       
+
+Identity: matchlens_image-cls_comb_det_avIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           49.021    43.205    56.645    11751     15447     8994      
+
+Count: matchlens_image-cls_comb_det_avDets      GT_Dets   IDs       GT_IDs    
+COMBINED                           20745     27198     76        78        
+
+Timing analysis:
+SoccerNetGS.get_raw_seq_data                                           1.0865 sec
+SoccerNetGS.get_preprocessed_seq_data                                  0.1230 sec
+HOTA.eval_sequence                                                     0.5097 sec
+CLEAR.eval_sequence                                                    0.0744 sec
+Identity.eval_sequence                                                 0.0235 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          1.8299 sec
+Evaluator.evaluate                                                     3.0509 sec

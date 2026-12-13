@@ -1,0 +1,422 @@
+# Numbers copied from OTHER people's papers.
+#
+# Every entry names the exact, immutable source (versioned arXiv PDF), the
+# table and row, the split, and a verbatim fragment. Each PDF was downloaded, its
+# SHA-256 recorded in published.lock.json, and the value checked to appear in that
+# PDF; store/reports/paper1.md shows the result per claim.
+#
+# Never compare a number here with one of ours unless split AND metric match —
+# `split` and `metric` are what the verifier prints next to every comparison.
+
+sources:
+  somers2024gsr:
+    title: "SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap"
+    authors: "V. Somers, V. Joos, A. Cioppa, S. Giancola, et al."
+    venue: "IEEE/CVF CVPR Workshops 2024"
+    arxiv: "2404.11335v1"
+    pdf: "https://arxiv.org/pdf/2404.11335v1"
+  sn2024results:
+    title: "SoccerNet 2024 Challenges Results"
+    authors: "A. Cioppa, S. Giancola, V. Somers, et al."
+    venue: "arXiv preprint"
+    arxiv: "2409.10587v1"
+    pdf: "https://arxiv.org/pdf/2409.10587v1"
+  golovkin2025:
+    title: "From Broadcast to Minimap: Achieving State-of-the-Art SoccerNet Game State Reconstruction"
+    authors: "V. Golovkin, N. Nemtsev, V. Shandyba, et al."
+    venue: "arXiv preprint"
+    arxiv: "2504.06357v1"
+    pdf: "https://arxiv.org/pdf/2504.06357v1"
+
+  kpsfr2022:
+    title: "Sports Field Registration via Keypoints-aware Label Condition"
+    authors: "Y.-J. Chu, J.-W. Su, K.-W. Hsiao, C.-Y. Lien, S.-H. Fan, M.-C. Hu, R.-R. Lee, C.-Y. Yao, H.-K. Chu"
+    venue: "IEEE/CVF CVPR Workshops 2022"
+    arxiv: "cvprw2022-chu"
+    pdf: "https://openaccess.thecvf.com/content/CVPR2022W/CVSports/papers/Chu_Sports_Field_Registration_via_Keypoints-Aware_Label_Condition_CVPRW_2022_paper.pdf"
+  pnlcalib2024:
+    title: "PnLCalib: Sports Field Registration via Points and Lines Optimization (extends No Bells, Just Whistles)"
+    authors: "M. Gutiérrez-Pérez, A. Agudo"
+    venue: "arXiv preprint"
+    arxiv: "2404.08401v3"
+    pdf: "https://arxiv.org/pdf/2404.08401v3"
+
+  teamtrack2024:
+    title: "TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos"
+    authors: "A. Scott, I. Uchida, N. Ding, R. Umemoto, R. Bunker, R. Kobayashi, T. Koyama, M. Onishi, Y. Kameda, K. Fujii"
+    venue: "IEEE/CVF CVPR Workshops 2024"
+    arxiv: "2404.13868v1"
+    pdf: "https://arxiv.org/pdf/2404.13868v1"
+  sn2023results:
+    title: "SoccerNet 2023 Challenges Results"
+    authors: "A. Cioppa, S. Giancola, V. Somers, et al."
+    venue: "Sports Engineering 27 (2024); arXiv preprint"
+    arxiv: "2309.06006v1"
+    pdf: "https://arxiv.org/pdf/2309.06006v1"
+  vidalcodina2022:
+    title: "Automatic Event Detection in Football Using Tracking Data"
+    authors: "F. Vidal-Codina, N. Evans, B. El Fakir, J. Billingham"
+    venue: "Sports Engineering 25 (2022); arXiv preprint"
+    arxiv: "2202.00804v3"
+    pdf: "https://arxiv.org/pdf/2202.00804v3"
+  crang2025:
+    title: "Concurrent validity of computer-vision artificial intelligence player tracking software using broadcast footage"
+    authors: "Z. L. Crang, R. D. Johnston, K. L. Mills, J. Billingham, S. Robertson, M. H. Cole, J. Weakley, A. Hewitt, G. M. Duthie"
+    venue: "arXiv preprint"
+    arxiv: "2508.19477v1"
+    pdf: "https://arxiv.org/pdf/2508.19477v1"
+  linke2020:
+    title: "Football-specific validity of TRACAB's optical video tracking systems"
+    authors: "D. Linke, D. Link, M. Lames"
+    venue: "PLoS ONE 15(3): e0230179 (2020)"
+    arxiv: "plosone-0230179"
+    pdf: "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0230179&type=printable"
+
+  soccertrack2022:
+    title: "SoccerTrack: A Dataset and Tracking Algorithm for Soccer With Fish-Eye and Drone Videos"
+    authors: "A. Scott, I. Uchida, M. Onishi, Y. Kameda, K. Fukui, K. Fujii"
+    venue: "IEEE/CVF CVPR Workshops 2022, pp. 3569-3579"
+    arxiv: "cvprw2022-scott"
+    pdf: "https://openaccess.thecvf.com/content/CVPR2022W/CVSports/papers/Scott_SoccerTrack_A_Dataset_and_Tracking_Algorithm_for_Soccer_With_Fish-Eye_CVPRW_2022_paper.pdf"
+
+values:
+  gsr_baseline.test.official:
+    source: somers2024gsr
+    value: "22.26"
+    metric: GS-HOTA
+    split: test
+    where: "Table 1, row Test / Pitch ✓ Role ✓ Team ✓ Jersey ✓; also Section 7.3"
+    quote: "22.26"
+  gsr_baseline.test.pitch_only:
+    source: somers2024gsr
+    value: "42.65"
+    metric: GS-HOTA (role, team, jersey disabled)
+    split: test
+    where: "Table 1, row Test / Pitch ✓ Role ✗ Team ✗ Jersey ✗"
+    quote: "42.65"
+  gsr_baseline.test.pitch_role:
+    source: somers2024gsr
+    value: "40.76"
+    metric: GS-HOTA (team, jersey disabled)
+    split: test
+    where: "Table 1, row Test / Pitch ✓ Role ✓ Team ✗ Jersey ✗"
+    quote: "40.76"
+  gsr_baseline.test.pitch_team:
+    source: somers2024gsr
+    value: "37.03"
+    metric: GS-HOTA (role, jersey disabled)
+    split: test
+    where: "Table 1, row Test / Pitch ✓ Role ✗ Team ✓ Jersey ✗"
+    quote: "37.03"
+  gsr_baseline.test.pitch_jersey:
+    source: somers2024gsr
+    value: "25.65"
+    metric: GS-HOTA (role, team disabled)
+    split: test
+    where: "Table 1, row Test / Pitch ✓ Role ✗ Team ✗ Jersey ✓"
+    quote: "25.65"
+  gsr_baseline.valid.official:
+    source: somers2024gsr
+    value: "18.05"
+    metric: GS-HOTA
+    split: valid
+    where: "Table 1, row Valid / all attributes"
+    quote: "18.05"
+  gsr_baseline.challenge.official:
+    source: somers2024gsr
+    value: "23.36"
+    metric: GS-HOTA
+    split: challenge
+    where: "Table 1, row Challenge / all attributes"
+    quote: "23.36"
+  gsr_baseline.fps:
+    source: somers2024gsr
+    value: "1.1"
+    metric: end-to-end throughput (FPS)
+    split: n/a
+    where: "Table 2, row Full Baseline"
+    quote: "1.1"
+  challenge2024.winner.official:
+    source: sn2024results
+    value: "63.81"
+    metric: GS-HOTA
+    split: challenge
+    where: "Table 4 (GSR leaderboard), row Constructor.tech (GSR-1)"
+    quote: "63.81"
+  challenge2024.winner.deta:
+    source: sn2024results
+    value: "49.52"
+    metric: GS-DetA
+    split: challenge
+    where: "Table 4, row Constructor.tech (GSR-1)"
+    quote: "49.52"
+  challenge2024.winner.assa:
+    source: sn2024results
+    value: "82.23"
+    metric: GS-AssA
+    split: challenge
+    where: "Table 4, row Constructor.tech (GSR-1)"
+    quote: "82.23"
+  challenge2024.baseline.official:
+    source: sn2024results
+    value: "23.36"
+    metric: GS-HOTA
+    split: challenge
+    where: "Table 4, row Baseline"
+    quote: "23.36"
+  wc14.homayounfar.iou_whole_mean:
+    source: kpsfr2022
+    value: "83"
+    metric: "IoU_whole mean (%)"
+    split: "WC14 test"
+    where: "KpSFR Table 1, row Homayounfar et al. [12] (as compiled by KpSFR)"
+    quote: "Homayounfar et al. [12]\n83\n"
+  wc14.chen_little.iou_whole_mean:
+    source: kpsfr2022
+    value: "89.4"
+    metric: "IoU_whole mean (%)"
+    split: "WC14 test"
+    where: "KpSFR Table 1, row Chen et al. [3] (Chen & Little, CVPRW 2019)"
+    quote: "Chen et al. [3]\n89.4\n93.8\n94.5\n96.1"
+  wc14.chen_little.iou_part_mean:
+    source: kpsfr2022
+    value: "94.5"
+    metric: "IoU_part mean (%)"
+    split: "WC14 test"
+    where: "KpSFR Table 1, row Chen et al. [3]"
+    quote: "Chen et al. [3]\n89.4\n93.8\n94.5\n96.1"
+  wc14.nie.iou_whole_mean:
+    source: kpsfr2022
+    value: "91.6"
+    metric: "IoU_whole mean (%)"
+    split: "WC14 test"
+    where: "KpSFR Table 1, row Nie et al. [16] - alignment"
+    quote: "Nie et al. [16] - alignment\n91.6\n93.4\n95.9\n97.1"
+  wc14.nie.iou_part_mean:
+    source: kpsfr2022
+    value: "95.9"
+    metric: "IoU_part mean (%)"
+    split: "WC14 test"
+    where: "KpSFR Table 1, row Nie et al. [16] - alignment"
+    quote: "Nie et al. [16] - alignment\n91.6\n93.4\n95.9\n97.1"
+  wc14.kpsfr.iou_whole_mean:
+    source: kpsfr2022
+    value: "91.2"
+    metric: "IoU_whole mean (%)"
+    split: "WC14 test"
+    where: "KpSFR Table 1, row Ours"
+    quote: "Ours\n91.2\n93.1\n96.0\n97.0"
+  wc14.kpsfr.iou_part_mean:
+    source: kpsfr2022
+    value: "96.0"
+    metric: "IoU_part mean (%)"
+    split: "WC14 test"
+    where: "KpSFR Table 1, row Ours"
+    quote: "Ours\n91.2\n93.1\n96.0\n97.0"
+  tswc.chen_little.iou_whole_mean:
+    source: kpsfr2022
+    value: "90.7"
+    metric: "IoU_whole mean (%)"
+    split: "TS-WorldCup test (fine-tuned)"
+    where: "KpSFR Table 2, row Chen et al. [3]*"
+    quote: "Chen et al. [3]∗\n90.7\n94.1"
+  tswc.nie.iou_whole_mean:
+    source: kpsfr2022
+    value: "92.5"
+    metric: "IoU_whole mean (%)"
+    split: "TS-WorldCup test (fine-tuned)"
+    where: "KpSFR Table 2, row Nie et al. [16]*"
+    quote: "Nie et al. [16]∗\n92.5\n94.2"
+  tswc.kpsfr.iou_whole_mean:
+    source: kpsfr2022
+    value: "94.8"
+    metric: "IoU_whole mean (%)"
+    split: "TS-WorldCup test (fine-tuned)"
+    where: "KpSFR Table 2, row Ours*"
+    quote: "Ours∗\n94.8\n95.4\n98.1\n98.2"
+  wc14.nbjw.iou_part_mean:
+    source: pnlcalib2024
+    value: "96.4"
+    metric: "IoU_part mean (%)"
+    split: "WC14 test"
+    where: "PnLCalib Table III, WC14-test row Ours SV (= NBJW)"
+    quote: "Ours∗†\nSV\n96.4\n97.9\n92.4\n94.8"
+  wc14.nbjw.iou_whole_mean:
+    source: pnlcalib2024
+    value: "92.4"
+    metric: "IoU_whole mean (%)"
+    split: "WC14 test"
+    where: "PnLCalib Table III, WC14-test row Ours SV (= NBJW)"
+    quote: "Ours∗†\nSV\n96.4\n97.9\n92.4\n94.8"
+  tswc.nbjw.iou_whole_mean:
+    source: pnlcalib2024
+    value: "94.6"
+    metric: "IoU_whole mean (%)"
+    split: "TS-WorldCup test (fine-tuned)"
+    where: "PnLCalib Table III, TSWC-test row Ours SV (= NBJW)"
+    quote: "Ours∗‡\nSV\n98.2\n98.4\n94.6\n95.8"
+
+  # ---- comparisons (tactical cameras, tracking, calibration, events, products)
+  teamtrack.soccer_side.bytetrack.hota:
+    source: teamtrack2024
+    value: "59.3"
+    metric: HOTA
+    split: "TeamTrack soccer side view (fish-eye, full pitch)"
+    where: "Table 5(a), row ByteTrack"
+    quote: "ByteTrack\n59.3\n64.4\n54.7\n86.4\n74.2"
+  teamtrack.soccer_side.bytetrack.idf1:
+    source: teamtrack2024
+    value: "74.2"
+    metric: IDF1
+    split: "TeamTrack soccer side view (fish-eye, full pitch)"
+    where: "Table 5(a), row ByteTrack"
+    quote: "ByteTrack\n59.3\n64.4\n54.7\n86.4\n74.2"
+  teamtrack.soccer_top.bytetrack.hota:
+    source: teamtrack2024
+    value: "53.7"
+    metric: HOTA
+    split: "TeamTrack soccer top view (drone)"
+    where: "Table 5(b), row ByteTrack"
+    quote: "ByteTrack\n53.7\n51.4\n56.5\n43.3\n69.2"
+  teamtrack.soccer_top.bytetrack.idf1:
+    source: teamtrack2024
+    value: "69.2"
+    metric: IDF1
+    split: "TeamTrack soccer top view (drone)"
+    where: "Table 5(b), row ByteTrack"
+    quote: "ByteTrack\n53.7\n51.4\n56.5\n43.3\n69.2"
+  teamtrack.soccer_side.det_map:
+    source: teamtrack2024
+    value: "52.7"
+    metric: "COCO mAP50:95 (fine-tuned YOLOv8)"
+    split: "TeamTrack soccer side view"
+    where: "Table 3, row Fine-tuned, Football SV"
+    quote: "Fine-tuned\n23.5\n52.7"
+  teamtrack.soccer_top.det_map:
+    source: teamtrack2024
+    value: "23.5"
+    metric: "COCO mAP50:95 (fine-tuned YOLOv8)"
+    split: "TeamTrack soccer top view"
+    where: "Table 3, row Fine-tuned, Football TV"
+    quote: "Fine-tuned\n23.5\n52.7"
+  sn2023.tracking.winner.hota:
+    source: sn2023results
+    value: "75.61"
+    metric: HOTA
+    split: "SoccerNet-Tracking challenge 2023"
+    where: "Table 6, row Kalisteo (T1)"
+    quote: "KalisteoT 1\n75.61"
+  sn2023.tracking.baseline.hota:
+    source: sn2023results
+    value: "42.38"
+    metric: HOTA
+    split: "SoccerNet-Tracking challenge 2023"
+    where: "Table 6, row Baseline"
+    quote: "Baseline*\n42.38"
+  sn2023.calibration.winner.completeness:
+    source: sn2023results
+    value: "75.59"
+    metric: "calibration completeness (%)"
+    split: "SoccerNet camera-calibration challenge 2023"
+    where: "Table 4, row Sportlight (C1)"
+    quote: "SportlightC1\n0.55\n73.22\n75.59"
+  sn2023.calibration.baseline.completeness:
+    source: sn2023results
+    value: "61.54"
+    metric: "calibration completeness (%)"
+    split: "SoccerNet camera-calibration challenge 2023"
+    where: "Table 4, row Baseline"
+    quote: "Baseline*\n0.08\n13.54\n61.54"
+  vidal.pass.precision_recall_floor:
+    source: vidalcodina2022
+    value: "90"
+    metric: "pass precision and recall (both above, %)"
+    split: "STS official tracking + events"
+    where: "Section 3.1"
+    quote: "supra 90% precision"
+  vidal.shot.precision:
+    source: vidalcodina2022
+    value: "78"
+    metric: "shot precision (%)"
+    split: "STS official tracking + events"
+    where: "Section 3.1"
+    quote: "(78 vs 53)"
+  vidal.shot.recall:
+    source: vidalcodina2022
+    value: "53"
+    metric: "shot recall (%)"
+    split: "STS official tracking + events"
+    where: "Section 3.1"
+    quote: "(78 vs 53)"
+  vidal.runtime.minutes:
+    source: vidalcodina2022
+    value: "three"
+    metric: "wall time per 90-min match (1 CPU)"
+    split: n/a
+    where: "Section 3"
+    quote: "was three minutes"
+  crang.position_rmse.min:
+    source: crang2025
+    value: "1.68"
+    metric: "position RMSE vs TRACAB Gen5 (m)"
+    split: "2022 FIFA World Cup match, three commercial AI providers"
+    where: "Abstract"
+    quote: "Position RMSE ranged from 1.68 to 16.39 m"
+  crang.position_rmse.max:
+    source: crang2025
+    value: "16.39"
+    metric: "position RMSE vs TRACAB Gen5 (m)"
+    split: "2022 FIFA World Cup match, three commercial AI providers"
+    where: "Abstract"
+    quote: "Position RMSE ranged from 1.68 to 16.39 m"
+  tracab.gen5.position_rmse:
+    source: linke2020
+    value: "0.08"
+    metric: "position RMSE vs VICON (m)"
+    split: "professional stadium, 20 players"
+    where: "Abstract"
+    quote: "accuracy (0.08 m RMSE) for position measurements than Gen4 (0.09 m RMSE)"
+  tracab.sampling_hz:
+    source: linke2020
+    value: "25"
+    metric: "sampling frequency (Hz)"
+    split: n/a
+    where: "Methods"
+    quote: "(25 Hz)"
+
+  # ---- tactical-camera systems (SoccerTrack, TeamTrack MOTA)
+  soccertrack.fisheye.position_rmse:
+    source: soccertrack2022
+    value: "2.76"
+    metric: "bias-corrected position RMSE vs drone (m), mean over 22 players"
+    split: "SoccerTrack, 8K fish-eye camera"
+    where: "Section 5.1"
+    quote: "(2.76 ± 2.86)"
+  soccertrack.gnss.position_rmse:
+    source: soccertrack2022
+    value: "2.77"
+    metric: "bias-corrected position RMSE vs drone (m), mean over 22 players"
+    split: "SoccerTrack, wearable GNSS (10 Hz)"
+    where: "Section 5.1"
+    quote: "in the GNSS (2.77"
+  soccertrack.fisheye.mota:
+    source: soccertrack2022
+    value: "14.2"
+    metric: "MOTA (%), mean over five 30-s test clips"
+    split: "SoccerTrack fish-eye test clips"
+    where: "Section 5.2"
+    quote: "a 14.2% MOTA score"
+  soccertrack.drone.mota:
+    source: soccertrack2022
+    value: "57.50"
+    metric: "MOTA (%), mean over five 30-s test clips"
+    split: "SoccerTrack drone test clips"
+    where: "Section 5.2"
+    quote: "a 57.50% MOTA score"
+  teamtrack.soccer_side.bytetrack.mota:
+    source: teamtrack2024
+    value: "86.4"
+    metric: MOTA (%)
+    split: "TeamTrack soccer side view (fish-eye, full pitch)"
+    where: "Table 5(a), row ByteTrack"
+    quote: "ByteTrack\n59.3\n64.4\n54.7\n86.4\n74.2"

@@ -1,0 +1,459 @@
+{
+  "sources": {
+    "crang2025": {
+      "arxiv": "2508.19477v1",
+      "fetched_utc": "2026-11-02T19:53:25.568238+00:00",
+      "sha256": "f18b4c1a638fb52b20ffb8e765420b465ed8681b9f791df3569ec0d23c93dc7b",
+      "url": "https://arxiv.org/pdf/2508.19477v1"
+    },
+    "golovkin2025": {
+      "arxiv": "2504.06357v1",
+      "fetched_utc": "2026-10-19T19:18:34.311413+00:00",
+      "sha256": "b5bc663c8e7216744aac889a599905a8bbc0902fb66ac43dd6eb0021595718ca",
+      "url": "https://arxiv.org/pdf/2504.06357v1"
+    },
+    "kpsfr2022": {
+      "arxiv": "cvprw2022-chu",
+      "fetched_utc": "2026-10-24T19:11:03.229736+00:00",
+      "sha256": "5bfcf24df1d2a4195d41cf19c44860000c55a33167afbe0134f5d233fa13d56a",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022W/CVSports/papers/Chu_Sports_Field_Registration_via_Keypoints-Aware_Label_Condition_CVPRW_2022_paper.pdf"
+    },
+    "linke2020": {
+      "arxiv": "plosone-0230179",
+      "fetched_utc": "2026-11-02T19:53:29.268119+00:00",
+      "sha256": "c22a7b1cd81315be8020a13bd83a1ec7e8dfb3d15d0f538354dfe93a51689ded",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0230179&type=printable"
+    },
+    "pnlcalib2024": {
+      "arxiv": "2404.08401v3",
+      "fetched_utc": "2026-10-24T19:14:54.478135+00:00",
+      "sha256": "4cfebac166fa1d38183d5cda1ecfcbcfbaaebdcc5f207c5f62b1747034a88eb3",
+      "url": "https://arxiv.org/pdf/2404.08401v3"
+    },
+    "sn2023results": {
+      "arxiv": "2309.06006v1",
+      "fetched_utc": "2026-11-02T19:53:22.144860+00:00",
+      "sha256": "0cbc029249db49adc679d02d2834dfaa046fbb7a732a0cb4c11e072adc2af738",
+      "url": "https://arxiv.org/pdf/2309.06006v1"
+    },
+    "sn2024results": {
+      "arxiv": "2409.10587v1",
+      "fetched_utc": "2026-10-19T19:18:30.832408+00:00",
+      "sha256": "954621b99df0f2a3b8a8cae84c9b12b0cddb1f1a3b188da96bfd6e6e7446c0dc",
+      "url": "https://arxiv.org/pdf/2409.10587v1"
+    },
+    "soccertrack2022": {
+      "arxiv": "cvprw2022-scott",
+      "fetched_utc": "2026-11-04T10:14:27.807811+00:00",
+      "sha256": "0c49877a2a8c29b4cc5b09e836676baf10ecf9bf5384cc8cbd3cc2340098f6dd",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022W/CVSports/papers/Scott_SoccerTrack_A_Dataset_and_Tracking_Algorithm_for_Soccer_With_Fish-Eye_CVPRW_2022_paper.pdf"
+    },
+    "somers2024gsr": {
+      "arxiv": "2404.11335v1",
+      "fetched_utc": "2026-10-19T19:18:29.358589+00:00",
+      "sha256": "d385e95083f73adeaa70db812922507a979b29de6fc91a7c57b445a7839757c8",
+      "url": "https://arxiv.org/pdf/2404.11335v1"
+    },
+    "teamtrack2024": {
+      "arxiv": "2404.13868v1",
+      "fetched_utc": "2026-11-02T19:53:20.663121+00:00",
+      "sha256": "4eb76216db624a7afe27789a93446a9379f60bd858a3054d0a2b8747b6e2b4c8",
+      "url": "https://arxiv.org/pdf/2404.13868v1"
+    },
+    "vidalcodina2022": {
+      "arxiv": "2202.00804v3",
+      "fetched_utc": "2026-11-02T19:53:24.066478+00:00",
+      "sha256": "75a149596622116aa94a0732bcf5712d4cedea48f0790afecd9f09d155af054d",
+      "url": "https://arxiv.org/pdf/2202.00804v3"
+    }
+  },
+  "values": {
+    "challenge2024.baseline.official": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "sn2024results",
+      "value": "23.36",
+      "verified": true
+    },
+    "challenge2024.winner.assa": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "sn2024results",
+      "value": "82.23",
+      "verified": true
+    },
+    "challenge2024.winner.deta": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "sn2024results",
+      "value": "49.52",
+      "verified": true
+    },
+    "challenge2024.winner.official": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "sn2024results",
+      "value": "63.81",
+      "verified": true
+    },
+    "crang.position_rmse.max": {
+      "found_on_pages": [
+        2
+      ],
+      "source": "crang2025",
+      "value": "16.39",
+      "verified": true
+    },
+    "crang.position_rmse.min": {
+      "found_on_pages": [
+        2
+      ],
+      "source": "crang2025",
+      "value": "1.68",
+      "verified": true
+    },
+    "gsr_baseline.challenge.official": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "somers2024gsr",
+      "value": "23.36",
+      "verified": true
+    },
+    "gsr_baseline.fps": {
+      "found_on_pages": [
+        8,
+        13,
+        16
+      ],
+      "source": "somers2024gsr",
+      "value": "1.1",
+      "verified": true
+    },
+    "gsr_baseline.test.official": {
+      "found_on_pages": [
+        7,
+        8
+      ],
+      "source": "somers2024gsr",
+      "value": "22.26",
+      "verified": true
+    },
+    "gsr_baseline.test.pitch_jersey": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "somers2024gsr",
+      "value": "25.65",
+      "verified": true
+    },
+    "gsr_baseline.test.pitch_only": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "somers2024gsr",
+      "value": "42.65",
+      "verified": true
+    },
+    "gsr_baseline.test.pitch_role": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "somers2024gsr",
+      "value": "40.76",
+      "verified": true
+    },
+    "gsr_baseline.test.pitch_team": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "somers2024gsr",
+      "value": "37.03",
+      "verified": true
+    },
+    "gsr_baseline.valid.official": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "somers2024gsr",
+      "value": "18.05",
+      "verified": true
+    },
+    "sn2023.calibration.baseline.completeness": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "sn2023results",
+      "value": "61.54",
+      "verified": true
+    },
+    "sn2023.calibration.winner.completeness": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "sn2023results",
+      "value": "75.59",
+      "verified": true
+    },
+    "sn2023.tracking.baseline.hota": {
+      "found_on_pages": [
+        9
+      ],
+      "source": "sn2023results",
+      "value": "42.38",
+      "verified": true
+    },
+    "sn2023.tracking.winner.hota": {
+      "found_on_pages": [
+        9
+      ],
+      "source": "sn2023results",
+      "value": "75.61",
+      "verified": true
+    },
+    "soccertrack.drone.mota": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "soccertrack2022",
+      "value": "57.50",
+      "verified": true
+    },
+    "soccertrack.fisheye.mota": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "soccertrack2022",
+      "value": "14.2",
+      "verified": true
+    },
+    "soccertrack.fisheye.position_rmse": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "soccertrack2022",
+      "value": "2.76",
+      "verified": true
+    },
+    "soccertrack.gnss.position_rmse": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "soccertrack2022",
+      "value": "2.77",
+      "verified": true
+    },
+    "teamtrack.soccer_side.bytetrack.hota": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "teamtrack2024",
+      "value": "59.3",
+      "verified": true
+    },
+    "teamtrack.soccer_side.bytetrack.idf1": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "teamtrack2024",
+      "value": "74.2",
+      "verified": true
+    },
+    "teamtrack.soccer_side.bytetrack.mota": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "teamtrack2024",
+      "value": "86.4",
+      "verified": true
+    },
+    "teamtrack.soccer_side.det_map": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "teamtrack2024",
+      "value": "52.7",
+      "verified": true
+    },
+    "teamtrack.soccer_top.bytetrack.hota": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "teamtrack2024",
+      "value": "53.7",
+      "verified": true
+    },
+    "teamtrack.soccer_top.bytetrack.idf1": {
+      "found_on_pages": [
+        8
+      ],
+      "source": "teamtrack2024",
+      "value": "69.2",
+      "verified": true
+    },
+    "teamtrack.soccer_top.det_map": {
+      "found_on_pages": [
+        7
+      ],
+      "source": "teamtrack2024",
+      "value": "23.5",
+      "verified": true
+    },
+    "tracab.gen5.position_rmse": {
+      "found_on_pages": [
+        1
+      ],
+      "source": "linke2020",
+      "value": "0.08",
+      "verified": true
+    },
+    "tracab.sampling_hz": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "linke2020",
+      "value": "25",
+      "verified": true
+    },
+    "tswc.chen_little.iou_whole_mean": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "kpsfr2022",
+      "value": "90.7",
+      "verified": true
+    },
+    "tswc.kpsfr.iou_whole_mean": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "kpsfr2022",
+      "value": "94.8",
+      "verified": true
+    },
+    "tswc.nbjw.iou_whole_mean": {
+      "found_on_pages": [
+        12
+      ],
+      "source": "pnlcalib2024",
+      "value": "94.6",
+      "verified": true
+    },
+    "tswc.nie.iou_whole_mean": {
+      "found_on_pages": [
+        6
+      ],
+      "source": "kpsfr2022",
+      "value": "92.5",
+      "verified": true
+    },
+    "vidal.pass.precision_recall_floor": {
+      "found_on_pages": [
+        12
+      ],
+      "source": "vidalcodina2022",
+      "value": "90",
+      "verified": true
+    },
+    "vidal.runtime.minutes": {
+      "found_on_pages": [
+        12
+      ],
+      "source": "vidalcodina2022",
+      "value": "three",
+      "verified": true
+    },
+    "vidal.shot.precision": {
+      "found_on_pages": [
+        12
+      ],
+      "source": "vidalcodina2022",
+      "value": "78",
+      "verified": true
+    },
+    "vidal.shot.recall": {
+      "found_on_pages": [
+        12
+      ],
+      "source": "vidalcodina2022",
+      "value": "53",
+      "verified": true
+    },
+    "wc14.chen_little.iou_part_mean": {
+      "found_on_pages": [
+        5
+      ],
+      "source": "kpsfr2022",
+      "value": "94.5",
+      "verified": true
+    },
+    "wc14.chen_little.iou_whole_mean": {
+      "found_on_pages": [
+        5
+      ],
+      "source": "kpsfr2022",
+      "value": "89.4",
+      "verified": true
+    },
+    "wc14.homayounfar.iou_whole_mean": {
+      "found_on_pages": [
+        5
+      ],
+      "source": "kpsfr2022",
+      "value": "83",
+      "verified": true
+    },
+    "wc14.kpsfr.iou_part_mean": {
+      "found_on_pages": [
+        5
+      ],
+      "source": "kpsfr2022",
+      "value": "96.0",
+      "verified": true
+    },
+    "wc14.kpsfr.iou_whole_mean": {
+      "found_on_pages": [
+        5
+      ],
+      "source": "kpsfr2022",
+      "value": "91.2",
+      "verified": true
+    },
+    "wc14.nbjw.iou_part_mean": {
+      "found_on_pages": [
+        12
+      ],
+      "source": "pnlcalib2024",
+      "value": "96.4",
+      "verified": true
+    },
+    "wc14.nbjw.iou_whole_mean": {
+      "found_on_pages": [
+        12
+      ],
+      "source": "pnlcalib2024",
+      "value": "92.4",
+      "verified": true
+    },
+    "wc14.nie.iou_part_mean": {
+      "found_on_pages": [
+        5
+      ],
+      "source": "kpsfr2022",
+      "value": "95.9",
+      "verified": true
+    },
+    "wc14.nie.iou_whole_mean": {
+      "found_on_pages": [
+        5
+      ],
+      "source": "kpsfr2022",
+      "value": "91.6",
+      "verified": true
+    }
+  }
+}

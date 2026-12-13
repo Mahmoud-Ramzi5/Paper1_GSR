@@ -1,0 +1,130 @@
+{
+  "command_line": [
+    "C:\\Python3.12.7\\python.exe",
+    "D:\\Projects\\University\\footballtactics\\backend\\evidence\\__main__.py",
+    "run",
+    "code_facts"
+  ],
+  "environment": {
+    "cpu": "AMD Ryzen 9 7940HS w/ Radeon 780M Graphics",
+    "cpu_logical_cores": 16,
+    "git": {
+      "branch": "clean_merge",
+      "commit": "ea5b40f7dc34f28e6e9a3ea14125e35b0da5b159",
+      "diff_sha256": "2eb7c0e93d8e635f0e280936c9a295fd0c7d1260e2db0947a870e295676ef9e2",
+      "dirty": true,
+      "dirty_files": [
+        "M .gitignore",
+        " M Makefile",
+        "?? backend/evidence/",
+        "?? backend/tests/test_evidence.py"
+      ],
+      "untracked_files": [
+        "backend/evidence/__init__.py",
+        "backend/evidence/__main__.py",
+        "backend/evidence/bench_engine.py",
+        "backend/evidence/claims.py",
+        "backend/evidence/cli.py",
+        "backend/evidence/environment.py",
+        "backend/evidence/external.py",
+        "backend/evidence/external/published.lock.json",
+        "backend/evidence/external/published.yaml",
+        "backend/evidence/gshota_export.py",
+        "backend/evidence/recipes/__init__.py",
+        "backend/evidence/recipes/code_facts.py",
+        "backend/evidence/recipes/gsr_data.py",
+        "backend/evidence/recipes/gsr_gshota.py",
+        "backend/evidence/recipes/gsr_perception.py",
+        "backend/evidence/recipes/metrica_events.py",
+        "backend/evidence/recipes/runtime.py",
+        "backend/evidence/recipes/xg_artifact.py",
+        "backend/evidence/store.py",
+        "backend/evidence/store/ledger.jsonl",
+        "backend/evidence/store/runs/code_facts/2026-10-19T192250Z/log.txt",
+        "backend/evidence/store/runs/gsr_data/2026-10-19T191912Z/log.txt",
+        "backend/evidence/store/runs/metrica_events/2026-10-19T191848Z/log.txt",
+        "backend/evidence/store/runs/metrica_events/2026-10-19T191848Z/outputs/events_metrica.json",
+        "backend/evidence/store/runs/xg_artifact/2026-10-19T191840Z/SHA256SUMS",
+        "backend/evidence/store/runs/xg_artifact/2026-10-19T191840Z/log.txt",
+        "backend/evidence/store/runs/xg_artifact/2026-10-19T191840Z/manifest.json",
+        "backend/evidence/store/runs/xg_artifact/2026-10-19T191840Z/metrics.json",
+        "backend/evidence/store/runs/xg_artifact/2026-10-19T191840Z/packages.txt",
+        "backend/evidence/store/runs/xg_artifact/2026-10-19T191912Z/log.txt",
+        "backend/tests/test_evidence.py"
+      ]
+    },
+    "gpus": [
+      {
+        "default_power_limit": "80.00 W",
+        "driver": "617.42",
+        "max_sm_clock": "3105 MHz",
+        "memory": "12282 MiB",
+        "name": "NVIDIA GeForce RTX 4080 Laptop GPU"
+      }
+    ],
+    "packages": {
+      "PyYAML": "6.0.3",
+      "SoccerNet": null,
+      "boxmot": "22.0.0",
+      "kloppy": null,
+      "numpy": "2.4.6",
+      "onnxruntime": null,
+      "opencv-python": "4.14.0.94",
+      "pandas": "2.3.3",
+      "pyarrow": "26.0.0",
+      "scipy": "1.18.0",
+      "supervision": "0.27.0",
+      "tensorrt": "10.16.1.11",
+      "torch": "2.13.0+cu130",
+      "ultralytics": "8.4.116"
+    },
+    "packages_fingerprint": "37a3c392def0367a03ac2c66bf91c4005cde240a4829ccf4f65c8b0d8e45ce08",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "python_executable": "C:\\Python3.12.7\\python.exe",
+    "torch": {
+      "cuda": "13.0",
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "version": "2.13.0+cu130"
+    }
+  },
+  "error": null,
+  "finished_utc": "2026-10-19T19:22:57.247477+00:00",
+  "inputs": {
+    "analytics/geometry.py": {
+      "bytes": 7161,
+      "path": "D:\\Projects\\University\\footballtactics\\backend\\analytics\\geometry.py",
+      "sha256": "d366163ac127126942147d63bc40a00034d59d4c7a0828f6dd373aa7bb028825"
+    },
+    "core/engine/__init__.py": {
+      "bytes": 16460,
+      "path": "D:\\Projects\\University\\footballtactics\\backend\\core\\engine\\__init__.py",
+      "sha256": "1d5f5e2abf2070ffef80bba0b16b2fb3182369691fe672d12b5563154585c6de"
+    },
+    "weights:models/main": {
+      "bytes": 126580061,
+      "files": 3,
+      "path": "D:\\Projects\\University\\footballtactics\\backend\\models\\main",
+      "patterns": [
+        ".pt"
+      ],
+      "sha256": "cc574aa4cba7630bc367a08a3bf7663d22e63950e2844b6f001b6ea3748fbfca"
+    },
+    "weights:models/pitch": {
+      "bytes": 25927178,
+      "files": 2,
+      "path": "D:\\Projects\\University\\footballtactics\\backend\\models\\pitch",
+      "patterns": [
+        ".pt"
+      ],
+      "sha256": "91aa4d8c99739d34eb91107680f20bd1922433220d614e8dcf7851fc7e32da51"
+    }
+  },
+  "notes": [],
+  "params": {},
+  "recipe": "code_facts",
+  "run_id": "2026-10-19T192250Z",
+  "started_utc": "2026-10-19T19:22:50.547520+00:00",
+  "status": "ok"
+}

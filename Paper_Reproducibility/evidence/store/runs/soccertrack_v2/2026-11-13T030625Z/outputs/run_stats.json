@@ -1,0 +1,69 @@
+{
+  "clips": {
+    "117092": {
+      "frames": 150,
+      "wall_time_s": 21,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "117093": {
+      "frames": 150,
+      "wall_time_s": 13,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118575": {
+      "frames": 150,
+      "wall_time_s": 9,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118576": {
+      "frames": 150,
+      "wall_time_s": 12,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118577": {
+      "frames": 150,
+      "wall_time_s": 9,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118578": {
+      "frames": 150,
+      "wall_time_s": 10,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "128057": {
+      "frames": 150,
+      "wall_time_s": 13,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "128058": {
+      "frames": 150,
+      "wall_time_s": 10,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "132831": {
+      "frames": 150,
+      "wall_time_s": 16,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "132877": {
+      "frames": 150,
+      "wall_time_s": 10,
+      "warmup": 30,
+      "with_h": 0
+    }
+  },
+  "fps": 12.195121951219512,
+  "frames": 1500,
+  "imgsz": 2560,
+  "tier": "accurate",
+  "wall_time_s": 123
+}

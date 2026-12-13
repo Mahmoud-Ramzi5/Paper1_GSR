@@ -1,0 +1,22 @@
+{
+  "runtime.cpu": "AMD Ryzen 9 7940HS w/ Radeon 780M Graphics",
+  "runtime.detector.accurate.imgsz": 1280,
+  "runtime.detector.accurate.ms": 13.94,
+  "runtime.detector.fast.imgsz": 640,
+  "runtime.detector.fast.ms": 5.26,
+  "runtime.detector.stable.imgsz": 960,
+  "runtime.detector.stable.ms": 9.91,
+  "runtime.engine.stats.frames_measured": 650,
+  "runtime.engine.stats.instant_fps_median": 51.95,
+  "runtime.engine.stats.instant_fps_p10": 37.2,
+  "runtime.engine.stats.instant_fps_p90": 67.8,
+  "runtime.engine.stats.ms_per_frame": 21.24148002037635,
+  "runtime.engine.stats.seconds_measured": 13.806962013244629,
+  "runtime.engine.stats.throughput_fps": 47.07769887224093,
+  "runtime.gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "runtime.parity.engine_detections": 1504,
+  "runtime.parity.matched": 1503,
+  "runtime.parity.precision": 0.999,
+  "runtime.parity.pytorch_detections": 1504,
+  "runtime.parity.recall": 0.999
+}

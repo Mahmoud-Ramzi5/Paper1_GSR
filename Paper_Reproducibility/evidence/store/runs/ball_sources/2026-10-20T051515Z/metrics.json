@@ -1,0 +1,15 @@
+{
+  "ball.final.detected": 39,
+  "ball.final.missing": 80,
+  "ball.final.predicted": 31,
+  "ball.frames": 150,
+  "ball.global_conf10": 39,
+  "ball.global_conf20": 39,
+  "ball.measured": 39,
+  "ball.rescue": 0,
+  "ball.source.global": 39,
+  "ball.status.global": 39,
+  "ball.status.interpolated": 21,
+  "ball.status.kalman": 10,
+  "ball.status.lost": 80
+}

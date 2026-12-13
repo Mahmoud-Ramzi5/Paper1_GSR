@@ -1,0 +1,3632 @@
+# Every number the paper prints that is linked to evidence. `text` is a few words around the number.
+# Checked with the authors' evidence tool (available on request); the result is store/reports/paper1.md.
+paper: 1
+title: A Layered Methodology for Football Game-State Reconstruction and Analysis from a Single Tactical Camera
+claims:
+- id: h.xg.dataset
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: xg_artifact
+    run_id: 2026-10-19T215032Z
+    metric: xg.dataset.shots
+    params:
+      retrain: true
+- id: h.rt.detect
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.detect.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: h.rt.track
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.track.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: h.rt.teams
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.teams.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: h.rt.events
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.events.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: h.rt.pitch
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.pitch.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: h.rt.map
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.map.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: h.rt.draw
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.draw.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: h.poss.1.ours_acc
+  where: (helper)
+  helper: true
+  printed: '75.476877'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.metrica_Sample_Game_1.possession.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.1.base_acc
+  where: (helper)
+  helper: true
+  printed: '42.732715'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    metric: posb.metrica_Sample_Game_1.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.1.frames
+  where: (helper)
+  helper: true
+  printed: '145006'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.metrica_Sample_Game_1.frames
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.1.ours_share
+  where: (helper)
+  helper: true
+  printed: '3.56'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    metric: suite.metrica_Sample_Game_1.possession.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.1.base_share
+  where: (helper)
+  helper: true
+  printed: '1.73'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.metrica_Sample_Game_1.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.1.dead_f1
+  where: (helper)
+  helper: true
+  printed: '92.9'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.metrica_Sample_Game_1.possession.per_state.dead.f1
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.2.ours_acc
+  where: (helper)
+  helper: true
+  printed: '78.236136'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.metrica_Sample_Game_2.possession.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.2.base_acc
+  where: (helper)
+  helper: true
+  printed: '43.565984'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    metric: posb.metrica_Sample_Game_2.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.2.frames
+  where: (helper)
+  helper: true
+  printed: '141156'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.metrica_Sample_Game_2.frames
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.2.ours_share
+  where: (helper)
+  helper: true
+  printed: '0.73'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    metric: suite.metrica_Sample_Game_2.possession.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.2.base_share
+  where: (helper)
+  helper: true
+  printed: '0.23'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.metrica_Sample_Game_2.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.2.dead_f1
+  where: (helper)
+  helper: true
+  printed: '96.5'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.metrica_Sample_Game_2.possession.per_state.dead.f1
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.3.ours_acc
+  where: (helper)
+  helper: true
+  printed: '74.686459'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.metrica_Sample_Game_3.possession.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.3.base_acc
+  where: (helper)
+  helper: true
+  printed: '50.211114'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    metric: posb.metrica_Sample_Game_3.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.3.frames
+  where: (helper)
+  helper: true
+  printed: '143761'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.metrica_Sample_Game_3.frames
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.3.ours_share
+  where: (helper)
+  helper: true
+  printed: '1.68'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    metric: suite.metrica_Sample_Game_3.possession.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.3.base_share
+  where: (helper)
+  helper: true
+  printed: '1.92'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.metrica_Sample_Game_3.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.3.dead_f1
+  where: (helper)
+  helper: true
+  printed: '95.9'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.metrica_Sample_Game_3.possession.per_state.dead.f1
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.J03WMX.ours_acc
+  where: (helper)
+  helper: true
+  printed: '76.808457'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.sportec_Sportec_J03WMX.possession.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.J03WMX.base_acc
+  where: (helper)
+  helper: true
+  printed: '40.898970'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    metric: posb.sportec_Sportec_J03WMX.frame_accuracy
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.J03WMX.frames
+  where: (helper)
+  helper: true
+  printed: '145967'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.sportec_Sportec_J03WMX.frames
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.J03WMX.ours_share
+  where: (helper)
+  helper: true
+  printed: '0.36'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    metric: suite.sportec_Sportec_J03WMX.possession.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.J03WMX.base_share
+  where: (helper)
+  helper: true
+  printed: '4.25'
+  source:
+    recipe: possession_baseline
+    run_id: 2026-11-18T215835Z
+    metric: posb.sportec_Sportec_J03WMX.share_error_pp
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.poss.J03WMX.dead_f1
+  where: (helper)
+  helper: true
+  printed: '97.1'
+  source:
+    recipe: metrica_events
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    metric: suite.sportec_Sportec_J03WMX.possession.per_state.dead.f1
+    params:
+      games: 1,2,3
+      sportec: true
+- id: h.reg.frames.c1
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-10-20T050456Z
+    metric: hdrift.propagate.post_warmup
+    params:
+      clip: demo
+      frames: 3000
+      start_frame: 0
+- id: h.reg.att.c1
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-10-20T050456Z
+    metric: hdrift.propagate.homography.fit_quality.attempts
+    params:
+      clip: demo
+      frames: 3000
+      start_frame: 0
+- id: h.reg.few.c1
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-10-20T050456Z
+    metric: hdrift.propagate.homography.fit_quality.too_few_points
+    params:
+      clip: demo
+      frames: 3000
+      start_frame: 0
+- id: h.reg.fail.c1
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-10-20T050456Z
+    metric: hdrift.propagate.homography.fit_quality.solver_failed
+    params:
+      clip: demo
+      frames: 3000
+      start_frame: 0
+- id: h.reg.fresh.c1
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-10-20T050456Z
+    metric: hdrift.propagate.homography.fresh_rate
+    params:
+      clip: demo
+      frames: 3000
+      start_frame: 0
+- id: h.reg.avail.c1
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-10-20T050456Z
+    metric: hdrift.propagate.homography.available_rate
+    params:
+      clip: demo
+      frames: 3000
+      start_frame: 0
+- id: h.reg.frames.c2
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T153937Z
+    metric: hdrift.propagate.post_warmup
+    params:
+      clip: tactical_08fd33_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/08fd33_0.mp4
+- id: h.reg.att.c2
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T153937Z
+    metric: hdrift.propagate.homography.fit_quality.attempts
+    params:
+      clip: tactical_08fd33_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/08fd33_0.mp4
+- id: h.reg.few.c2
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T153937Z
+    metric: hdrift.propagate.homography.fit_quality.too_few_points
+    params:
+      clip: tactical_08fd33_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/08fd33_0.mp4
+- id: h.reg.fail.c2
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T153937Z
+    metric: hdrift.propagate.homography.fit_quality.solver_failed
+    params:
+      clip: tactical_08fd33_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/08fd33_0.mp4
+- id: h.reg.fresh.c2
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T153937Z
+    metric: hdrift.propagate.homography.fresh_rate
+    params:
+      clip: tactical_08fd33_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/08fd33_0.mp4
+- id: h.reg.avail.c2
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T153937Z
+    metric: hdrift.propagate.homography.available_rate
+    params:
+      clip: tactical_08fd33_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/08fd33_0.mp4
+- id: h.reg.frames.c3
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154038Z
+    metric: hdrift.propagate.post_warmup
+    params:
+      clip: tactical_0bfacc_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/0bfacc_0.mp4
+- id: h.reg.att.c3
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154038Z
+    metric: hdrift.propagate.homography.fit_quality.attempts
+    params:
+      clip: tactical_0bfacc_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/0bfacc_0.mp4
+- id: h.reg.few.c3
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154038Z
+    metric: hdrift.propagate.homography.fit_quality.too_few_points
+    params:
+      clip: tactical_0bfacc_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/0bfacc_0.mp4
+- id: h.reg.fail.c3
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154038Z
+    metric: hdrift.propagate.homography.fit_quality.solver_failed
+    params:
+      clip: tactical_0bfacc_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/0bfacc_0.mp4
+- id: h.reg.fresh.c3
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154038Z
+    metric: hdrift.propagate.homography.fresh_rate
+    params:
+      clip: tactical_0bfacc_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/0bfacc_0.mp4
+- id: h.reg.avail.c3
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154038Z
+    metric: hdrift.propagate.homography.available_rate
+    params:
+      clip: tactical_0bfacc_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/0bfacc_0.mp4
+- id: h.reg.frames.c4
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154133Z
+    metric: hdrift.propagate.post_warmup
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: h.reg.att.c4
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154133Z
+    metric: hdrift.propagate.homography.fit_quality.attempts
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: h.reg.few.c4
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154133Z
+    metric: hdrift.propagate.homography.fit_quality.too_few_points
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: h.reg.fail.c4
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154133Z
+    metric: hdrift.propagate.homography.fit_quality.solver_failed
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: h.reg.fresh.c4
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154133Z
+    metric: hdrift.propagate.homography.fresh_rate
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: h.reg.avail.c4
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154133Z
+    metric: hdrift.propagate.homography.available_rate
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: h.reg.frames.c5
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154240Z
+    metric: hdrift.propagate.post_warmup
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: h.reg.att.c5
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154240Z
+    metric: hdrift.propagate.homography.fit_quality.attempts
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: h.reg.few.c5
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154240Z
+    metric: hdrift.propagate.homography.fit_quality.too_few_points
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: h.reg.fail.c5
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154240Z
+    metric: hdrift.propagate.homography.fit_quality.solver_failed
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: h.reg.fresh.c5
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154240Z
+    metric: hdrift.propagate.homography.fresh_rate
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: h.reg.avail.c5
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154240Z
+    metric: hdrift.propagate.homography.available_rate
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: h.stv2.idsw
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: soccertrack_v2_subset
+    run_id: 2026-11-13T153942Z
+    metric: stv2s.track.IDSW
+    params:
+      clips: 117093,128058
+      imgsz: 2560
+      tier: accurate
+- id: h.stv2.clips
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: soccertrack_v2_subset
+    run_id: 2026-11-13T153942Z
+    metric: stv2s.clips
+    params:
+      clips: 117093,128058
+      imgsz: 2560
+      tier: accurate
+- id: h.gsr.ours.only
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: gsr_gshota
+    run_id: 2026-10-20T074340Z
+    metric: gshota.pitch_only.person.HOTA
+    params:
+      split: test
+- id: h.gsr.base.only
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    external: gsr_baseline.test.pitch_only
+- id: h.gsr.ours.role
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: gsr_gshota
+    run_id: 2026-10-20T074340Z
+    metric: gshota.pitch_role.person.HOTA
+    params:
+      split: test
+- id: h.gsr.base.role
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    external: gsr_baseline.test.pitch_role
+- id: h.gsr.ours.team
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: gsr_gshota
+    run_id: 2026-10-20T074340Z
+    metric: gshota.pitch_team.person.HOTA
+    params:
+      split: test
+- id: h.gsr.base.team
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    external: gsr_baseline.test.pitch_team
+- id: h.rt.whole
+  where: (helper)
+  helper: true
+  printed: ''
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.ms_per_frame
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: abstract.37
+  where: Abstract
+  text: The chain runs at 37 frames per second on an RTX
+  printed: '37'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.throughput_fps
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: abstract.24_9
+  where: Abstract
+  text: on an RTX 3050 laptop graphics card, and at 24.9 (RTX 4080) on the broadcast
+  printed: '24.9'
+  source:
+    recipe: gsr_perception
+    metric: runner.fps
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: abstract.1_1
+  where: Abstract
+  text: game-state reconstruction baseline runs at 1.1; it detects players with
+  printed: '1.1'
+  source:
+    external: gsr_baseline.fps
+- id: abstract.89_8
+  where: Abstract
+  text: runs at 1.1; it detects players with 89.8% precision, assigns teams
+  printed: '89.8'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.player.precision
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: abstract.87_1
+  where: Abstract
+  text: with 89.8% precision, assigns teams with 87.1% accuracy and roles with
+  printed: '87.1'
+  source:
+    recipe: gsr_perception
+    metric: team.team.accuracy_when_known
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: abstract.95_0
+  where: Abstract
+  text: teams with 87.1% accuracy and roles with 95.0% accuracy, gives the correct
+  printed: '95.0'
+  source:
+    recipe: gsr_perception
+    metric: team.role.accuracy_when_known
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: abstract.76_3
+  where: Abstract
+  text: gives the correct possession state in 76.3% of the frames of four
+  printed: '76.3'
+  source:
+    derive: (x0 * f0 + x1 * f1 + x2 * f2 + x3 * f3) / (f0 + f1 + f2 + f3)
+    from:
+      f0: h.poss.1.frames
+      f1: h.poss.2.frames
+      f2: h.poss.3.frames
+      f3: h.poss.J03WMX.frames
+      x0: h.poss.1.ours_acc
+      x1: h.poss.2.ours_acc
+      x2: h.poss.3.ours_acc
+      x3: h.poss.J03WMX.ours_acc
+- id: abstract.44_3
+  where: Abstract
+  text: 76.3% of the frames of four matches against 44.3% for a nearest-player rule,
+  printed: '44.3'
+  source:
+    derive: (x0 * f0 + x1 * f1 + x2 * f2 + x3 * f3) / (f0 + f1 + f2 + f3)
+    from:
+      f0: h.poss.1.frames
+      f1: h.poss.2.frames
+      f2: h.poss.3.frames
+      f3: h.poss.J03WMX.frames
+      x0: h.poss.1.base_acc
+      x1: h.poss.2.base_acc
+      x2: h.poss.3.base_acc
+      x3: h.poss.J03WMX.base_acc
+- id: abstract.0_797
+  where: Abstract
+  text: receiver operating characteristic curve of 0.797.
+  printed: '0.797'
+  source:
+    recipe: xg_analysis
+    metric: xga.ours.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s2_2.15
+  where: 2.2 What a single tactical camera breaks
+  text: The methodology refits the matrix every 15 frames, carries it between
+  printed: '15'
+  source:
+    recipe: code_facts
+    metric: homography.refit_interval_frames
+    run_id: 2026-10-20T200444Z
+- id: s3_1.105
+  where: 3.1 Problem formulation
+  text: Pitch coordinates are meters on a 105 × 68 m template with the
+  printed: '105'
+  source:
+    recipe: code_facts
+    metric: pitch.length_m
+    run_id: 2026-10-20T200444Z
+- id: s3_1.68
+  where: 3.1 Problem formulation
+  text: Pitch coordinates are meters on a 105 × 68 m template with the origin at
+  printed: '68'
+  source:
+    recipe: code_facts
+    metric: pitch.width_m
+    run_id: 2026-10-20T200444Z
+- id: s3_4.3
+  where: 3.4 Layer 1 — visual perception
+  text: detector (Jocher et al., 2026), trained in 3 model sizes matched to the
+  printed: '3'
+  source:
+    recipe: code_facts
+    metric: detector.tiers
+    run_id: 2026-10-20T200444Z
+- id: s3_4.640
+  where: 3.4 Layer 1 — visual perception
+  text: matched to the available hardware, runs at 640, 960, or 1280 pixels with a
+  printed: '640'
+  source:
+    recipe: code_facts
+    run_id: 2026-10-20T200444Z
+    metric: detector.tier.small.imgsz
+- id: s3_4.960
+  where: 3.4 Layer 1 — visual perception
+  text: to the available hardware, runs at 640, 960, or 1280 pixels with a low
+  printed: '960'
+  source:
+    recipe: code_facts
+    run_id: 2026-10-20T200444Z
+    metric: detector.tier.large.imgsz
+- id: s3_4.1280
+  where: 3.4 Layer 1 — visual perception
+  text: the available hardware, runs at 640, 960, or 1280 pixels with a low global
+  printed: '1280'
+  source:
+    recipe: code_facts
+    run_id: 2026-10-20T200444Z
+    metric: detector.tier.l_hr.imgsz
+- id: s3_4.320
+  where: 3.4 Layer 1 — visual perception
+  text: found, the stage re-runs the detector on a 320-pixel crop at native
+  printed: '320'
+  source:
+    recipe: code_facts
+    metric: const.det.rescue_crop_px
+    run_id: 2026-10-20T200444Z
+- id: s3_4.32
+  where: 3.4 Layer 1 — visual perception
+  text: A landmark detector finds 32 named pitch points; with at
+  printed: '32'
+  source:
+    recipe: code_facts
+    metric: pitch.landmarks
+    run_id: 2026-10-20T200444Z
+- id: s3_4.0_40
+  where: 3.4 Layer 1 — visual perception
+  text: 6 reliable correspondences above confidence 0.40, a homography is fitted with
+  printed: '0.40'
+  source:
+    recipe: code_facts
+    metric: const.homography.keypoint_conf
+    run_id: 2026-10-20T200444Z
+- id: s3_4.15
+  where: 3.4 Layer 1 — visual perception
+  text: The fit runs every 15 frames.
+  printed: '15'
+  source:
+    recipe: code_facts
+    metric: homography.refit_interval_frames
+    run_id: 2026-10-20T200444Z
+- id: s3_4.60
+  where: 3.4 Layer 1 — visual perception
+  text: During a warm-up of 60 frames, torso crops are
+  printed: '60'
+  source:
+    recipe: code_facts
+    metric: const.team.warmup_frames
+    run_id: 2026-10-20T200444Z
+- id: s3_4.45
+  where: 3.4 Layer 1 — visual perception
+  text: 'Each track then votes over a window: once 45 of 60 votes agree, the team'
+  printed: '45'
+  source:
+    recipe: code_facts
+    metric: const.team.lock_votes
+    run_id: 2026-10-20T200444Z
+- id: s3_4.60__2
+  where: 3.4 Layer 1 — visual perception
+  text: 'track then votes over a window: once 45 of 60 votes agree, the team is'
+  printed: '60'
+  source:
+    recipe: code_facts
+    metric: const.team.lock_window
+    run_id: 2026-10-20T200444Z
+- id: s3_4.6__2
+  where: 3.4 Layer 1 — visual perception
+  text: team is locked, and the lock flips only if 6 of the last 12 samples favor
+  printed: '6'
+  source:
+    recipe: code_facts
+    metric: const.team.unlock_votes
+    run_id: 2026-10-20T200444Z
+- id: s3_4.12
+  where: 3.4 Layer 1 — visual perception
+  text: and the lock flips only if 6 of the last 12 samples favor the other team,
+  printed: '12'
+  source:
+    recipe: code_facts
+    metric: const.team.unlock_window
+    run_id: 2026-10-20T200444Z
+- id: s3_5.105
+  where: 3.5 Layer 2 — match-state representation
+  text: homography, so that its position lies on the 105 × 68 m template.
+  printed: '105'
+  source:
+    recipe: code_facts
+    metric: pitch.length_m
+    run_id: 2026-10-20T200444Z
+- id: s3_5.2_3
+  where: 3.5 Layer 2 — match-state representation
+  text: when players of both teams are inside the 2.3 m duel zone, a candidate when
+  printed: '2.3'
+  source:
+    recipe: code_facts
+    metric: const.possession.r_dz
+    run_id: 2026-10-20T200444Z
+- id: s3_5.1_8
+  where: 3.5 Layer 2 — match-state representation
+  text: a candidate when one player is inside the 1.8 m possession zone, a
+  printed: '1.8'
+  source:
+    recipe: code_facts
+    metric: const.possession.r_pz
+    run_id: 2026-10-20T200444Z
+- id: s4.32
+  where: 4 Datasets
+  text: dataset (Roboflow, 2024a), trained the 32 pitch keypoints.
+  printed: '32'
+  source:
+    recipe: code_facts
+    run_id: 2026-10-20T200444Z
+    metric: pitch.landmarks
+- id: table_2.32
+  where: Table 2
+  text: (Roboflow, 2024a) match frames, 32 pitch keypoints 317 frames
+  printed: '32'
+  source:
+    recipe: code_facts
+    run_id: 2026-10-20T200444Z
+    metric: pitch.landmarks
+- id: table_2.36750
+  where: Table 2
+  text: split (Somers et al., 2024) broadcast camera 36,750 frames(49 clips)
+  printed: 36,750
+  source:
+    recipe: gsr_data
+    metric: gsr.frames
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: table_2.49
+  where: Table 2
+  text: et al., 2024) broadcast camera 36,750 frames(49 clips)
+  printed: '49'
+  source:
+    recipe: gsr_data
+    metric: gsr.sequences
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: table_2.887
+  where: Table 2
+  text: split (Chu et al., 2022) broadcast sequences 887 frames(10 sequences)
+  printed: '887'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.hold.N1.frames
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: table_2.10__2
+  where: Table 2
+  text: et al., 2022) broadcast sequences 887 frames(10 sequences)
+  printed: '10'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.sequences
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: table_2.101227
+  where: Table 2
+  text: (StatsBomb, 2024) shots with provider xG 101,227 shots(3,961 matches)
+  printed: 101,227
+  source:
+    recipe: xg_artifact
+    metric: xg.dataset.shots
+    run_id: 2026-10-19T215032Z
+    params:
+      retrain: true
+- id: table_2.3961
+  where: Table 2
+  text: 2024) shots with provider xG 101,227 shots(3,961 matches)
+  printed: 3,961
+  source:
+    recipe: xg_artifact
+    metric: xg.dataset.matches
+    run_id: 2026-10-19T215032Z
+    params:
+      retrain: true
+- id: s5_1.37_1
+  where: 5.1 Runtime
+  text: events and value models — processes 37.1 frames per second of 1920 ×
+  printed: '37.1'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.throughput_fps
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: s5_1.27_0
+  where: 5.1 Runtime
+  text: per second of 1920 × 1080-pixel video (27.0 ms per frame), above the 25
+  printed: '27.0'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.ms_per_frame
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: s5_1.5_53
+  where: 5.1 Runtime
+  text: and the 640-pixel detector alone takes 5.53 ms per frame as a TensorRT
+  printed: '5.53'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.detector.fast.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.10_95
+  where: Table 3
+  text: Detection Layer 1 10.95
+  printed: '10.95'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.detect.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.6_50
+  where: Table 3
+  text: Tracking Layer 1 6.50
+  printed: '6.50'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.track.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.1_45
+  where: Table 3
+  text: Field registration Layer 1 1.45
+  printed: '1.45'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.pitch.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.1_00
+  where: Table 3
+  text: Team colors Layer 1 1.00
+  printed: '1.00'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.teams.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.0_60
+  where: Table 3
+  text: Events Layer 3 0.60
+  printed: '0.60'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.events.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.0_10
+  where: Table 3
+  text: Projection Layer 2 0.10
+  printed: '0.10'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.map.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.0_00
+  where: Table 3
+  text: Drawing output 0.00
+  printed: '0.00'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.stage.draw.ms
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.20_60
+  where: Table 3
+  text: All timed stages Layers 1–3 20.60
+  printed: '20.60'
+  source:
+    derive: detect + track + teams + events + pitch + map + draw
+    from:
+      detect: h.rt.detect
+      track: h.rt.track
+      teams: h.rt.teams
+      events: h.rt.events
+      pitch: h.rt.pitch
+      map: h.rt.map
+      draw: h.rt.draw
+- id: table_3.6_38
+  where: Table 3
+  text: end-of-run flush, frame reading and queue — 6.38
+  printed: '6.38'
+  source:
+    derive: whole - (detect + track + teams + events + pitch + map + draw)
+    from:
+      detect: h.rt.detect
+      track: h.rt.track
+      teams: h.rt.teams
+      events: h.rt.events
+      pitch: h.rt.pitch
+      map: h.rt.map
+      draw: h.rt.draw
+      whole: h.rt.whole
+- id: table_3.37_1
+  where: Table 3
+  text: Whole frame (1 / 37.1 frames per second) — 26.98
+  printed: '37.1'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.throughput_fps
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: table_3.26_98
+  where: Table 3
+  text: Whole frame (1 / 37.1 frames per second) — 26.98
+  printed: '26.98'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.ms_per_frame
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: s5_1.6_38
+  where: 5.1 Runtime
+  text: The 6.38 ms outside the stages are
+  printed: '6.38'
+  source:
+    derive: whole - (detect + track + teams + events + pitch + map + draw)
+    from:
+      detect: h.rt.detect
+      track: h.rt.track
+      teams: h.rt.teams
+      events: h.rt.events
+      pitch: h.rt.pitch
+      map: h.rt.map
+      draw: h.rt.draw
+      whole: h.rt.whole
+- id: s5_1.39_3
+  where: 5.1 Runtime
+  text: last processed frame, the chain processes 39.3 frames per second (25.5 ms
+  printed: '39.3'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.throughput_fps_to_last_frame
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: s5_1.25_5
+  where: 5.1 Runtime
+  text: the chain processes 39.3 frames per second (25.5 ms per frame).
+  printed: '25.5'
+  source:
+    recipe: runtime
+    run_id: 2026-12-02T033017Z
+    metric: runtime.engine.stats.ms_per_frame_to_last_frame
+    params:
+      engine_seconds: 180
+      precision_frames: 60
+- id: s5_1.19_90
+  where: 5.1 Runtime
+  text: The four stages of Layer 1 take 19.90 ms, so the detector and the
+  printed: '19.90'
+  source:
+    derive: detect + track + teams + pitch
+    from:
+      detect: h.rt.detect
+      track: h.rt.track
+      teams: h.rt.teams
+      pitch: h.rt.pitch
+- id: s5_1.24_9
+  where: 5.1 Runtime
+  text: every prediction, the chain processes 24.9 frames per second on the RTX
+  printed: '24.9'
+  source:
+    recipe: gsr_perception
+    metric: runner.fps
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: s5_1.1_1
+  where: 5.1 Runtime
+  text: on the same clips the GSR baseline processes 1.1, measured by its authors on
+  printed: '1.1'
+  source:
+    external: gsr_baseline.fps
+- id: s5_3_1.65_2
+  where: 5.3.1 Detection
+  text: 'validation split: the small tier reaches 65.2% mAP50–95 and 90.7% mAP50'
+  printed: '65.2'
+  source:
+    recipe: code_facts
+    metric: detector.ckpt.small.val.mAP50-95
+    scale: 100
+    run_id: 2026-10-20T200444Z
+- id: s5_3_1.90_7
+  where: 5.3.1 Detection
+  text: the small tier reaches 65.2% mAP50–95 and 90.7% mAP50 (Fig. 10), and the
+  printed: '90.7'
+  source:
+    recipe: code_facts
+    metric: detector.ckpt.small.val.mAP50
+    scale: 100
+    run_id: 2026-10-20T200444Z
+- id: s5_3_1.1_41
+  where: 5.3.1 Detection
+  text: annotation convention, whose boxes are 1.41 times as wide and 1.12 times
+  printed: '1.41'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.box.width_ratio
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_1.1_12
+  where: 5.3.1 Detection
+  text: whose boxes are 1.41 times as wide and 1.12 times as tall as ours
+  printed: '1.12'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.box.height_ratio
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_1.45_7
+  where: 5.3.1 Detection
+  text: as misses; as trained, the DetA is 45.7.
+  printed: '45.7'
+  source:
+    recipe: teamtrack
+    metric: tt.track.DetA
+    run_id: 2026-11-13T152504Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_1.57_5
+  where: 5.3.1 Detection
+  text: Ours reaches 57.5 on Dataset 3, against
+  printed: '57.5'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.track.DetA
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_1.62_8__2
+  where: 5.3.1 Detection
+  text: 57.5 on Dataset 3, against 62.8–64.4, and 62.8 on Dataset 4, against 74–76.
+  printed: '62.8'
+  source:
+    recipe: soccertrack_v2_subset
+    metric: stv2s.track.DetA
+    run_id: 2026-11-13T153942Z
+    params:
+      clips: 117093,128058
+      imgsz: 2560
+      tier: accurate
+- id: table_4.57_5
+  where: Table 4
+  text: Proposed methodology 57.5
+  printed: '57.5'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.track.DetA
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: table_4.62_8__2
+  where: Table 4
+  text: Proposed methodology 62.8
+  printed: '62.8'
+  source:
+    recipe: soccertrack_v2_subset
+    metric: stv2s.track.DetA
+    run_id: 2026-11-13T153942Z
+    params:
+      clips: 117093,128058
+      imgsz: 2560
+      tier: accurate
+- id: s5_3_1.464689
+  where: 5.3.1 Detection
+  text: Players, 464,689 of the 529,105 annotated
+  printed: 464,689
+  source:
+    recipe: gsr_data
+    metric: gsr.objects.player
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: s5_3_1.529105
+  where: 5.3.1 Detection
+  text: Players, 464,689 of the 529,105 annotated athletes, are found
+  printed: 529,105
+  source:
+    recipe: gsr_data
+    metric: gsr.athletes
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: s5_3_1.89_8
+  where: 5.3.1 Detection
+  text: 529,105 annotated athletes, are found with 89.8% precision and 78.1% recall.
+  printed: '89.8'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.player.precision
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: s5_3_1.78_1
+  where: 5.3.1 Detection
+  text: athletes, are found with 89.8% precision and 78.1% recall.
+  printed: '78.1'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.player.recall
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: s5_3_1.13_6
+  where: 5.3.1 Detection
+  text: none smaller than 8 pixels is found, 13.6% of those of 8–16 pixels and
+  printed: '13.6'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.recall.<16px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: s5_3_1.29_2
+  where: 5.3.1 Detection
+  text: is found, 13.6% of those of 8–16 pixels and 29.2% of those of 16–32 pixels,
+  printed: '29.2'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.recall.<32px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: s5_3_1.2_2
+  where: 5.3.1 Detection
+  text: than 16 pixels are almost all false alarms (2.2% precision, against 59.3% for
+  printed: '2.2'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.precision.<16px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: s5_3_1.59_3
+  where: 5.3.1 Detection
+  text: all false alarms (2.2% precision, against 59.3% for 16–32 pixels).
+  printed: '59.3'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.precision.<32px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.464689
+  where: Table 5
+  text: Player 464,689 89.8 78.1
+  printed: 464,689
+  source:
+    recipe: gsr_data
+    metric: gsr.objects.player
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: table_5.89_8
+  where: Table 5
+  text: Player 464,689 89.8 78.1
+  printed: '89.8'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.player.precision
+    run_id: 2026-10-24T195045Z
+    scale: 100.0
+    params:
+      split: test
+- id: table_5.78_1
+  where: Table 5
+  text: Player 464,689 89.8 78.1
+  printed: '78.1'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.player.recall
+    run_id: 2026-10-24T195045Z
+    scale: 100.0
+    params:
+      split: test
+- id: table_5.19459
+  where: Table 5
+  text: Goalkeeper 19,459 90.2 17.5
+  printed: 19,459
+  source:
+    recipe: gsr_data
+    metric: gsr.objects.goalkeeper
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: table_5.90_2
+  where: Table 5
+  text: Goalkeeper 19,459 90.2 17.5
+  printed: '90.2'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.goalkeeper.precision
+    run_id: 2026-10-24T195045Z
+    scale: 100.0
+    params:
+      split: test
+- id: table_5.17_5
+  where: Table 5
+  text: Goalkeeper 19,459 90.2 17.5
+  printed: '17.5'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.goalkeeper.recall
+    run_id: 2026-10-24T195045Z
+    scale: 100.0
+    params:
+      split: test
+- id: table_5.44957
+  where: Table 5
+  text: Referee 44,957 72.2 43.3
+  printed: 44,957
+  source:
+    recipe: gsr_data
+    metric: gsr.objects.referee
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: table_5.72_2
+  where: Table 5
+  text: Referee 44,957 72.2 43.3
+  printed: '72.2'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.referee.precision
+    run_id: 2026-10-24T195045Z
+    scale: 100.0
+    params:
+      split: test
+- id: table_5.43_3
+  where: Table 5
+  text: Referee 44,957 72.2 43.3
+  printed: '43.3'
+  source:
+    recipe: gsr_perception
+    metric: detection.per_class.referee.recall
+    run_id: 2026-10-24T195045Z
+    scale: 100.0
+    params:
+      split: test
+- id: table_5.34129
+  where: Table 5
+  text: Ball 34,129 52.2 25.3
+  printed: 34,129
+  source:
+    recipe: gsr_data
+    metric: gsr.objects.ball
+    run_id: 2026-10-19T202915Z
+    params:
+      split: test
+- id: table_5.52_2
+  where: Table 5
+  text: Ball 34,129 52.2 25.3
+  printed: '52.2'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.pooled.precision
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.25_3
+  where: Table 5
+  text: Ball 34,129 52.2 25.3
+  printed: '25.3'
+  source:
+    recipe: gsr_perception
+    metric: detection.ball.recall
+    run_id: 2026-10-24T195045Z
+    scale: 100.0
+    params:
+      split: test
+- id: table_5.37
+  where: Table 5
+  text: Smaller than 8 px 37 0.0 0.0
+  printed: '37'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.gt.<8px
+    run_id: 2026-11-15T210131Z
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.0_0
+  where: Table 5
+  text: Smaller than 8 px 37 0.0 0.0
+  printed: '0.0'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.precision.<8px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.0_0__2
+  where: Table 5
+  text: Smaller than 8 px 37 0.0 0.0
+  printed: '0.0'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.recall.<8px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.5695
+  where: Table 5
+  text: 8–16 px 5,695 2.2 13.6
+  printed: 5,695
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.gt.<16px
+    run_id: 2026-11-15T210131Z
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.2_2
+  where: Table 5
+  text: 8–16 px 5,695 2.2 13.6
+  printed: '2.2'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.precision.<16px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.13_6
+  where: Table 5
+  text: 8–16 px 5,695 2.2 13.6
+  printed: '13.6'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.recall.<16px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.23911
+  where: Table 5
+  text: 16–32 px 23,911 59.3 29.2
+  printed: 23,911
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.gt.<32px
+    run_id: 2026-11-15T210131Z
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.59_3
+  where: Table 5
+  text: 16–32 px 23,911 59.3 29.2
+  printed: '59.3'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.precision.<32px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: table_5.29_2
+  where: Table 5
+  text: 16–32 px 23,911 59.3 29.2
+  printed: '29.2'
+  source:
+    recipe: gsr_ball_by_size
+    metric: gsrb.recall.<32px
+    run_id: 2026-11-15T210131Z
+    scale: 100.0
+    params:
+      iou: 0.3
+      split: test
+- id: s5_3_2.36_9
+  where: 5.3.2 Tracking
+  text: 'of Section 5.3.1 (as trained: HOTA 36.9, IDF1 48.0); on the fish-eye'
+  printed: '36.9'
+  source:
+    recipe: teamtrack
+    metric: tt.track.HOTA
+    run_id: 2026-11-13T152504Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_2.48_0
+  where: 5.3.2 Tracking
+  text: 'Section 5.3.1 (as trained: HOTA 36.9, IDF1 48.0); on the fish-eye view of'
+  printed: '48.0'
+  source:
+    recipe: teamtrack
+    metric: tt.track.IDF1
+    run_id: 2026-11-13T152504Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_2.10_2
+  where: 5.3.2 Tracking
+  text: tier runs on an enlarged input, at 10.2 and 13.7 frames per second.
+  printed: '10.2'
+  source:
+    recipe: teamtrack
+    metric: tt.runner.fps
+    run_id: 2026-11-13T152504Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_2.13_7
+  where: 5.3.2 Tracking
+  text: tier runs on an enlarged input, at 10.2 and 13.7 frames per second.
+  printed: '13.7'
+  source:
+    recipe: soccertrack_v2
+    metric: stv2.runner.fps
+    run_id: 2026-11-13T030914Z
+    params:
+      imgsz: 2560
+      tier: accurate
+- id: table_6.59_3
+  where: Table 6
+  text: with YOLOv8 (Scott et al., 2024) yes 59.3 74.2
+  printed: '59.3'
+  source:
+    external: teamtrack.soccer_side.bytetrack.hota
+- id: table_6.74_2
+  where: Table 6
+  text: with YOLOv8 (Scott et al., 2024) yes 59.3 74.2
+  printed: '74.2'
+  source:
+    external: teamtrack.soccer_side.bytetrack.idf1
+- id: table_6.45_9
+  where: Table 6
+  text: Proposed methodology yes 45.9 60.0
+  printed: '45.9'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.track.HOTA
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: table_6.60_0
+  where: Table 6
+  text: Proposed methodology yes 45.9 60.0
+  printed: '60.0'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.track.IDF1
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: table_6.25_2
+  where: Table 6
+  text: Proposed methodology yes 25.2 24.9
+  printed: '25.2'
+  source:
+    recipe: soccertrack_v2_subset
+    metric: stv2s.track.HOTA
+    run_id: 2026-11-13T153942Z
+    params:
+      clips: 117093,128058
+      imgsz: 2560
+      tier: accurate
+- id: table_6.24_9
+  where: Table 6
+  text: Proposed methodology yes 25.2 24.9
+  printed: '24.9'
+  source:
+    recipe: soccertrack_v2_subset
+    metric: stv2s.track.IDF1
+    run_id: 2026-11-13T153942Z
+    params:
+      clips: 117093,128058
+      imgsz: 2560
+      tier: accurate
+- id: table_6.41_7
+  where: Table 6
+  text: Proposed methodology yes 41.7 52.4
+  printed: '41.7'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.image_iou.person.HOTA
+    run_id: 2026-10-20T074340Z
+    params:
+      split: test
+- id: table_6.52_4
+  where: Table 6
+  text: Proposed methodology yes 41.7 52.4
+  printed: '52.4'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.image_iou.person.IDF1
+    run_id: 2026-10-20T074340Z
+    params:
+      split: test
+- id: s5_3_2.45_9
+  where: 5.3.2 Tracking
+  text: on Dataset 3 our chain reaches HOTA 45.9 and IDF1 60.0, against 59.3
+  printed: '45.9'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.track.HOTA
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_2.60_0
+  where: 5.3.2 Tracking
+  text: 3 our chain reaches HOTA 45.9 and IDF1 60.0, against 59.3 and 74.2 for
+  printed: '60.0'
+  source:
+    recipe: teamtrack_boxconv
+    metric: ttc.track.IDF1
+    run_id: 2026-11-13T154357Z
+    params:
+      imgsz: 4064
+      tier: accurate
+- id: s5_3_2.59_3
+  where: 5.3.2 Tracking
+  text: reaches HOTA 45.9 and IDF1 60.0, against 59.3 and 74.2 for ByteTrack with a
+  printed: '59.3'
+  source:
+    external: teamtrack.soccer_side.bytetrack.hota
+- id: s5_3_2.74_2
+  where: 5.3.2 Tracking
+  text: HOTA 45.9 and IDF1 60.0, against 59.3 and 74.2 for ByteTrack with a detector
+  printed: '74.2'
+  source:
+    external: teamtrack.soccer_side.bytetrack.idf1
+- id: s5_3_2.1442
+  where: 5.3.2 Tracking
+  text: the four-minute clips of Dataset 4 it makes 1,442 identity switches per clip,
+  printed: 1,442
+  source:
+    derive: a / b
+    from:
+      a: h.stv2.idsw
+      b: h.stv2.clips
+- id: s5_3_2.41_7
+  where: 5.3.2 Tracking
+  text: On Dataset 5 our HOTA is 41.7, against 57.64 for the GSR
+  printed: '41.7'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.image_iou.person.HOTA
+    run_id: 2026-10-20T074340Z
+    params:
+      split: test
+- id: s5_3_2.1_1
+  where: 5.3.2 Tracking
+  text: trained on the GSR training split, at 1.1 frames per second; ours runs
+  printed: '1.1'
+  source:
+    external: gsr_baseline.fps
+- id: s5_3_2.24_9
+  where: 5.3.2 Tracking
+  text: 1.1 frames per second; ours runs online at 24.9, without broadcast training.
+  printed: '24.9'
+  source:
+    recipe: gsr_perception
+    metric: runner.fps
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: s5_3_3.3600
+  where: 5.3.3 Field registration
+  text: '11 a homography is available on every frame (3,600 of 3,600): 220 of 250'
+  printed: 3,600
+  source:
+    derive: (frames_c1 * avail_c1) + (frames_c2 * avail_c2) + (frames_c3 * avail_c3) + (frames_c4 * avail_c4) + (frames_c5
+      * avail_c5)
+    from:
+      frames_c1: h.reg.frames.c1
+      frames_c2: h.reg.frames.c2
+      frames_c3: h.reg.frames.c3
+      frames_c4: h.reg.frames.c4
+      frames_c5: h.reg.frames.c5
+      avail_c1: h.reg.avail.c1
+      avail_c2: h.reg.avail.c2
+      avail_c3: h.reg.avail.c3
+      avail_c4: h.reg.avail.c4
+      avail_c5: h.reg.avail.c5
+- id: s5_3_3.3600__2
+  where: 5.3.3 Field registration
+  text: 'is available on every frame (3,600 of 3,600): 220 of 250 landmark fits'
+  printed: 3,600
+  source:
+    derive: (frames_c1) + (frames_c2) + (frames_c3) + (frames_c4) + (frames_c5)
+    from:
+      frames_c1: h.reg.frames.c1
+      frames_c2: h.reg.frames.c2
+      frames_c3: h.reg.frames.c3
+      frames_c4: h.reg.frames.c4
+      frames_c5: h.reg.frames.c5
+- id: s5_3_3.220
+  where: 5.3.3 Field registration
+  text: 'available on every frame (3,600 of 3,600): 220 of 250 landmark fits succeed'
+  printed: '220'
+  source:
+    derive: (att_c1 - few_c1 - fail_c1) + (att_c2 - few_c2 - fail_c2) + (att_c3 - few_c3 - fail_c3) + (att_c4 - few_c4 - fail_c4)
+      + (att_c5 - few_c5 - fail_c5)
+    from:
+      att_c1: h.reg.att.c1
+      att_c2: h.reg.att.c2
+      att_c3: h.reg.att.c3
+      att_c4: h.reg.att.c4
+      att_c5: h.reg.att.c5
+      few_c1: h.reg.few.c1
+      few_c2: h.reg.few.c2
+      few_c3: h.reg.few.c3
+      few_c4: h.reg.few.c4
+      few_c5: h.reg.few.c5
+      fail_c1: h.reg.fail.c1
+      fail_c2: h.reg.fail.c2
+      fail_c3: h.reg.fail.c3
+      fail_c4: h.reg.fail.c4
+      fail_c5: h.reg.fail.c5
+- id: s5_3_3.250
+  where: 5.3.3 Field registration
+  text: 'on every frame (3,600 of 3,600): 220 of 250 landmark fits succeed and'
+  printed: '250'
+  source:
+    derive: (att_c1) + (att_c2) + (att_c3) + (att_c4) + (att_c5)
+    from:
+      att_c1: h.reg.att.c1
+      att_c2: h.reg.att.c2
+      att_c3: h.reg.att.c3
+      att_c4: h.reg.att.c4
+      att_c5: h.reg.att.c5
+- id: s5_3_3.93_8
+  where: 5.3.3 Field registration
+  text: carries the matrix over the others (on 93.8% of the frames from a fit at
+  printed: '93.8'
+  source:
+    derive: 100 * ((fresh_c1) + (fresh_c2) + (fresh_c3) + (fresh_c4) + (fresh_c5)) / 5
+    from:
+      fresh_c1: h.reg.fresh.c1
+      fresh_c2: h.reg.fresh.c2
+      fresh_c3: h.reg.fresh.c3
+      fresh_c4: h.reg.fresh.c4
+      fresh_c5: h.reg.fresh.c5
+- id: s5_3_3.0_37
+  where: 5.3.3 Field registration
+  text: at a time, are predicted within a median of 0.37–0.50 m per clip, and all
+  printed: '0.37'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.fit_quality.held_out_reproj_median_m
+    run_id: 2026-11-13T154133Z
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: s5_3_3.0_50
+  where: 5.3.3 Field registration
+  text: time, are predicted within a median of 0.37–0.50 m per clip, and all positions
+  printed: '0.50'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.fit_quality.held_out_reproj_median_m
+    run_id: 2026-11-13T154240Z
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: s5_3_3.0_20
+  where: 5.3.3 Field registration
+  text: m per clip, and all positions jump by only 0.20–0.36 m at a new fit.
+  printed: '0.20'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.stability.refit_frames.median_m
+    run_id: 2026-11-13T154240Z
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: s5_3_3.0_36
+  where: 5.3.3 Field registration
+  text: clip, and all positions jump by only 0.20–0.36 m at a new fit.
+  printed: '0.36'
+  source:
+    recipe: homography_drift
+    run_id: 2026-11-13T154133Z
+    metric: hdrift.propagate.homography.stability.refit_frames.median_m
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: table_7.0_25
+  where: Table 7
+  text: Clip 1 0.25
+  printed: '0.25'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.stability.refit_frames.median_m
+    run_id: 2026-10-20T050456Z
+    params:
+      clip: demo
+      frames: 3000
+      start_frame: 0
+- id: table_7.0_30
+  where: Table 7
+  text: Clip 2 0.30
+  printed: '0.30'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.stability.refit_frames.median_m
+    run_id: 2026-11-13T153937Z
+    params:
+      clip: tactical_08fd33_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/08fd33_0.mp4
+- id: table_7.0_21
+  where: Table 7
+  text: Clip 3 0.21
+  printed: '0.21'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.stability.refit_frames.median_m
+    run_id: 2026-11-13T154038Z
+    params:
+      clip: tactical_0bfacc_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/0bfacc_0.mp4
+- id: table_7.0_36
+  where: Table 7
+  text: Clip 4 0.36
+  printed: '0.36'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.stability.refit_frames.median_m
+    run_id: 2026-11-13T154133Z
+    params:
+      clip: tactical_121364_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/121364_0.mp4
+- id: table_7.0_20
+  where: Table 7
+  text: Clip 5 0.20
+  printed: '0.20'
+  source:
+    recipe: homography_drift
+    metric: hdrift.propagate.homography.stability.refit_frames.median_m
+    run_id: 2026-11-13T154240Z
+    params:
+      clip: tactical_573e61_0
+      frames: 750
+      start_frame: 0
+      video: data/evidence_work/tactical_clips/clips/573e61_0.mp4
+- id: table_7.0_22
+  where: Table 7
+  text: '& Agudo, 2024), fitted on every frame 0.22'
+  printed: '0.22'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.hold.N1.proj_err_m.median
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: table_7.0_78
+  where: Table 7
+  text: NBJW, fitted every 15th frame, held still 0.78
+  printed: '0.78'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.hold.N15.proj_err_m.median
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: table_7.0_34
+  where: Table 7
+  text: every 15th frame, with our propagation 0.34
+  printed: '0.34'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.propagate.N15.proj_err_m.median
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: s5_3_3.0_22
+  where: 5.3.3 Field registration
+  text: NBJW reaches a median projection error of 0.22 m in our re-run (its authors
+  printed: '0.22'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.per_frame.proj_err_m.median
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: s5_3_3.192
+  where: 5.3.3 Field registration
+  text: report 0.20 m) refitted on every frame, at 192 ms per fit; fitted only every
+  printed: '192'
+  source:
+    recipe: field_registration
+    metric: reg.wc14.nbjw.ms_per_frame
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: s5_3_3.0_78
+  where: 5.3.3 Field registration
+  text: frame and held still, its error rises to 0.78 m, and carried between fits
+  printed: '0.78'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.hold.N15.proj_err_m.median
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: s5_3_3.0_34
+  where: 5.3.3 Field registration
+  text: fits by our propagation it falls back to 0.34 m, so a slow but accurate
+  printed: '0.34'
+  source:
+    recipe: field_registration
+    metric: reg.tswc.nbjw.propagate.N15.proj_err_m.median
+    run_id: 2026-10-24T205232Z
+    params:
+      estimators: ours,nbjw
+- id: s5_3_4.93_4
+  where: 5.3.4 Team colors
+  text: 5 the pipeline gives a team and a role to 93.4% of the athletes it detects,
+  printed: '93.4'
+  source:
+    recipe: gsr_perception
+    metric: team.team.coverage
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: s5_3_4.87_1
+  where: 5.3.4 Team colors
+  text: when it gives one, the team is correct for 87.1% of them and the role for
+  printed: '87.1'
+  source:
+    recipe: gsr_perception
+    metric: team.team.accuracy_when_known
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: s5_3_4.95_0
+  where: 5.3.4 Team colors
+  text: correct for 87.1% of them and the role for 95.0%, without labelled kit data.
+  printed: '95.0'
+  source:
+    recipe: gsr_perception
+    metric: team.role.accuracy_when_known
+    scale: 100
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: table_8.99_0
+  where: Table 8
+  text: Position + role 99.0 95.6
+  printed: '99.0'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.ours.role
+      b: h.gsr.ours.only
+- id: table_8.95_6
+  where: Table 8
+  text: Position + role 99.0 95.6
+  printed: '95.6'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.base.role
+      b: h.gsr.base.only
+- id: table_8.92_4
+  where: Table 8
+  text: Position + team 92.4 86.8
+  printed: '92.4'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.ours.team
+      b: h.gsr.ours.only
+- id: table_8.86_8
+  where: Table 8
+  text: Position + team 92.4 86.8
+  printed: '86.8'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.base.team
+      b: h.gsr.base.only
+- id: s5_3_4.99_0
+  where: 5.3.4 Team colors
+  text: Requiring the role keeps 99.0% of our score and 95.6% of
+  printed: '99.0'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.ours.role
+      b: h.gsr.ours.only
+- id: s5_3_4.95_6
+  where: 5.3.4 Team colors
+  text: the role keeps 99.0% of our score and 95.6% of the baseline's, and
+  printed: '95.6'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.base.role
+      b: h.gsr.base.only
+- id: s5_3_4.92_4
+  where: 5.3.4 Team colors
+  text: 'of the baseline''s, and requiring the team 92.4% and 86.8%: our label-free'
+  printed: '92.4'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.ours.team
+      b: h.gsr.ours.only
+- id: s5_3_4.86_8
+  where: 5.3.4 Team colors
+  text: 'baseline''s, and requiring the team 92.4% and 86.8%: our label-free assignment'
+  printed: '86.8'
+  source:
+    derive: 100 * a / b
+    from:
+      a: h.gsr.base.team
+      b: h.gsr.base.only
+- id: table_9.42_65
+  where: Table 9
+  text: Position only 42.65 46.2
+  printed: '42.65'
+  source:
+    external: gsr_baseline.test.pitch_only
+- id: table_9.46_2
+  where: Table 9
+  text: Position only 42.65 46.2
+  printed: '46.2'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.pitch_only.person.HOTA
+    run_id: 2026-11-18T214717Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: table_9.40_76
+  where: Table 9
+  text: Position + role 40.76 45.1
+  printed: '40.76'
+  source:
+    external: gsr_baseline.test.pitch_role
+- id: table_9.45_1
+  where: Table 9
+  text: Position + role 40.76 45.1
+  printed: '45.1'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.pitch_role.person.HOTA
+    run_id: 2026-11-18T214717Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: table_9.37_03
+  where: Table 9
+  text: Position + team 37.03 39.5
+  printed: '37.03'
+  source:
+    external: gsr_baseline.test.pitch_team
+- id: table_9.39_5
+  where: Table 9
+  text: Position + team 37.03 39.5
+  printed: '39.5'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.pitch_team.person.HOTA
+    run_id: 2026-11-18T214717Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: table_9.99_5
+  where: Table 9
+  text: Frames with a homography (%) — 99.5
+  printed: '99.5'
+  source:
+    recipe: gsr_perception
+    run_id: 2026-11-18T210354Z
+    scale: 100
+    metric: projection.frames_with_homography_rate
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: table_9.0_67
+  where: Table 9
+  text: Position error, median (m) — 0.67
+  printed: '0.67'
+  source:
+    recipe: gsr_perception
+    metric: projection.athlete_error_median_m
+    run_id: 2026-11-18T210354Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: s5_4_1.99_5
+  where: 5.4.1 Athlete positions
+  text: With NBJW a homography is available on 99.5% of the frames, and the chain
+  printed: '99.5'
+  source:
+    recipe: gsr_perception
+    run_id: 2026-11-18T210354Z
+    scale: 100
+    metric: projection.frames_with_homography_rate
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: s5_4_1.46_2
+  where: 5.4.1 Athlete positions
+  text: the chain reaches a position-only GS-HOTA of 46.2, against 42.65 for the
+  printed: '46.2'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.pitch_only.person.HOTA
+    run_id: 2026-11-18T214717Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: s5_4_1.42_65
+  where: 5.4.1 Athlete positions
+  text: a position-only GS-HOTA of 46.2, against 42.65 for the baseline, and 45.1
+  printed: '42.65'
+  source:
+    external: gsr_baseline.test.pitch_only
+- id: s5_4_1.45_1
+  where: 5.4.1 Athlete positions
+  text: of 46.2, against 42.65 for the baseline, and 45.1 and 39.5 with the role or the
+  printed: '45.1'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.pitch_role.person.HOTA
+    run_id: 2026-11-18T214717Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: s5_4_1.39_5
+  where: 5.4.1 Athlete positions
+  text: against 42.65 for the baseline, and 45.1 and 39.5 with the role or the team
+  printed: '39.5'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.pitch_team.person.HOTA
+    run_id: 2026-11-18T214717Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: s5_4_1.40_76
+  where: 5.4.1 Athlete positions
+  text: with the role or the team required, against 40.76 and 37.03.
+  printed: '40.76'
+  source:
+    external: gsr_baseline.test.pitch_role
+- id: s5_4_1.37_03
+  where: 5.4.1 Athlete positions
+  text: role or the team required, against 40.76 and 37.03.
+  printed: '37.03'
+  source:
+    external: gsr_baseline.test.pitch_team
+- id: s5_4_1.0_67
+  where: 5.4.1 Athlete positions
+  text: The median error of the positions placed is 0.67 m; the benchmark publishes no
+  printed: '0.67'
+  source:
+    recipe: gsr_perception
+    metric: projection.athlete_error_median_m
+    run_id: 2026-11-18T210354Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: table_10.75_5
+  where: Table 10
+  text: Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9
+  printed: '75.5'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_1.possession.frame_accuracy
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.42_7
+  where: Table 10
+  text: Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9
+  printed: '42.7'
+  source:
+    recipe: possession_baseline
+    metric: posb.metrica_Sample_Game_1.frame_accuracy
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.3_56
+  where: Table 10
+  text: Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9
+  printed: '3.56'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_1.possession.share_error_pp
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.1_73
+  where: Table 10
+  text: Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9
+  printed: '1.73'
+  source:
+    recipe: possession_baseline
+    metric: posb.metrica_Sample_Game_1.share_error_pp
+    run_id: 2026-11-18T215835Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.92_9
+  where: Table 10
+  text: Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9
+  printed: '92.9'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_1.possession.per_state.dead.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.78_2
+  where: Table 10
+  text: Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5
+  printed: '78.2'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_2.possession.frame_accuracy
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.43_6
+  where: Table 10
+  text: Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5
+  printed: '43.6'
+  source:
+    recipe: possession_baseline
+    metric: posb.metrica_Sample_Game_2.frame_accuracy
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.0_73
+  where: Table 10
+  text: Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5
+  printed: '0.73'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_2.possession.share_error_pp
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.0_23
+  where: Table 10
+  text: Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5
+  printed: '0.23'
+  source:
+    recipe: possession_baseline
+    metric: posb.metrica_Sample_Game_2.share_error_pp
+    run_id: 2026-11-18T215835Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.96_5
+  where: Table 10
+  text: Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5
+  printed: '96.5'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_2.possession.per_state.dead.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.74_7
+  where: Table 10
+  text: Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9
+  printed: '74.7'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_3.possession.frame_accuracy
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.50_2
+  where: Table 10
+  text: Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9
+  printed: '50.2'
+  source:
+    recipe: possession_baseline
+    metric: posb.metrica_Sample_Game_3.frame_accuracy
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.1_68
+  where: Table 10
+  text: Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9
+  printed: '1.68'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_3.possession.share_error_pp
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.1_92
+  where: Table 10
+  text: Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9
+  printed: '1.92'
+  source:
+    recipe: possession_baseline
+    metric: posb.metrica_Sample_Game_3.share_error_pp
+    run_id: 2026-11-18T215835Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.95_9
+  where: Table 10
+  text: Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9
+  printed: '95.9'
+  source:
+    recipe: metrica_events
+    metric: suite.metrica_Sample_Game_3.possession.per_state.dead.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.76_8
+  where: Table 10
+  text: Dataset 8 76.8 40.9 0.36 4.25 97.1
+  printed: '76.8'
+  source:
+    recipe: metrica_events
+    metric: suite.sportec_Sportec_J03WMX.possession.frame_accuracy
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.40_9
+  where: Table 10
+  text: Dataset 8 76.8 40.9 0.36 4.25 97.1
+  printed: '40.9'
+  source:
+    recipe: possession_baseline
+    metric: posb.sportec_Sportec_J03WMX.frame_accuracy
+    run_id: 2026-11-18T215835Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.0_36
+  where: Table 10
+  text: Dataset 8 76.8 40.9 0.36 4.25 97.1
+  printed: '0.36'
+  source:
+    recipe: metrica_events
+    metric: suite.sportec_Sportec_J03WMX.possession.share_error_pp
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.4_25
+  where: Table 10
+  text: Dataset 8 76.8 40.9 0.36 4.25 97.1
+  printed: '4.25'
+  source:
+    recipe: possession_baseline
+    metric: posb.sportec_Sportec_J03WMX.share_error_pp
+    run_id: 2026-11-18T215835Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_10.97_1
+  where: Table 10
+  text: Dataset 8 76.8 40.9 0.36 4.25 97.1
+  printed: '97.1'
+  source:
+    recipe: metrica_events
+    metric: suite.sportec_Sportec_J03WMX.possession.per_state.dead.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: s5_4_2.76_3
+  where: 5.4.2 Possession
+  text: — team 1, team 2, duel or dead ball — in 76.3% of the frames, against 44.3%
+  printed: '76.3'
+  source:
+    derive: (x0 * f0 + x1 * f1 + x2 * f2 + x3 * f3) / (f0 + f1 + f2 + f3)
+    from:
+      f0: h.poss.1.frames
+      f1: h.poss.2.frames
+      f2: h.poss.3.frames
+      f3: h.poss.J03WMX.frames
+      x0: h.poss.1.ours_acc
+      x1: h.poss.2.ours_acc
+      x2: h.poss.3.ours_acc
+      x3: h.poss.J03WMX.ours_acc
+- id: s5_4_2.44_3
+  where: 5.4.2 Possession
+  text: dead ball — in 76.3% of the frames, against 44.3% for the nearest-player
+  printed: '44.3'
+  source:
+    derive: (x0 * f0 + x1 * f1 + x2 * f2 + x3 * f3) / (f0 + f1 + f2 + f3)
+    from:
+      f0: h.poss.1.frames
+      f1: h.poss.2.frames
+      f2: h.poss.3.frames
+      f3: h.poss.J03WMX.frames
+      x0: h.poss.1.base_acc
+      x1: h.poss.2.base_acc
+      x2: h.poss.3.base_acc
+      x3: h.poss.J03WMX.base_acc
+- id: s5_4_2.95_6
+  where: 5.4.2 Possession
+  text: and finds dead-ball periods with an F1 of 95.6.
+  printed: '95.6'
+  source:
+    derive: (x0 + x1 + x2 + x3) / 4
+    from:
+      x0: h.poss.1.dead_f1
+      x1: h.poss.2.dead_f1
+      x2: h.poss.3.dead_f1
+      x3: h.poss.J03WMX.dead_f1
+- id: s5_4_2.1_6
+  where: 5.4.2 Possession
+  text: match is close to the truth for both, off by 1.6 and 2.0 percentage points on
+  printed: '1.6'
+  source:
+    derive: (x0 + x1 + x2 + x3) / 4
+    from:
+      x0: h.poss.1.ours_share
+      x1: h.poss.2.ours_share
+      x2: h.poss.3.ours_share
+      x3: h.poss.J03WMX.ours_share
+- id: s5_4_2.2_0
+  where: 5.4.2 Possession
+  text: close to the truth for both, off by 1.6 and 2.0 percentage points on average,
+  printed: '2.0'
+  source:
+    derive: (x0 + x1 + x2 + x3) / 4
+    from:
+      x0: h.poss.1.base_share
+      x1: h.poss.2.base_share
+      x2: h.poss.3.base_share
+      x3: h.poss.J03WMX.base_share
+- id: s5_5_1.3738
+  where: 5.5.1 Events and statistics
+  text: score ours with the same rules on the same 3,738 passes and 68 shots (they
+  printed: 3,738
+  source:
+    recipe: metrica_protocol
+    metric: mp.passlike.gt
+    run_id: 2026-11-18T213421Z
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: s5_5_1.68
+  where: 5.5.1 Events and statistics
+  text: the same rules on the same 3,738 passes and 68 shots (they count 3,699 and
+  printed: '68'
+  source:
+    recipe: metrica_protocol
+    run_id: 2026-11-18T213421Z
+    metric: mp.shot.gt
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: table_11.73_3
+  where: Table 11
+  text: Pass precision 73.3 89.0
+  printed: '73.3'
+  source:
+    recipe: metrica_protocol
+    metric: mp.passlike.precision
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: table_11.68_9
+  where: Table 11
+  text: recall 68.9 90.0
+  printed: '68.9'
+  source:
+    recipe: metrica_protocol
+    metric: mp.passlike.recall
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: table_11.71_0
+  where: Table 11
+  text: F1 71.0 89.0
+  printed: '71.0'
+  source:
+    recipe: metrica_protocol
+    metric: mp.passlike.f1
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: table_11.54_5
+  where: Table 11
+  text: Shot precision 54.5 65.0
+  printed: '54.5'
+  source:
+    recipe: metrica_protocol
+    metric: mp.shot.precision
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: table_11.61_8
+  where: Table 11
+  text: recall 61.8 65.0
+  printed: '61.8'
+  source:
+    recipe: metrica_protocol
+    metric: mp.shot.recall
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: table_11.57_9
+  where: Table 11
+  text: F1 57.9 65.0
+  printed: '57.9'
+  source:
+    recipe: metrica_protocol
+    metric: mp.shot.f1
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: s5_5_1.57_9
+  where: 5.5.1 Events and statistics
+  text: Our shots reach an F1 of 57.9 against 65.0, and 65.0 on the
+  printed: '57.9'
+  source:
+    recipe: metrica_protocol
+    metric: mp.shot.f1
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: s5_5_1.71_0
+  where: 5.5.1 Events and statistics
+  text: on the third match alone; our passes reach 71.0 against 89.0 (67.5 on the
+  printed: '71.0'
+  source:
+    recipe: metrica_protocol
+    metric: mp.pass.f1
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: s5_5_1.71_0__2
+  where: 5.5.1 Events and statistics
+  text: 'is dated: our pass category alone reaches 71.0 within 500 ms and 77.8 within'
+  printed: '71.0'
+  source:
+    recipe: metrica_protocol
+    metric: mp.pass.f1
+    run_id: 2026-11-18T213421Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      tol: 0.5
+- id: s5_5_1.77_8
+  where: 5.5.1 Events and statistics
+  text: alone reaches 71.0 within 500 ms and 77.8 within 2 s on the same
+  printed: '77.8'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.pass.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: s5_5_1.96_2
+  where: 5.5.1 Events and statistics
+  text: most reliable — on Dataset 7 corners reach 96.2, throw-ins 92.0 and kick-offs
+  printed: '96.2'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.corner.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: s5_5_1.92_0
+  where: 5.5.1 Events and statistics
+  text: — on Dataset 7 corners reach 96.2, throw-ins 92.0 and kick-offs 94.1 — while
+  printed: '92.0'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.throw_in.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: s5_5_1.94_1
+  where: 5.5.1 Events and statistics
+  text: reach 96.2, throw-ins 92.0 and kick-offs 94.1 — while crosses and
+  printed: '94.1'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.kickoff.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.3585
+  where: Table 12
+  text: Pass 3,585 77.8 883 65.2
+  printed: 3,585
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.pass.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.77_8
+  where: Table 12
+  text: Pass 3,585 77.8 883 65.2
+  printed: '77.8'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.pass.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.883
+  where: Table 12
+  text: Pass 3,585 77.8 883 65.2
+  printed: '883'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.pass.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.65_2
+  where: Table 12
+  text: Pass 3,585 77.8 883 65.2
+  printed: '65.2'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.pass.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.68
+  where: Table 12
+  text: Shot 68 60.7 20 39.1
+  printed: '68'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.shot.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.60_7
+  where: Table 12
+  text: Shot 68 60.7 20 39.1
+  printed: '60.7'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.shot.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.20
+  where: Table 12
+  text: Shot 68 60.7 20 39.1
+  printed: '20'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.shot.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.39_1
+  where: Table 12
+  text: Shot 68 60.7 20 39.1
+  printed: '39.1'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.shot.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.44
+  where: Table 12
+  text: Cross 44 23.3 — —
+  printed: '44'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.cross.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.23_3
+  where: Table 12
+  text: Cross 44 23.3 — —
+  printed: '23.3'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.cross.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.434
+  where: Table 12
+  text: Interception 434 22.3 — —
+  printed: '434'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.interception.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.22_3
+  where: Table 12
+  text: Interception 434 22.3 — —
+  printed: '22.3'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.interception.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.26
+  where: Table 12
+  text: Corner 26 96.2 10 95.2
+  printed: '26'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.corner.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.96_2
+  where: Table 12
+  text: Corner 26 96.2 10 95.2
+  printed: '96.2'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.corner.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.10
+  where: Table 12
+  text: Corner 26 96.2 10 95.2
+  printed: '10'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.corner.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.95_2
+  where: Table 12
+  text: Corner 26 96.2 10 95.2
+  printed: '95.2'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.corner.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.109
+  where: Table 12
+  text: Throw-in 109 92.0 52 76.2
+  printed: '109'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.throw_in.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.92_0
+  where: Table 12
+  text: Throw-in 109 92.0 52 76.2
+  printed: '92.0'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.throw_in.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.52
+  where: Table 12
+  text: Throw-in 109 92.0 52 76.2
+  printed: '52'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.throw_in.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.76_2
+  where: Table 12
+  text: Throw-in 109 92.0 52 76.2
+  printed: '76.2'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.throw_in.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.33
+  where: Table 12
+  text: Goal kick 33 71.7 14 34.5
+  printed: '33'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.goal_kick.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.71_7
+  where: Table 12
+  text: Goal kick 33 71.7 14 34.5
+  printed: '71.7'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.goal_kick.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.14
+  where: Table 12
+  text: Goal kick 33 71.7 14 34.5
+  printed: '14'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.goal_kick.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.34_5
+  where: Table 12
+  text: Goal kick 33 71.7 14 34.5
+  printed: '34.5'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.goal_kick.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.89
+  where: Table 12
+  text: Free kick 89 79.4 20 53.7
+  printed: '89'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.free_kick.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.79_4
+  where: Table 12
+  text: Free kick 89 79.4 20 53.7
+  printed: '79.4'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.free_kick.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.20__2
+  where: Table 12
+  text: Free kick 89 79.4 20 53.7
+  printed: '20'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.free_kick.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.53_7
+  where: Table 12
+  text: Free kick 89 79.4 20 53.7
+  printed: '53.7'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.free_kick.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.17
+  where: Table 12
+  text: Kick-off 17 94.1 5 80.0
+  printed: '17'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.kickoff.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.94_1
+  where: Table 12
+  text: Kick-off 17 94.1 5 80.0
+  printed: '94.1'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.kickoff.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.5
+  where: Table 12
+  text: Kick-off 17 94.1 5 80.0
+  printed: '5'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.kickoff.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.80_0
+  where: Table 12
+  text: Kick-off 17 94.1 5 80.0
+  printed: '80.0'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.kickoff.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.11
+  where: Table 12
+  text: Goal 11 90.0 2 66.7
+  printed: '11'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.goal.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.90_0
+  where: Table 12
+  text: Goal 11 90.0 2 66.7
+  printed: '90.0'
+  source:
+    recipe: metrica_events
+    metric: events.metrica.pooled.goal.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.2
+  where: Table 12
+  text: Goal 11 90.0 2 66.7
+  printed: '2'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.goal.gt
+    run_id: 2026-11-18T213957Z
+    params:
+      games: 1,2,3
+      sportec: true
+- id: table_12.66_7
+  where: Table 12
+  text: Goal 11 90.0 2 66.7
+  printed: '66.7'
+  source:
+    recipe: metrica_events
+    metric: events.sportec.pooled.goal.f1
+    run_id: 2026-11-18T213957Z
+    scale: 100.0
+    params:
+      games: 1,2,3
+      sportec: true
+- id: s5_5_2.14298
+  where: 5.5.2 Expected values
+  text: The xG model is scored on 14,298 held-out shots of Dataset 9,
+  printed: 14,298
+  source:
+    recipe: xg_analysis
+    metric: xga.test_shots
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: table_13.0_741
+  where: Table 13
+  text: et al., 2021) distance and angle to goal 0.741 0.287
+  printed: '0.741'
+  source:
+    recipe: xg_analysis
+    metric: xga.baseline_dist_angle.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: table_13.0_287
+  where: Table 13
+  text: al., 2021) distance and angle to goal 0.741 0.287
+  printed: '0.287'
+  source:
+    recipe: xg_analysis
+    metric: xga.baseline_dist_angle.log_loss
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: table_13.0_805
+  where: Table 13
+  text: (StatsBomb, 2024) provider annotations 0.805 0.260
+  printed: '0.805'
+  source:
+    recipe: xg_analysis
+    metric: xga.statsbomb.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: table_13.0_260
+  where: Table 13
+  text: (StatsBomb, 2024) provider annotations 0.805 0.260
+  printed: '0.260'
+  source:
+    recipe: xg_analysis
+    metric: xga.statsbomb.log_loss
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: table_13.0_797
+  where: Table 13
+  text: trees camera-reproducible features only 0.797 0.263
+  printed: '0.797'
+  source:
+    recipe: xg_analysis
+    metric: xga.ours.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: table_13.0_263
+  where: Table 13
+  text: camera-reproducible features only 0.797 0.263
+  printed: '0.263'
+  source:
+    recipe: xg_analysis
+    metric: xga.ours.log_loss
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s5_5_2.0_797
+  where: 5.5.2 Expected values
+  text: Ours reaches an AUC of 0.797 and a log loss of 0.263,
+  printed: '0.797'
+  source:
+    recipe: xg_analysis
+    metric: xga.ours.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s5_5_2.0_263
+  where: 5.5.2 Expected values
+  text: reaches an AUC of 0.797 and a log loss of 0.263, against 0.805 and 0.260 for
+  printed: '0.263'
+  source:
+    recipe: xg_analysis
+    metric: xga.ours.log_loss
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s5_5_2.0_805
+  where: 5.5.2 Expected values
+  text: of 0.797 and a log loss of 0.263, against 0.805 and 0.260 for the commercial
+  printed: '0.805'
+  source:
+    recipe: xg_analysis
+    metric: xga.statsbomb.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s5_5_2.0_260
+  where: 5.5.2 Expected values
+  text: and a log loss of 0.263, against 0.805 and 0.260 for the commercial model and
+  printed: '0.260'
+  source:
+    recipe: xg_analysis
+    metric: xga.statsbomb.log_loss
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s5_5_2.0_741
+  where: 5.5.2 Expected values
+  text: '0.805 and 0.260 for the commercial model and 0.741 and 0.287 for the reference:'
+  printed: '0.741'
+  source:
+    recipe: xg_analysis
+    metric: xga.baseline_dist_angle.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s5_5_2.0_287
+  where: 5.5.2 Expected values
+  text: '0.260 for the commercial model and 0.741 and 0.287 for the reference: it'
+  printed: '0.287'
+  source:
+    recipe: xg_analysis
+    metric: xga.baseline_dist_angle.log_loss
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s6.24_9
+  where: 6 Conclusion
+  text: clips of SoccerNet-GSR the chain runs at 24.9 frames per second, against
+  printed: '24.9'
+  source:
+    recipe: gsr_perception
+    metric: runner.fps
+    run_id: 2026-10-24T195045Z
+    params:
+      split: test
+- id: s6.1_1
+  where: 6 Conclusion
+  text: runs at 24.9 frames per second, against 1.1 for the published baseline,
+  printed: '1.1'
+  source:
+    external: gsr_baseline.fps
+- id: s6.46_2
+  where: 6 Conclusion
+  text: stage it reaches a position-only GS-HOTA of 46.2, against 42.65; its
+  printed: '46.2'
+  source:
+    recipe: gsr_gshota
+    metric: gshota.pitch_only.person.HOTA
+    run_id: 2026-11-18T214717Z
+    params:
+      registration: nbjw_tswc
+      split: test
+- id: s6.42_65
+  where: 6 Conclusion
+  text: a position-only GS-HOTA of 46.2, against 42.65; its possession model is
+  printed: '42.65'
+  source:
+    external: gsr_baseline.test.pitch_only
+- id: s6.76_3
+  where: 6 Conclusion
+  text: 42.65; its possession model is correct in 76.3% of the frames of the four
+  printed: '76.3'
+  source:
+    derive: (x0 * f0 + x1 * f1 + x2 * f2 + x3 * f3) / (f0 + f1 + f2 + f3)
+    from:
+      f0: h.poss.1.frames
+      f1: h.poss.2.frames
+      f2: h.poss.3.frames
+      f3: h.poss.J03WMX.frames
+      x0: h.poss.1.ours_acc
+      x1: h.poss.2.ours_acc
+      x2: h.poss.3.ours_acc
+      x3: h.poss.J03WMX.ours_acc
+- id: s6.44_3
+  where: 6 Conclusion
+  text: of the frames of the four matches, against 44.3% for a nearest-player rule;
+  printed: '44.3'
+  source:
+    derive: (x0 * f0 + x1 * f1 + x2 * f2 + x3 * f3) / (f0 + f1 + f2 + f3)
+    from:
+      f0: h.poss.1.frames
+      f1: h.poss.2.frames
+      f2: h.poss.3.frames
+      f3: h.poss.J03WMX.frames
+      x0: h.poss.1.base_acc
+      x1: h.poss.2.base_acc
+      x2: h.poss.3.base_acc
+      x3: h.poss.J03WMX.base_acc
+- id: s6.0_797
+  where: 6 Conclusion
+  text: its expected-goals model reaches an AUC of 0.797, close to the 0.805 of a
+  printed: '0.797'
+  source:
+    recipe: xg_analysis
+    metric: xga.ours.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0
+- id: s6.0_805
+  where: 6 Conclusion
+  text: model reaches an AUC of 0.797, close to the 0.805 of a commercial provider on
+  printed: '0.805'
+  source:
+    recipe: xg_analysis
+    metric: xga.statsbomb.auc
+    run_id: 2026-10-20T050704Z
+    params:
+      bootstrap: 2000
+      seed: 0

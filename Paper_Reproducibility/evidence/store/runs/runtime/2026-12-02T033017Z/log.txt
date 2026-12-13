@@ -1,0 +1,366 @@
+[evidence] run runtime/2026-12-02T033017Z  params={'engine_seconds': 180, 'precision_frames': 60}
+[evidence] $ C:\Python\Python312\python.exe -m tools.diagnose_perf
+MatchLens performance diagnostic
+Run on both machines and diff the output.
+
+====================================================================
+1 · HOST
+====================================================================
+OS          : Windows-11-10.0.26300-SP0
+Python      : 3.12.7  (C:\Python\Python312\python.exe)
+CPU         : AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+CPU cores   : 16 logical
+Power plan  : Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+GPU         : NVIDIA GeForce RTX 3050 Laptop GPU, 610.47, 60.00 W, 85.00 W, 2100 MHz, 4096 MiB
+              (fields: name, driver, default power limit, max power limit,
+               max SM clock, total memory)
+
+====================================================================
+2 · INFERENCE STACK
+====================================================================
+torch       : 2.9.1+cu130
+torch CUDA  : 13.0
+cuda avail  : True
+device      : NVIDIA GeForce RTX 3050 Laptop GPU
+tensorrt    : 10.14.1.48.post1
+onnxruntime : 1.28.0
+ultralytics : 8.4.7
+
+>> TensorRT IS importable -> engine path will be used.
+
+====================================================================
+3 · MODELS: EXPORTED SIZE vs INFERENCE SIZE
+====================================================================
+MATCHLENS_DETECT_IMGSZ override: <not set>
+Configured detect imgsz        : {'fast': 640, 'stable': 960, 'accurate': 1280}
+Packaged model cache dir       : C:\Users\GHASSAN\AppData\Local\MatchLens\models
+
+  [detection/fast]  base=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\small
+    OK .pt         20.4 MB
+    OK .onnx       38.7 MB
+    OK .engine     23.8 MB
+    engine exported at imgsz : [640, 640]
+    app infers at imgsz      : 640
+
+  [detection/stable]  base=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large
+    OK .pt         53.1 MB
+    -- .onnx   
+    -- .engine 
+
+  [detection/accurate]  base=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr
+    OK .pt         53.2 MB
+    -- .onnx   
+    -- .engine 
+
+  [keypoints/fast]  base=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\nano
+    OK .pt          5.5 MB
+    -- .onnx   
+    -- .engine 
+
+  [keypoints/accurate]  base=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small
+    OK .pt         20.4 MB
+    -- .onnx   
+    -- .engine 
+
+====================================================================
+4 · MEASURED DETECTOR COST (real demo frames)
+====================================================================
+frames: 72  shape: (1080, 1920, 3)  device: 0
+
+⚡ Loading cached TensorRT engine: small.engine
+[fast] imgsz=640  loaded=small.engine
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\small.engine for TensorRT inference...
+[12/02/2026-06:30:32] [TRT] [I] Loaded engine size: 22 MiB
+[12/02/2026-06:30:32] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +87, now: CPU 0, GPU 105 (MiB)
+    full frame @640         :   5.53 ms  (180.9 fps)
+    ball ROI crop @320       :   3.75 ms
+    alternating (both)       :  11.33 ms
+    shape-switch penalty     :  +2.05 ms  <-- dynamic-shape reconfig cost
+
+⚙️ Building TensorRT engine for large @960 (blocking)...
+Ultralytics 8.4.7  Python-3.12.7 torch-2.9.1+cu130 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+YOLO26l summary (fused): 190 layers, 24,748,824 parameters, 0 gradients, 86.1 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.pt' with input shape (1, 3, 960, 960) BCHW and output shape(s) (1, 300, 6) (50.6 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.19.1 opset 20...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  6.0s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.onnx' (96.0 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.14.1.48.post1...
+[12/02/2026-06:30:42] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:30:42] [TRT] [I] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 11206, GPU 1519 (MiB)
+[12/02/2026-06:30:42] [TRT] [I] ----------------------------------------------------------------
+[12/02/2026-06:30:42] [TRT] [I] Input filename:   D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.onnx
+[12/02/2026-06:30:42] [TRT] [I] ONNX IR version:  0.0.9
+[12/02/2026-06:30:42] [TRT] [I] Opset version:    20
+[12/02/2026-06:30:42] [TRT] [I] Producer name:    pytorch
+[12/02/2026-06:30:42] [TRT] [I] Producer version: 2.9.1
+[12/02/2026-06:30:42] [TRT] [I] Domain:           
+[12/02/2026-06:30:42] [TRT] [I] Model version:    0
+[12/02/2026-06:30:42] [TRT] [I] Doc string:       
+[12/02/2026-06:30:42] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.engine
+[12/02/2026-06:30:45] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +290, GPU +2, now: CPU 11835, GPU 1521 (MiB)
+[12/02/2026-06:30:48] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/02/2026-06:33:32] [TRT] [I] Compiler backend is used during engine build.
+[12/02/2026-06:35:23] [TRT] [I] Detected 1 inputs and 1 output network tensors.
+[12/02/2026-06:35:26] [TRT] [W] Profile kMIN values are not self-consistent. /model.23/TopK: length of reduction axis ((BROADCAST_SIZE (MUL_ADD E2 E3 (MUL_ADD (MUL_ADD 2 E0 2) (MUL_ADD 2 E1 2) (* (MUL_ADD 4 E0 4) (MUL_ADD 4 E1 4)))) (* 21 (* E2 E3))) where E0=(CEIL_DIV (+ height -32) 32) E1=(CEIL_DIV (+ width -32) 32) E2=(+ E0 1) E3=(+ E1 1)) is smaller than K (300) Condition '==' violated: 0 != 1. In nvinfer1::rt::ShapeMachineCode::execute::<lambda_1af79e2a64e2937bfa0b6ea5330904d2>::operator () at C:\_src\runtime\core\shapeMachine.cpp:638 Instruction: CHECK_EQUAL 0 1. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1101
+[12/02/2026-06:35:26] [TRT] [I] Total Host Persistent Memory: 968336 bytes
+[12/02/2026-06:35:26] [TRT] [I] Total Device Persistent Memory: 5531136 bytes
+[12/02/2026-06:35:26] [TRT] [I] Max Scratch Memory: 420249600 bytes
+[12/02/2026-06:35:26] [TRT] [I] [BlockAssignment] Started assigning block shifts. This will take 287 steps to complete.
+[12/02/2026-06:35:26] [TRT] [I] [BlockAssignment] Algorithm ShiftNTopDown took 16.8688ms to assign 11 blocks to 287 nodes requiring 670925312 bytes.
+[12/02/2026-06:35:26] [TRT] [I] Total Activation Memory: 670924800 bytes
+[12/02/2026-06:35:26] [TRT] [I] Total Weights Memory: 49547416 bytes
+[12/02/2026-06:35:27] [TRT] [I] Compiler backend is used during engine execution.
+[12/02/2026-06:35:27] [TRT] [I] Engine generation completed in 278.779 seconds.
+[12/02/2026-06:35:27] [TRT] [I] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 5 MiB, GPU 1907 MiB
+[34m[1mTensorRT:[0m export success  292.9s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.engine' (52.0 MB)
+
+Export complete (294.2s)
+Results saved to [1mD:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main[0m
+Predict:         yolo predict task=detect model=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.engine imgsz=960 half
+Validate:        yolo val task=detect model=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.engine imgsz=960 data=/workspace/Ghassan Dataset/data.yaml half 
+Visualize:       https://netron.app
+[stable] imgsz=960  loaded=large.engine
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\large.engine for TensorRT inference...
+[12/02/2026-06:35:28] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:35:28] [TRT] [I] Loaded engine size: 52 MiB
+[12/02/2026-06:35:29] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +645, now: CPU 2, GPU 803 (MiB)
+    full frame @960         :  15.58 ms  ( 64.2 fps)
+    ball ROI crop @320       :   6.88 ms
+    alternating (both)       :  22.91 ms
+    shape-switch penalty     :  +0.45 ms  
+
+⚙️ Building TensorRT engine for l_hr @1280 (blocking)...
+Ultralytics 8.4.7  Python-3.12.7 torch-2.9.1+cu130 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+YOLO26l summary (fused): 190 layers, 24,748,824 parameters, 0 gradients, 86.1 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.pt' with input shape (1, 3, 1280, 1280) BCHW and output shape(s) (1, 300, 6) (50.7 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.19.1 opset 20...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  5.7s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.onnx' (96.0 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.14.1.48.post1...
+[12/02/2026-06:35:38] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:35:38] [TRT] [I] ----------------------------------------------------------------
+[12/02/2026-06:35:38] [TRT] [I] Input filename:   D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.onnx
+[12/02/2026-06:35:38] [TRT] [I] ONNX IR version:  0.0.9
+[12/02/2026-06:35:38] [TRT] [I] Opset version:    20
+[12/02/2026-06:35:38] [TRT] [I] Producer name:    pytorch
+[12/02/2026-06:35:38] [TRT] [I] Producer version: 2.9.1
+[12/02/2026-06:35:38] [TRT] [I] Domain:           
+[12/02/2026-06:35:38] [TRT] [I] Model version:    0
+[12/02/2026-06:35:38] [TRT] [I] Doc string:       
+[12/02/2026-06:35:38] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.engine
+[12/02/2026-06:35:39] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +124, GPU +0, now: CPU 11866, GPU 2579 (MiB)
+[12/02/2026-06:35:39] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/02/2026-06:35:43] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:43] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:43] [TRT] [W] Requested amount of GPU memory (3355443200 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:35:43] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 0 due to insufficient memory on requested size of 3355443200 detected for tactic 0x000000000000001c.
+[12/02/2026-06:35:43] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:43] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:43] [TRT] [W] Requested amount of GPU memory (3355443200 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:35:43] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 1 due to insufficient memory on requested size of 3355443200 detected for tactic 0x000000000000001d.
+[12/02/2026-06:35:43] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:43] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:43] [TRT] [W] Requested amount of GPU memory (3355443200 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:35:43] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 2 due to insufficient memory on requested size of 3355443200 detected for tactic 0x000000000000001e.
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [W] Requested amount of GPU memory (3355443200 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:35:44] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 0 due to insufficient memory on requested size of 3355443200 detected for tactic 0x000000000000001c.
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [W] Requested amount of GPU memory (3355443200 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:35:44] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 1 due to insufficient memory on requested size of 3355443200 detected for tactic 0x000000000000001d.
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [W] Requested amount of GPU memory (3355443200 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:35:44] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 2 due to insufficient memory on requested size of 3355443200 detected for tactic 0x000000000000001e.
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 3355443200 bytes.)
+[12/02/2026-06:35:44] [TRT] [W] Requested amount of GPU memory (3355443200 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:35:44] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 3 due to insufficient memory on requested size of 3355443200 detected for tactic 0x000000000000001f.
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [W] Requested amount of GPU memory (1678770176 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:36:41] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 34 due to insufficient memory on requested size of 1678770176 detected for tactic 0x000000020404064b.
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [W] Requested amount of GPU memory (1678770176 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:36:41] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 35 due to insufficient memory on requested size of 1678770176 detected for tactic 0x0000000204040650.
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [W] Requested amount of GPU memory (1678770176 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:36:41] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 38 due to insufficient memory on requested size of 1678770176 detected for tactic 0x0000000204040432.
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1678770176 bytes.)
+[12/02/2026-06:36:41] [TRT] [W] Requested amount of GPU memory (1678770176 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:36:41] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 39 due to insufficient memory on requested size of 1678770176 detected for tactic 0x00000002040405a8.
+[12/02/2026-06:38:00] [TRT] [I] Compiler backend is used during engine build.
+[12/02/2026-06:38:04] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1353711616 bytes.)
+[12/02/2026-06:38:04] [TRT] [W] Requested amount of GPU memory (1353711616 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:38:04] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 0 due to insufficient memory on requested size of 1353711616 detected for tactic 0x0000000000000000.
+[12/02/2026-06:38:12] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1353711616 bytes.)
+[12/02/2026-06:38:12] [TRT] [W] Requested amount of GPU memory (1353711616 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:38:12] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 0 due to insufficient memory on requested size of 1353711616 detected for tactic 0x0000000000000000.
+[12/02/2026-06:38:22] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1365245952 bytes.)
+[12/02/2026-06:38:22] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1365245952 bytes.)
+[12/02/2026-06:38:22] [TRT] [W] Requested amount of GPU memory (1365245952 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:38:22] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 238 due to insufficient memory on requested size of 1365245952 detected for tactic 0x000000021010064b.
+[12/02/2026-06:38:22] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1365245952 bytes.)
+[12/02/2026-06:38:22] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1365245952 bytes.)
+[12/02/2026-06:38:22] [TRT] [W] Requested amount of GPU memory (1365245952 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:38:22] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 239 due to insufficient memory on requested size of 1365245952 detected for tactic 0x0000000210100650.
+[12/02/2026-06:38:45] [TRT] [E] [virtualMemoryBuffer.cpp::nvinfer1::StdVirtualMemoryBufferImpl::resizePhysical::153] Error Code 2: OutOfMemory (Requested size was 1353711616 bytes.)
+[12/02/2026-06:38:45] [TRT] [W] Requested amount of GPU memory (1353711616 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[12/02/2026-06:38:45] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 0 due to insufficient memory on requested size of 1353711616 detected for tactic 0x0000000000000000.
+[12/02/2026-06:40:13] [TRT] [I] Detected 1 inputs and 1 output network tensors.
+[12/02/2026-06:40:15] [TRT] [W] Profile kMIN values are not self-consistent. /model.23/TopK: length of reduction axis ((BROADCAST_SIZE (MUL_ADD E2 E3 (MUL_ADD (MUL_ADD 2 E0 2) (MUL_ADD 2 E1 2) (* (MUL_ADD 4 E0 4) (MUL_ADD 4 E1 4)))) (* 21 (* E2 E3))) where E0=(CEIL_DIV (+ height -32) 32) E1=(CEIL_DIV (+ width -32) 32) E2=(+ E0 1) E3=(+ E1 1)) is smaller than K (300) Condition '==' violated: 0 != 1. In nvinfer1::rt::ShapeMachineCode::execute::<lambda_1af79e2a64e2937bfa0b6ea5330904d2>::operator () at C:\_src\runtime\core\shapeMachine.cpp:638 Instruction: CHECK_EQUAL 0 1. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1101
+[12/02/2026-06:40:15] [TRT] [I] Total Host Persistent Memory: 958704 bytes
+[12/02/2026-06:40:15] [TRT] [I] Total Device Persistent Memory: 0 bytes
+[12/02/2026-06:40:15] [TRT] [I] Max Scratch Memory: 660275200 bytes
+[12/02/2026-06:40:15] [TRT] [I] [BlockAssignment] Started assigning block shifts. This will take 297 steps to complete.
+[12/02/2026-06:40:15] [TRT] [I] [BlockAssignment] Algorithm ShiftNTopDown took 18.0934ms to assign 12 blocks to 297 nodes requiring 1105921024 bytes.
+[12/02/2026-06:40:15] [TRT] [I] Total Activation Memory: 1105920000 bytes
+[12/02/2026-06:40:15] [TRT] [I] Total Weights Memory: 49540104 bytes
+[12/02/2026-06:40:15] [TRT] [I] Compiler backend is used during engine execution.
+[12/02/2026-06:40:15] [TRT] [I] Engine generation completed in 275.973 seconds.
+[12/02/2026-06:40:15] [TRT] [I] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 5 MiB, GPU 1907 MiB
+[34m[1mTensorRT:[0m export success  284.2s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.engine' (51.8 MB)
+
+Export complete (284.9s)
+Results saved to [1mD:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main[0m
+Predict:         yolo predict task=detect model=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.engine imgsz=1280 half
+Validate:        yolo val task=detect model=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.engine imgsz=1280 data=/Ghassan Dataset/data.yaml half 
+Visualize:       https://netron.app
+[accurate] imgsz=1280  loaded=l_hr.engine
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\l_hr.engine for TensorRT inference...
+[12/02/2026-06:40:17] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:40:17] [TRT] [I] Loaded engine size: 51 MiB
+[12/02/2026-06:40:17] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +1055, now: CPU 2, GPU 1799 (MiB)
+    full frame @1280        :  24.40 ms  ( 41.0 fps)
+    ball ROI crop @320       :   9.47 ms
+    alternating (both)       :  32.26 ms
+    shape-switch penalty     :  -1.62 ms  
+
+
+====================================================================
+DONE — send this whole output for comparison
+====================================================================
+UserWarning: Exporting aten::index operator of advanced indexing in opset 20 is achieved by combination of multiple ONNX operators, including Reshape, Transpose, Concat, and Gather. If indices include negative values, the exported graph will produce incorrect results.
+
+[evidence] $ C:\Python\Python312\python.exe -m tools.diagnose_precision --frames 60
+frames=60  model=fast  imgsz=640  backend=tensorrt  conf=0.1  iou=0.5
+
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\small.engine for TensorRT inference...
+[12/02/2026-06:40:35] [TRT] [I] Loaded engine size: 22 MiB
+[12/02/2026-06:40:35] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +87, now: CPU 0, GPU 105 (MiB)
+class         pytorch   engine  matched   recall  precision    Δconf
+--------------------------------------------------------------------
+ball               20       20       20    1.000      1.000   +0.000
+goalkeeper         10       10       10    1.000      1.000   +0.003
+player           1289     1289     1288    0.999      0.999   +0.000
+referee           185      185      184    0.995      0.995   +0.004
+--------------------------------------------------------------------
+ALL              1504     1504     1502    0.999      0.999
+
+recall    = engine found this fraction of the PyTorch detections
+precision = this fraction of engine detections exist in PyTorch
+Δconf     = mean confidence shift on matched boxes (engine - pytorch)
+
+[evidence] $ C:\Python\Python312\python.exe -m evidence.bench_engine --output stats --seconds 180
+⏳ Loading YOLO Models into GPU...
+🖥️  CPU     : AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD  (vendor: amd)
+🎮 GPU     : NVIDIA GeForce RTX 3050 Laptop GPU
+⚙️  Backend : tensorrt  (device=0, half=True)
+⚡ Loading cached TensorRT engine: small.engine
+⚙️ small: no cached engine — starting on PyTorch GPU now, compiling TensorRT @640 in the background.
+🎯 Tracking: optimized (custom pipeline)
+🎯 Attempting to open Demo Video: D:/University/5th year/Cleaned Graduation project/Paper1_GitHub_Reproducibility/backend/assets/demo_video.mp4
+✅ OpenCV successfully opened the file!
+📹 Source: 1920x1080 @ 25.00 fps (output: stats, display: info)
+✅ Ball interpolation: 30 frames (~1.2s latency, info mode)
+Ultralytics 8.4.7  Python-3.12.7 torch-2.9.1+cu130 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+✅ Eventer initialized — match_id=match_1796182843 @ 25.00 fps
+🗂️  Recording match to D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\matches\match_1796182843
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\small.engine for TensorRT inference...
+[12/02/2026-06:40:43] [TRT] [I] Loaded engine size: 22 MiB
+[12/02/2026-06:40:43] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +87, now: CPU 0, GPU 105 (MiB)
+YOLO26s summary (fused): 122 layers, 9,477,564 parameters, 0 gradients, 20.6 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 300, 6) (19.5 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.19.1 opset 20...
+✅ Team colors locked (HSV H+S)
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  3.9s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx' (37.1 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.14.1.48.post1...
+[12/02/2026-06:40:48] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:40:48] [TRT] [I] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 11006, GPU 1243 (MiB)
+[12/02/2026-06:40:49] [TRT] [I] ----------------------------------------------------------------
+[12/02/2026-06:40:49] [TRT] [I] Input filename:   D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx
+[12/02/2026-06:40:49] [TRT] [I] ONNX IR version:  0.0.9
+[12/02/2026-06:40:49] [TRT] [I] Opset version:    20
+[12/02/2026-06:40:49] [TRT] [I] Producer name:    pytorch
+[12/02/2026-06:40:49] [TRT] [I] Producer version: 2.9.1
+[12/02/2026-06:40:49] [TRT] [I] Domain:           
+[12/02/2026-06:40:49] [TRT] [I] Model version:    0
+[12/02/2026-06:40:49] [TRT] [I] Doc string:       
+[12/02/2026-06:40:49] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.engine
+[12/02/2026-06:40:49] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +328, GPU +2, now: CPU 11651, GPU 1245 (MiB)
+[12/02/2026-06:40:52] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+⏱ PROFILE avg over 100 frames | wait 0.4ms | detect 29.9ms | pitch 13.8ms | track 7.9ms | map 0.0ms | teams 9.6ms | events 0.2ms | draw 0.0ms | total 63.4ms -> 15.8 FPS (excl. wait)
+ℹ️  Referee kit color too close to a team kit (separation 0.17 < 0.25) — player/referee color arbitration disabled.
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 32.0ms | pitch 5.3ms | track 7.0ms | map 0.5ms | teams 1.3ms | events 0.6ms | draw 0.0ms | total 46.8ms -> 21.3 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.6ms | pitch 1.4ms | track 6.5ms | map 0.2ms | teams 0.9ms | events 0.6ms | draw 0.0ms | total 20.4ms -> 49.0 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.8ms | pitch 1.5ms | track 6.5ms | map 0.1ms | teams 0.9ms | events 0.6ms | draw 0.0ms | total 20.7ms -> 48.4 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 11.1ms | pitch 1.5ms | track 6.6ms | map 0.1ms | teams 1.0ms | events 0.7ms | draw 0.0ms | total 21.4ms -> 46.8 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+📹 Video stream ended naturally
+✅ Video capture released
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 12.1ms | pitch 1.3ms | track 6.5ms | map 0.1ms | teams 1.0ms | events 0.6ms | draw 0.0ms | total 22.0ms -> 45.5 FPS (excl. wait)
+⏳ Draining buffered frames before shutdown...
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.8ms | pitch 1.1ms | track 6.5ms | map 0.1ms | teams 1.0ms | events 0.6ms | draw 0.0ms | total 20.3ms -> 49.2 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+📦 Eventer shut down cleanly — match_id=match_1796182843
+💾 Match match_1796182843 saved — 28 events, 2 stats snapshots -> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\matches\match_1796182843
+🧹 Starting engine cleanup...
+✅ CUDA cache cleared
+✅ Engine cleanup complete
+EVIDENCE_JSON {"video": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\assets\\demo_video.mp4", "output": "stats", "detection_model": "fast", "frames_measured": 659, "seconds_measured": 17.780322790145874, "throughput_fps": 37.06344411054381, "ms_per_frame": 26.980762959250185, "seconds_to_last_frame": 16.779027223587036, "tail_seconds": 1.001295566558838, "throughput_fps_to_last_frame": 39.275220858668966, "ms_per_frame_to_last_frame": 25.461346318037993, "instant_fps_median": 45.15, "instant_fps_p10": 17.5, "instant_fps_p90": 61.2}
+UserWarning: Exporting aten::index operator of advanced indexing in opset 20 is achieved by combination of multiple ONNX operators, including Reshape, Transpose, Concat, and Gather. If indices include negative values, the exported graph will produce incorrect results.
+

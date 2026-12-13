@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use these data, results or evidence, please cite the paper."
+title: "A Layered Methodology for Football Game-State Reconstruction and Analysis from a Single Tactical Camera: datasets, results and evidence"
+type: dataset
+repository: "https://github.com/Mahmoud-Ramzi5/Paper1_GSR"
+authors:
+  - given-names: Mahmoud
+    family-names: Ramzi
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+  - given-names: Hisham
+    family-names: Alzain
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+  - given-names: Mohamad Ghassan
+    family-names: Alkhani
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+  - given-names: Mohamed
+    family-names: Almajzoub
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+  - given-names: Khalil Arabi
+    family-names: Katbi
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+  - given-names: Zakaria
+    family-names: Safi
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+  - given-names: Madhat
+    family-names: Alsoos
+    affiliation: "Department of Artificial Intelligence, Faculty of Information Technology Engineering, Damascus University"
+preferred-citation:
+  type: article
+  title: "A Layered Methodology for Football Game-State Reconstruction and Analysis from a Single Tactical Camera"
+  authors:
+    - given-names: Mahmoud
+      family-names: Ramzi
+    - given-names: Hisham
+      family-names: Alzain
+    - given-names: Mohamad Ghassan
+      family-names: Alkhani
+    - given-names: Mohamed
+      family-names: Almajzoub
+    - given-names: Khalil Arabi
+      family-names: Katbi
+    - given-names: Zakaria
+      family-names: Safi
+    - given-names: Madhat
+      family-names: Alsoos
+  year: 2026

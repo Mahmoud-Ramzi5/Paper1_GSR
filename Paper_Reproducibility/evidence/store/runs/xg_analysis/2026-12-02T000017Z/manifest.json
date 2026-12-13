@@ -1,0 +1,87 @@
+{
+  "code_ref": null,
+  "command_line": [
+    "C:\\Python\\Python312\\python.exe",
+    "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\evidence\\__main__.py",
+    "run",
+    "xg_analysis"
+  ],
+  "environment": {
+    "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+    "cpu_logical_cores": 16,
+    "git": {
+      "branch": null,
+      "commit": null,
+      "diff_sha256": null,
+      "dirty": null,
+      "dirty_files": [],
+      "untracked_files": []
+    },
+    "gpus": [
+      {
+        "default_power_limit": "60.00 W",
+        "driver": "610.47",
+        "max_sm_clock": "2100 MHz",
+        "memory": "4096 MiB",
+        "name": "NVIDIA GeForce RTX 3050 Laptop GPU"
+      }
+    ],
+    "packages": {
+      "PyYAML": "6.0.3",
+      "SoccerNet": null,
+      "boxmot": "16.0.9",
+      "kloppy": "3.19.1",
+      "numpy": "2.2.6",
+      "onnxruntime": null,
+      "opencv-python": "4.13.0.90",
+      "pandas": "2.3.3",
+      "pyarrow": "22.0.0",
+      "scipy": "1.16.3",
+      "supervision": "0.27.0",
+      "tensorrt": "10.14.1.48.post1",
+      "torch": "2.9.1+cu130",
+      "ultralytics": "8.4.7"
+    },
+    "packages_fingerprint": "3b7374426bbb5ef12627b8b22d46b6bd42c7d309def4f99d149c5c9ed337c98d",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "python_executable": "C:\\Python\\Python312\\python.exe",
+    "torch": {
+      "cuda": "13.0",
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "version": "2.9.1+cu130"
+    }
+  },
+  "error": null,
+  "finished_utc": "2026-12-02T00:01:12.798943+00:00",
+  "inputs": {
+    "xg_dataset.parquet": {
+      "bytes": 8071520,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\xg_dataset.parquet",
+      "sha256": "26c4aaaf361ebabc4ec86335a9833fbf59875531da9de6627565ecc0ee25b62c"
+    },
+    "xg_model.json": {
+      "bytes": 345065,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\analytics\\artifacts\\xg_model.json",
+      "sha256": "99630bea9731ecca2b04a08a1e07e283669ba808b3aa5ca301a34e85e86a5389"
+    },
+    "xg_model_unmasked.json": {
+      "bytes": 266920,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_unmasked\\xg_model_unmasked.json",
+      "sha256": "e06988789fbad2da7bee1e576a9c1bc2d0d485faf7424b75ce9e2ed16d88346f"
+    }
+  },
+  "notes": [
+    "command (5s, rc=0): C:\\Python\\Python312\\python.exe -m training.value_models.build_dataset --shots D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\shots.parquet --matches D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\matches.parquet --out D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_unmasked\\xg_dataset_unmasked.parquet",
+    "command (5s, rc=0): C:\\Python\\Python312\\python.exe -m training.value_models.train_xg --dataset D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_unmasked\\xg_dataset_unmasked.parquet --out D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_unmasked\\xg_model_unmasked.json --report D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_unmasked\\report_unmasked.json"
+  ],
+  "params": {
+    "bootstrap": 2000,
+    "seed": 0
+  },
+  "recipe": "xg_analysis",
+  "run_id": "2026-12-02T000017Z",
+  "started_utc": "2026-12-02T00:00:17.975801+00:00",
+  "status": "ok"
+}

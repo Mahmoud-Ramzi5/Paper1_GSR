@@ -1,0 +1,18 @@
+frames=60  model=fast  imgsz=640  backend=tensorrt  conf=0.1  iou=0.5
+
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-23:08:02] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-23:08:03] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+class         pytorch   engine  matched   recall  precision    Δconf
+--------------------------------------------------------------------
+ball               20       20       20    1.000      1.000   +0.000
+goalkeeper         10       10       10    1.000      1.000   +0.000
+player           1289     1289     1288    0.999      0.999   +0.000
+referee           185      185      185    1.000      1.000   -0.000
+--------------------------------------------------------------------
+ALL              1504     1504     1503    0.999      0.999
+
+recall    = engine found this fraction of the PyTorch detections
+precision = this fraction of engine detections exist in PyTorch
+Δconf     = mean confidence shift on matched boxes (engine - pytorch)

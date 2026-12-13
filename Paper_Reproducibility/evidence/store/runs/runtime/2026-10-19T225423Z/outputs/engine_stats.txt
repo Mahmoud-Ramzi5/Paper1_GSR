@@ -1,0 +1,55 @@
+⏳ Loading YOLO Models into GPU...
+🖥️  CPU     : AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD  (vendor: amd)
+🎮 GPU     : NVIDIA GeForce RTX 4080 Laptop GPU
+⚙️  Backend : tensorrt  (device=0, half=True)
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+🎯 Tracking: optimized (custom pipeline)
+🎯 Attempting to open Demo Video: D:/Projects/University/footballtactics/backend/assets/demo_video.mp4
+✅ OpenCV successfully opened the file!
+📹 Source: 1920x1080 @ 25.00 fps (output: stats, display: info)
+✅ Ball interpolation: 30 frames (~1.2s latency, info mode)
+✅ Eventer initialized — match_id=match_1792450498 @ 25.00 fps
+🗂️  Recording match to D:\Projects\University\footballtactics\backend\matches\match_1792450498
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-01:54:59] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-01:54:59] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[10/20/2026-01:54:59] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-01:54:59] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-01:54:59] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+✅ Team colors locked (HSV H+S)
+⏱ PROFILE avg over 100 frames | wait 0.4ms | detect 21.1ms | pitch 2.8ms | track 2.8ms | map 0.0ms | teams 0.7ms | events 0.1ms | draw 0.0ms | total 28.4ms -> 35.2 FPS (excl. wait)
+ℹ️  Referee kit color too close to a team kit (separation 0.18 < 0.25) — player/referee color arbitration disabled.
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 9.4ms | pitch 0.5ms | track 7.4ms | map 0.4ms | teams 1.1ms | events 0.5ms | draw 0.0ms | total 19.6ms -> 51.1 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 8.7ms | pitch 0.4ms | track 6.9ms | map 0.2ms | teams 0.9ms | events 0.6ms | draw 0.0ms | total 18.0ms -> 55.4 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 9.1ms | pitch 0.3ms | track 7.2ms | map 0.1ms | teams 0.8ms | events 0.6ms | draw 0.0ms | total 18.4ms -> 54.3 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 8.3ms | pitch 0.5ms | track 7.4ms | map 0.1ms | teams 1.0ms | events 0.6ms | draw 0.0ms | total 18.1ms -> 55.3 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+📹 Video stream ended naturally
+✅ Video capture released
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 9.6ms | pitch 0.5ms | track 7.2ms | map 0.2ms | teams 0.9ms | events 0.6ms | draw 0.0ms | total 19.4ms -> 51.7 FPS (excl. wait)
+⏳ Draining buffered frames before shutdown...
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 11.0ms | pitch 0.6ms | track 7.1ms | map 0.1ms | teams 0.9ms | events 0.6ms | draw 0.0ms | total 20.6ms -> 48.6 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+📦 Eventer shut down cleanly — match_id=match_1792450498
+💾 Match match_1792450498 saved — 28 events, 2 stats snapshots -> D:\Projects\University\footballtactics\backend\matches\match_1792450498
+🧹 Starting engine cleanup...
+✅ CUDA cache cleared
+✅ Engine cleanup complete
+EVIDENCE_JSON {"video": "D:\\Projects\\University\\footballtactics\\backend\\assets\\demo_video.mp4", "output": "stats", "detection_model": "fast", "frames_measured": 650, "seconds_measured": 13.806962013244629, "throughput_fps": 47.07769887224093, "ms_per_frame": 21.24148002037635, "instant_fps_median": 51.95, "instant_fps_p10": 37.2, "instant_fps_p90": 67.8}

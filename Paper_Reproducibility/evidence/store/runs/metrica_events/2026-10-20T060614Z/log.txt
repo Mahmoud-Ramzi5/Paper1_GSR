@@ -1,0 +1,269 @@
+[evidence] run metrica_events/2026-10-20T060614Z  params={'games': '1,2', 'sportec': True, 'metrica_ref': '', 'at': 'd580903'}
+[evidence] $ C:\Python3.12.7\python.exe -m events.eval.run_benchmark --data D:\Projects\University\footballtactics\backend\data\evidence_work\metrica-sample-data\data --games 1,2 --json D:\Projects\University\footballtactics\backend\data\evidence_work\metrica_events_at_d580903\events_metrica.json --quiet   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\worktrees\d580903ec6dc\backend)
+
+>> replaying Sample_Game_1 (1,745 annotated events)
+⚙️  [Direction] Fallback locked for period 1: team 1 attacks +x, team 2 attacks -x
+⚙️  [Direction] Fallback locked for period 2: team 2 attacks +x, team 1 attacks -x
+
+============================================================================================
+  Sample_Game_1   |   145,006 frames   |   84s wall
+============================================================================================
+  matching: same category + same player + |dt| <= 2.0s, greedy one-to-one
+  ground-truth events scored: 1,353   predicted: 1,449
+  emitted but unscoreable (no Metrica ground truth): carry=290
+
+  Open play events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  pass            1026   906  752  154  274   83.0   73.3   77.7    90/94    85/85  FAIL
+  cross             17    14    0   14   17    0.0    0.0   17.6    86/39    70/45  FAIL
+  shot              24    50    0   50   24    0.0    0.0   50.0    78/53    75/65  FAIL
+  interception     185   378   74  304  111   19.6   40.0   63.8        -        -      
+  save               7     0    0    0    7      -    0.0    0.0        -        -      
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Set piece events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  kickoff            6     5    5    0    1  100.0   83.3   83.3  100/100  100/100  FAIL
+  penalty            0     0    0    0    0      -      -      -  100/100  100/100  n/a 
+  corner            11     8    8    0    3  100.0   72.7   72.7    97/97    90/90  FAIL
+  throw_in          28    28   27    1    1   96.4   96.4   96.4    95/92    88/88  PASS
+  goal_kick         13    23    9   14    4   39.1   69.2   69.2    95/96    90/90  FAIL
+  free_kick         32    36   30    6    2   83.3   93.8   96.9    82/89    70/80  PASS
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Goals
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  goal               4     1    0    1    4    0.0    0.0   25.0    96/91    95/95  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Open play + goals — rows: annotated, cols: predicted
+                         pass        cross         shot interception         save         goal         none
+  pass                    696            6           14           46            0            0          245
+  cross                    15            0            0            1            0            0            1
+  shot                     13            0            0            3            0            0            7
+  interception             25            0            3           62            0            0           92
+  save                      1            0            0            3            0            0            3
+  goal                      1            0            0            1            0            0            2
+  none                    155            8           33          262            0            1            0
+
+  Set pieces — rows: annotated, cols: predicted
+                   kickoff    corner  throw_in goal_kick free_kick      none
+  kickoff                5         0         0         0         0         1
+  corner                 0         8         1         0         0         2
+  throw_in               0         0        25         0         0         3
+  goal_kick              0         0         0         9         0         4
+  free_kick              0         0         0         0        21        11
+  none                   0         0         0         6         2         0
+
+  ball_in_play — ball absent when dead (Metrica-native — optimistic)
+  ----------------------------------------------------------------------------------------
+    frames scored          145,006
+    frame accuracy          95.2%   gate 95%   PASS
+    recall  in-play         93.7%
+    recall  dead            97.4%
+    GT transitions         309  (matched 204)
+    median transition err   0.44s   gate 0.5s   PASS
+
+  attacking direction
+  ----------------------------------------------------------------------------------------
+     period  team   locked@   frames   pred   ok
+          1     1        60       59      1   OK
+          1     2        60       59     -1   OK
+          2     1     71328       59     -1   OK
+          2     2     71328       59      1   OK
+    all correct: YES
+
+  possession hygiene (Phase 1 exit criterion)
+  ----------------------------------------------------------------------------------------
+    gains                          1,224
+    losses                         1,224
+    same-player loss->gain <1s   12   (  1.0% of losses)   gate 0   FAIL
+    Non-zero means the paper's loss condition 2 (lookahead to f_c) is missing;
+    a carry is fragmenting into pass-to-self pairs. See plan §1 / Phase 1.
+
+
+>> replaying Sample_Game_2 (1,935 annotated events)
+⚙️  [Direction] Fallback locked for period 1: team 2 attacks +x, team 1 attacks -x
+⚙️  [Direction] Fallback locked for period 2: team 1 attacks +x, team 2 attacks -x
+
+============================================================================================
+  Sample_Game_2   |   141,156 frames   |   79s wall
+============================================================================================
+  matching: same category + same player + |dt| <= 2.0s, greedy one-to-one
+  ground-truth events scored: 1,485   predicted: 1,601
+  emitted but unscoreable (no Metrica ground truth): carry=309
+
+  Open play events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  pass            1170  1066  868  198  302   81.4   74.2   79.4    90/94    85/85  FAIL
+  cross             15     8    0    8   15    0.0    0.0    0.0    86/39    70/45  FAIL
+  shot              24    37    0   37   24    0.0    0.0   62.5    78/53    75/65  FAIL
+  interception     176   386   48  338  128   12.4   27.3   62.5        -        -      
+  save               6     0    0    0    6      -    0.0    0.0        -        -      
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Set piece events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  kickoff            7     8    7    1    0   87.5  100.0  100.0  100/100  100/100  FAIL
+  penalty            1     1    1    0    0  100.0  100.0  100.0  100/100  100/100  PASS
+  corner             7     5    5    0    2  100.0   71.4   71.4    97/97    90/90  FAIL
+  throw_in          32    35   31    4    1   88.6   96.9   96.9    95/92    88/88  PASS
+  goal_kick         12    16   11    5    1   68.8   91.7   91.7    95/96    90/90  FAIL
+  free_kick         30    36   24   12    6   66.7   80.0   80.0    82/89    70/80  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Goals
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  goal               5     3    0    3    5    0.0    0.0   40.0    96/91    95/95  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Open play + goals — rows: annotated, cols: predicted
+                         pass        cross         shot interception         save         goal         none
+  pass                    825            4            7           36            0            0          281
+  cross                    11            0            0            0            0            0            4
+  shot                      8            0            0            3            0            0           13
+  interception             17            0            2           45            0            0          108
+  save                      0            0            0            3            0            0            3
+  goal                      1            0            0            1            0            0            3
+  none                    202            4           28          298            0            3            0
+
+  Set pieces — rows: annotated, cols: predicted
+                   kickoff   penalty    corner  throw_in goal_kick free_kick      none
+  kickoff                7         0         0         0         0         0         0
+  penalty                0         1         0         0         0         0         0
+  corner                 0         0         5         1         0         0         1
+  throw_in               0         0         0        27         0         1         4
+  goal_kick              0         0         0         0        11         0         1
+  free_kick              0         0         0         0         0        20         8
+  none                   0         0         0         0         0         7         0
+
+  ball_in_play — ball absent when dead (Metrica-native — optimistic)
+  ----------------------------------------------------------------------------------------
+    frames scored          141,156
+    frame accuracy          97.7%   gate 95%   PASS
+    recall  in-play         98.4%
+    recall  dead            96.7%
+    GT transitions         336  (matched 218)
+    median transition err   0.44s   gate 0.5s   PASS
+
+  attacking direction
+  ----------------------------------------------------------------------------------------
+     period  team   locked@   frames   pred   ok
+          1     1        60       59     -1   OK
+          1     2        60       59      1   OK
+          2     1     68001       59      1   OK
+          2     2     68001       59     -1   OK
+    all correct: YES
+
+  possession hygiene (Phase 1 exit criterion)
+  ----------------------------------------------------------------------------------------
+    gains                          1,361
+    losses                         1,361
+    same-player loss->gain <1s   29   (  2.1% of losses)   gate 0   FAIL
+    Non-zero means the paper's loss condition 2 (lookahead to f_c) is missing;
+    a carry is fragmenting into pass-to-self pairs. See plan §1 / Phase 1.
+
+  wrote D:\Projects\University\footballtactics\backend\data\evidence_work\metrica_events_at_d580903\events_metrica.json
+[evidence] $ C:\Python3.12.7\python.exe -m events.eval.run_benchmark --dataset sportec --games 1 --json D:\Projects\University\footballtactics\backend\data\evidence_work\metrica_events_at_d580903\events_sportec.json --quiet   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\worktrees\d580903ec6dc\backend)
+
+>> replaying Sportec J03WMX (1,005 annotated events)
+⚙️  [Direction] Fallback locked for period 1: team 2 attacks +x, team 1 attacks -x
+⚙️  [Direction] Fallback locked for period 2: team 1 attacks +x, team 2 attacks -x
+
+============================================================================================
+  Sportec J03WMX   |   145,967 frames   |   241s wall
+============================================================================================
+  matching: same category + same player + |dt| <= 2.0s, greedy one-to-one
+  ground-truth events scored: 1,007   predicted: 1,768
+  emitted but unscoreable (no Metrica ground truth): carry=298
+
+  Open play events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  pass             883  1118  647  471  236   57.9   73.3   84.9    90/94    85/85  FAIL
+  cross              0    13    0   13    0    0.0      -      -    86/39    70/45  FAIL
+  shot              20    38    3   35   17    7.9   15.0   15.0    78/53    75/65  FAIL
+  interception       0   504    0  504    0    0.0      -      -        -        -      
+  save               0     2    0    2    0    0.0      -      -        -        -      
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Set piece events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  kickoff            5     1    0    1    5    0.0    0.0    0.0  100/100  100/100  FAIL
+  penalty            1     0    0    0    1      -    0.0    0.0  100/100  100/100  FAIL
+  corner            10     7    1    6    9   14.3   10.0   10.0    97/97    90/90  FAIL
+  throw_in          52    27   11   16   41   40.7   21.2   36.5    95/92    88/88  FAIL
+  goal_kick         14     3    1    2   13   33.3    7.1    7.1    95/96    90/90  FAIL
+  free_kick         20    54    5   49   15    9.3   25.0   50.0    82/89    70/80  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Goals
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  goal               2     1    0    1    2    0.0    0.0    0.0    96/91    95/95  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Open play + goals — rows: annotated, cols: predicted
+                         pass        cross         shot interception         save         goal         none
+  pass                    634            1           16           19            0            0          213
+  cross                     0            0            0            0            0            0            0
+  shot                      1            0            3            1            0            0           15
+  interception              0            0            0            0            0            0            0
+  save                      0            0            0            0            0            0            0
+  goal                      0            0            0            0            0            0            2
+  none                    472           11           19          482            2            1            0
+
+  Set pieces — rows: annotated, cols: predicted
+                   kickoff   penalty    corner  throw_in goal_kick free_kick      none
+  kickoff                0         0         0         0         0         0         5
+  penalty                0         0         0         0         0         0         1
+  corner                 0         0         1         0         0         0         9
+  throw_in               0         0         3        11         0         4        21
+  goal_kick              0         0         0         0         1         0        13
+  free_kick              0         0         0         0         0         5        14
+  none                   1         0         3        16         2        45         0
+
+  ball_in_play — ball tracked throughout; ALIVE/DEAD from the source
+  ----------------------------------------------------------------------------------------
+    frames scored          145,967
+    frame accuracy          92.4%   gate 95%   FAIL
+    recall  in-play         98.9%
+    recall  dead            83.3%
+    GT transitions         205  (matched 167)
+    median transition err   0.44s   gate 0.5s   PASS
+
+  attacking direction
+  ----------------------------------------------------------------------------------------
+     period  team   locked@   frames   pred   ok
+          1     1     10059       59     -1   OK
+          1     2     10059       59      1   OK
+          2     1    100059       59      1   OK
+          2     2    100059       59     -1   OK
+    all correct: YES
+
+  possession hygiene (Phase 1 exit criterion)
+  ----------------------------------------------------------------------------------------
+    gains                          1,456
+    losses                         1,456
+    same-player loss->gain <1s   4   (  0.3% of losses)   gate 0   FAIL
+    Non-zero means the paper's loss condition 2 (lookahead to f_c) is missing;
+    a carry is fragmenting into pass-to-self pairs. See plan §1 / Phase 1.
+
+  wrote D:\Projects\University\footballtactics\backend\data\evidence_work\metrica_events_at_d580903\events_sportec.json
+[evidence] note: this commit predates the evaluation suite (evaluation/adapters/metrica_replay.py); only the event benchmark was run

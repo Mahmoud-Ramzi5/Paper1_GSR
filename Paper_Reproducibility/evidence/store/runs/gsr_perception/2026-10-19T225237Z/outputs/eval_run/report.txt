@@ -1,0 +1,358 @@
+
+============================================================================================
+  MATCHLENS EVALUATION   2026-10-20_001
+============================================================================================
+  commit ea5b40f7dc34f28e6e9a3ea14125e35b0da5b159  branch clean_merge
+  ** WORKING TREE DIRTY — this run is not reproducible **
+  started 2026-10-20T01:53:56
+
+  ==========================================================================================
+  clip: gsr_SNGS-116
+  ==========================================================================================
+
+  CALIBRATION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated events to score confidence against
+
+  DETECTION
+  ------------------------------------------------------------------------------------------
+    ball.detected=116   ball.gt_visible=724   ball.missed=608
+    frames_annotated_not_predicted=0   frames_scored=750
+
+    ball.longest_miss_gap_frames195.00  (lower is better)
+    ball.precision               55.0%
+    ball.recall                  16.0%
+    ball.recall.<16px             0.00
+    ball.recall.<32px             0.18
+    ball.recall.>=32px            0.31
+    goalkeeper.map50              0.0%
+    goalkeeper.map50_95           0.0%
+    goalkeeper.precision             -
+    goalkeeper.recall             0.0%
+    player.map50                 54.0%
+    player.map50_95              27.3%
+    player.precision             83.1%
+    player.recall                57.7%
+    referee.map50                38.8%
+    referee.map50_95             20.1%
+    referee.precision            90.6%
+    referee.recall               41.2%
+
+    failures (608): ball_miss=608
+
+  EVENTS
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated events; expected events.jsonl in the clip's annotation directory
+
+  IDENTITY
+  ------------------------------------------------------------------------------------------
+    duplicate_name_events=0   identity_changes=0   named_frames=0
+    player_frames_compared=5,016   track_minutes=7
+
+    accuracy_when_named           -
+    changes_per_player_minute  0.00  (lower is better)
+    coverage                   0.0%
+    duplicate_name_rate        0.0%  (lower is better)
+    unnamed_rate             100.0%  (lower is better)
+
+  POSSESSION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no possession annotations; expected possession.jsonl with a state per frame or frame range
+
+  PROJECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+
+  STATS
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated match totals; expected stats.json in the clip's annotation directory
+
+  TEAM
+  ------------------------------------------------------------------------------------------
+    boxes_compared=5,831   incorrect_locks=1   never_locked=4   role_flips=0
+    team_flips=0   tracks=24
+
+    accuracy_when_known         0.93
+    coverage                   95.9%
+    incorrect_lock_rate         4.2%  (lower is better)
+    lock_latency_median_frames  0.00  (lower is better)
+    lock_latency_median_s       0.00  (lower is better)
+    lock_latency_p95_frames     0.00  (lower is better)
+    role_accuracy_when_known    0.92
+    role_flips_per_track_hour   0.00  (lower is better)
+    team_flips_per_track_hour   0.00  (lower is better)
+    unknown_rate                4.1%  (lower is better)
+
+    failures (1): wrong_team_lock=1
+
+  role — rows: annotated, cols: predicted
+                     player    referee goalkeeper       none
+  player               5506         13          0          0
+  referee               203        241          0          0
+  goalkeeper            312          0          0          0
+  none                    0          0          0          0
+
+  TRACKING
+  ------------------------------------------------------------------------------------------
+    fn=4,714   fp=612   fragmentations=250   frames_scored=750   gt_tracks=26
+    id_switches=93   idfn=7,427   idfp=3,325   idtp=3,309   pred_tracks=24   tp=6,022
+
+    detection_precision          0.91
+    detection_recall             0.56
+    fragmentations_per_gt_track  9.62  (lower is better)
+    hota                        37.0%
+    hota_alpha50                42.5%
+    id_switches_per_gt_track     3.58  (lower is better)
+    idf1                        38.1%
+    idp                         49.9%
+    idr                         30.8%
+    mean_gt_track_length_frames412.92
+    mota                        49.5%
+
+    failures (93): id_switch=93
+
+  VALUE
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — the run dumped no events; the value models annotate events, so there is nothing to score until the event stage produces some
+
+  ==========================================================================================
+  clip: gsr_SNGS-117
+  ==========================================================================================
+
+  CALIBRATION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated events to score confidence against
+
+  DETECTION
+  ------------------------------------------------------------------------------------------
+    ball.detected=347   ball.gt_visible=780   ball.missed=433
+    frames_annotated_not_predicted=0   frames_scored=750
+
+    ball.longest_miss_gap_frames 56.00  (lower is better)
+    ball.precision               65.6%
+    ball.recall                  44.5%
+    ball.recall.<32px             0.46
+    ball.recall.>=32px            0.00
+    goalkeeper.map50              1.0%
+    goalkeeper.map50_95           0.6%
+    goalkeeper.precision        100.0%
+    goalkeeper.recall             0.9%
+    player.map50                 79.3%
+    player.map50_95              40.7%
+    player.precision             88.5%
+    player.recall                83.5%
+    referee.map50                50.4%
+    referee.map50_95             24.8%
+    referee.precision            89.6%
+    referee.recall               55.9%
+
+    failures (433): ball_miss=433
+
+  EVENTS
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated events; expected events.jsonl in the clip's annotation directory
+
+  IDENTITY
+  ------------------------------------------------------------------------------------------
+    duplicate_name_events=0   identity_changes=0   named_frames=0
+    player_frames_compared=5,784   track_minutes=7
+
+    accuracy_when_named           -
+    changes_per_player_minute  0.00  (lower is better)
+    coverage                   0.0%
+    duplicate_name_rate        0.0%  (lower is better)
+    unnamed_rate             100.0%  (lower is better)
+
+  POSSESSION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no possession annotations; expected possession.jsonl with a state per frame or frame range
+
+  PROJECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+
+  STATS
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated match totals; expected stats.json in the clip's annotation directory
+
+  TEAM
+  ------------------------------------------------------------------------------------------
+    boxes_compared=6,200   incorrect_locks=1   never_locked=6   role_flips=0
+    team_flips=0   tracks=25
+
+    accuracy_when_known         0.95
+    coverage                   93.7%
+    incorrect_lock_rate         4.0%  (lower is better)
+    lock_latency_median_frames  0.00  (lower is better)
+    lock_latency_median_s       0.00  (lower is better)
+    lock_latency_p95_frames     0.00  (lower is better)
+    role_accuracy_when_known    0.97
+    role_flips_per_track_hour   0.00  (lower is better)
+    team_flips_per_track_hour   0.00  (lower is better)
+    unknown_rate                6.3%  (lower is better)
+
+    failures (1): wrong_team_lock=1
+
+  role — rows: annotated, cols: predicted
+                     player    referee goalkeeper       none
+  player               6134         24          0          0
+  referee               109        466          0          0
+  goalkeeper             40          0          2          0
+  none                    0          0          0          0
+
+  TRACKING
+  ------------------------------------------------------------------------------------------
+    fn=2,009   fp=653   fragmentations=279   frames_scored=750   gt_tracks=29
+    id_switches=100   idfn=4,886   idfp=3,530   idtp=3,505   pred_tracks=26   tp=6,382
+
+    detection_precision          0.91
+    detection_recall             0.76
+    fragmentations_per_gt_track  9.62  (lower is better)
+    hota                        45.5%
+    hota_alpha50                52.3%
+    id_switches_per_gt_track     3.45  (lower is better)
+    idf1                        45.4%
+    idp                         49.8%
+    idr                         41.8%
+    mean_gt_track_length_frames289.34
+    mota                        67.1%
+
+    failures (100): id_switch=100
+
+  VALUE
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — the run dumped no events; the value models annotate events, so there is nothing to score until the event stage produces some
+
+  ==========================================================================================
+  clip: gsr_SNGS-118
+  ==========================================================================================
+
+  CALIBRATION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated events to score confidence against
+
+  DETECTION
+  ------------------------------------------------------------------------------------------
+    ball.detected=361   ball.gt_visible=790   ball.missed=429
+    frames_annotated_not_predicted=0   frames_scored=750
+
+    ball.longest_miss_gap_frames 91.00  (lower is better)
+    ball.precision               67.2%
+    ball.recall                  45.7%
+    ball.recall.<16px             0.00
+    ball.recall.<32px             0.56
+    ball.recall.>=32px            0.20
+    goalkeeper.map50             10.9%
+    goalkeeper.map50_95           5.6%
+    goalkeeper.precision        100.0%
+    goalkeeper.recall            10.6%
+    player.map50                 83.9%
+    player.map50_95              40.9%
+    player.precision             88.3%
+    player.recall                87.2%
+    referee.map50                55.0%
+    referee.map50_95             27.3%
+    referee.precision            84.4%
+    referee.recall               64.1%
+
+    failures (429): ball_miss=429
+
+  EVENTS
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated events; expected events.jsonl in the clip's annotation directory
+
+  IDENTITY
+  ------------------------------------------------------------------------------------------
+    duplicate_name_events=0   identity_changes=0   named_frames=0
+    player_frames_compared=7,051   track_minutes=7
+
+    accuracy_when_named           -
+    changes_per_player_minute  0.00  (lower is better)
+    coverage                   0.0%
+    duplicate_name_rate        0.0%  (lower is better)
+    unnamed_rate             100.0%  (lower is better)
+
+  POSSESSION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no possession annotations; expected possession.jsonl with a state per frame or frame range
+
+  PROJECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+
+  STATS
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no annotated match totals; expected stats.json in the clip's annotation directory
+
+  TEAM
+  ------------------------------------------------------------------------------------------
+    boxes_compared=7,992   incorrect_locks=0   never_locked=6   role_flips=0
+    team_flips=0   tracks=26
+
+    accuracy_when_known         0.96
+    coverage                   94.7%
+    incorrect_lock_rate         0.0%  (lower is better)
+    lock_latency_median_frames  0.00  (lower is better)
+    lock_latency_median_s       0.00  (lower is better)
+    lock_latency_p95_frames     0.00  (lower is better)
+    role_accuracy_when_known    0.95
+    role_flips_per_track_hour   0.00  (lower is better)
+    team_flips_per_track_hour   0.00  (lower is better)
+    unknown_rate                5.3%  (lower is better)
+
+  role — rows: annotated, cols: predicted
+                     player goalkeeper    referee       none
+  player               7621          0         51          0
+  goalkeeper            248         68          4          0
+  referee               103          0        480          0
+  none                    0          0          0          0
+
+  TRACKING
+  ------------------------------------------------------------------------------------------
+    fn=1,850   fp=683   fragmentations=382   frames_scored=750   gt_tracks=23
+    id_switches=109   idfn=3,993   idfp=2,826   idtp=6,136   pred_tracks=26   tp=8,279
+
+    detection_precision          0.92
+    detection_recall             0.82
+    fragmentations_per_gt_track 16.61  (lower is better)
+    hota                        56.8%
+    hota_alpha50                67.5%
+    id_switches_per_gt_track     4.74  (lower is better)
+    idf1                        64.3%
+    idp                         68.5%
+    idr                         60.6%
+    mean_gt_track_length_frames440.39
+    mota                        73.9%
+
+    failures (109): id_switch=109
+
+  VALUE
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — the run dumped no events; the value models annotate events, so there is nothing to score until the event stage produces some
+
+============================================================================================
+  COVERAGE OF THIS RUN
+============================================================================================
+    measured      12
+    not measured  18
+
+    Modules with no ground truth yet (these are annotation work items,
+    not scores of zero):
+      gsr_SNGS-116.calibration                no annotated events to score confidence against
+      gsr_SNGS-116.events                     no annotated events; expected events.jsonl in the clip's annotation directory
+      gsr_SNGS-116.possession                 no possession annotations; expected possession.jsonl with a state per frame or frame range
+      gsr_SNGS-116.projection                 no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+      gsr_SNGS-116.stats                      no annotated match totals; expected stats.json in the clip's annotation directory
+      gsr_SNGS-116.value                      the run dumped no events; the value models annotate events, so there is nothing to score until the event stage produces some
+      gsr_SNGS-117.calibration                no annotated events to score confidence against
+      gsr_SNGS-117.events                     no annotated events; expected events.jsonl in the clip's annotation directory
+      gsr_SNGS-117.possession                 no possession annotations; expected possession.jsonl with a state per frame or frame range
+      gsr_SNGS-117.projection                 no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+      gsr_SNGS-117.stats                      no annotated match totals; expected stats.json in the clip's annotation directory
+      gsr_SNGS-117.value                      the run dumped no events; the value models annotate events, so there is nothing to score until the event stage produces some
+      gsr_SNGS-118.calibration                no annotated events to score confidence against
+      gsr_SNGS-118.events                     no annotated events; expected events.jsonl in the clip's annotation directory
+      gsr_SNGS-118.possession                 no possession annotations; expected possession.jsonl with a state per frame or frame range
+      gsr_SNGS-118.projection                 no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+      gsr_SNGS-118.stats                      no annotated match totals; expected stats.json in the clip's annotation directory
+      gsr_SNGS-118.value                      the run dumped no events; the value models annotate events, so there is nothing to score until the event stage produces some

@@ -1,0 +1,603 @@
+[evidence] run soccertrack_v2_windows/2026-11-13T074439Z  params={'tier': 'accurate', 'imgsz': 2560, 'window': 750, 'trackeval_ref': ''}
+[evidence] $ C:\Python3.12.7\python.exe D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_mot_challenge.py --GT_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\soccertrack_v2\runs\accurate_2560\windows_750\gt --TRACKERS_FOLDER D:\Projects\University\footballtactics\backend\data\evidence_work\soccertrack_v2\runs\accurate_2560\windows_750\trackers --BENCHMARK STV2W750 --SPLIT_TO_EVAL all --TRACKERS_TO_EVAL matchlens --METRICS HOTA CLEAR Identity --USE_PARALLEL False --PRINT_CONFIG False --PLOT_CURVES False --PRINT_ONLY_COMBINED True   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 80 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating matchlens
+
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w01)              0.2012 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1293 sec
+    HOTA.eval_sequence()                                                   0.1852 sec
+    CLEAR.eval_sequence()                                                  0.0285 sec
+    Identity.eval_sequence()                                               0.0084 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(117092_w01, matchlens)                                   0.5586 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w02)              0.2173 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1320 sec
+    HOTA.eval_sequence()                                                   0.1942 sec
+    CLEAR.eval_sequence()                                                  0.0269 sec
+    Identity.eval_sequence()                                               0.0085 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(117092_w02, matchlens)                                   0.5825 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w03)              0.1802 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1297 sec
+    HOTA.eval_sequence()                                                   0.1990 sec
+    CLEAR.eval_sequence()                                                  0.0319 sec
+    Identity.eval_sequence()                                               0.0087 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(117092_w03, matchlens)                                   0.5555 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w04)              0.2451 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1339 sec
+    HOTA.eval_sequence()                                                   0.1737 sec
+    CLEAR.eval_sequence()                                                  0.0286 sec
+    Identity.eval_sequence()                                               0.0081 sec
+    Count.eval_sequence()                                                  0.0000 sec
+4 eval_sequence(117092_w04, matchlens)                                   0.5962 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w05)              0.1731 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1236 sec
+    HOTA.eval_sequence()                                                   0.1907 sec
+    CLEAR.eval_sequence()                                                  0.0425 sec
+    Identity.eval_sequence()                                               0.0093 sec
+    Count.eval_sequence()                                                  0.0000 sec
+5 eval_sequence(117092_w05, matchlens)                                   0.5454 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w06)              0.1560 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1409 sec
+    HOTA.eval_sequence()                                                   0.1888 sec
+    CLEAR.eval_sequence()                                                  0.0282 sec
+    Identity.eval_sequence()                                               0.0080 sec
+    Count.eval_sequence()                                                  0.0000 sec
+6 eval_sequence(117092_w06, matchlens)                                   0.5269 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w07)              0.1832 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1205 sec
+    HOTA.eval_sequence()                                                   0.2226 sec
+    CLEAR.eval_sequence()                                                  0.0292 sec
+    Identity.eval_sequence()                                               0.0075 sec
+    Count.eval_sequence()                                                  0.0000 sec
+7 eval_sequence(117092_w07, matchlens)                                   0.5666 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117092_w08)              0.1439 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1253 sec
+    HOTA.eval_sequence()                                                   0.1899 sec
+    CLEAR.eval_sequence()                                                  0.0301 sec
+    Identity.eval_sequence()                                               0.0085 sec
+    Count.eval_sequence()                                                  0.0000 sec
+8 eval_sequence(117092_w08, matchlens)                                   0.5007 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w01)              0.1691 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1240 sec
+    HOTA.eval_sequence()                                                   0.1887 sec
+    CLEAR.eval_sequence()                                                  0.0310 sec
+    Identity.eval_sequence()                                               0.0079 sec
+    Count.eval_sequence()                                                  0.0000 sec
+9 eval_sequence(117093_w01, matchlens)                                   0.5242 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w02)              0.1551 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1338 sec
+    HOTA.eval_sequence()                                                   0.1823 sec
+    CLEAR.eval_sequence()                                                  0.0296 sec
+    Identity.eval_sequence()                                               0.0088 sec
+    Count.eval_sequence()                                                  0.0000 sec
+10 eval_sequence(117093_w02, matchlens)                                   0.5127 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w03)              0.1776 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1287 sec
+    HOTA.eval_sequence()                                                   0.2045 sec
+    CLEAR.eval_sequence()                                                  0.0326 sec
+    Identity.eval_sequence()                                               0.0077 sec
+    Count.eval_sequence()                                                  0.0000 sec
+11 eval_sequence(117093_w03, matchlens)                                   0.5546 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w04)              0.1827 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1194 sec
+    HOTA.eval_sequence()                                                   0.1974 sec
+    CLEAR.eval_sequence()                                                  0.0324 sec
+    Identity.eval_sequence()                                               0.0080 sec
+    Count.eval_sequence()                                                  0.0000 sec
+12 eval_sequence(117093_w04, matchlens)                                   0.5432 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w05)              0.1599 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1180 sec
+    HOTA.eval_sequence()                                                   0.2048 sec
+    CLEAR.eval_sequence()                                                  0.0278 sec
+    Identity.eval_sequence()                                               0.0080 sec
+    Count.eval_sequence()                                                  0.0000 sec
+13 eval_sequence(117093_w05, matchlens)                                   0.5221 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w06)              0.1810 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1265 sec
+    HOTA.eval_sequence()                                                   0.1933 sec
+    CLEAR.eval_sequence()                                                  0.0296 sec
+    Identity.eval_sequence()                                               0.0076 sec
+    Count.eval_sequence()                                                  0.0000 sec
+14 eval_sequence(117093_w06, matchlens)                                   0.5413 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w07)              0.1572 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1639 sec
+    HOTA.eval_sequence()                                                   0.1833 sec
+    CLEAR.eval_sequence()                                                  0.0275 sec
+    Identity.eval_sequence()                                               0.0087 sec
+    Count.eval_sequence()                                                  0.0000 sec
+15 eval_sequence(117093_w07, matchlens)                                   0.5439 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093_w08)              0.1578 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1202 sec
+    HOTA.eval_sequence()                                                   0.1854 sec
+    CLEAR.eval_sequence()                                                  0.0288 sec
+    Identity.eval_sequence()                                               0.0086 sec
+    Count.eval_sequence()                                                  0.0000 sec
+16 eval_sequence(117093_w08, matchlens)                                   0.5037 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w01)              0.1611 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1220 sec
+    HOTA.eval_sequence()                                                   0.1782 sec
+    CLEAR.eval_sequence()                                                  0.0304 sec
+    Identity.eval_sequence()                                               0.0081 sec
+    Count.eval_sequence()                                                  0.0000 sec
+17 eval_sequence(118575_w01, matchlens)                                   0.5030 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w02)              0.1521 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1248 sec
+    HOTA.eval_sequence()                                                   0.1877 sec
+    CLEAR.eval_sequence()                                                  0.0308 sec
+    Identity.eval_sequence()                                               0.0075 sec
+    Count.eval_sequence()                                                  0.0000 sec
+18 eval_sequence(118575_w02, matchlens)                                   0.5065 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w03)              0.1550 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1247 sec
+    HOTA.eval_sequence()                                                   0.1836 sec
+    CLEAR.eval_sequence()                                                  0.0266 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+19 eval_sequence(118575_w03, matchlens)                                   0.5003 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w04)              0.1746 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1258 sec
+    HOTA.eval_sequence()                                                   0.1852 sec
+    CLEAR.eval_sequence()                                                  0.0299 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+20 eval_sequence(118575_w04, matchlens)                                   0.5261 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w05)              0.1679 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1282 sec
+    HOTA.eval_sequence()                                                   0.1956 sec
+    CLEAR.eval_sequence()                                                  0.0291 sec
+    Identity.eval_sequence()                                               0.0076 sec
+    Count.eval_sequence()                                                  0.0000 sec
+21 eval_sequence(118575_w05, matchlens)                                   0.5323 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w06)              0.1561 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1292 sec
+    HOTA.eval_sequence()                                                   0.1871 sec
+    CLEAR.eval_sequence()                                                  0.0280 sec
+    Identity.eval_sequence()                                               0.0076 sec
+    Count.eval_sequence()                                                  0.0000 sec
+22 eval_sequence(118575_w06, matchlens)                                   0.5113 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w07)              0.1677 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1276 sec
+    HOTA.eval_sequence()                                                   0.1873 sec
+    CLEAR.eval_sequence()                                                  0.0284 sec
+    Identity.eval_sequence()                                               0.0070 sec
+    Count.eval_sequence()                                                  0.0000 sec
+23 eval_sequence(118575_w07, matchlens)                                   0.5211 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118575_w08)              0.1619 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1255 sec
+    HOTA.eval_sequence()                                                   0.1882 sec
+    CLEAR.eval_sequence()                                                  0.0292 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+24 eval_sequence(118575_w08, matchlens)                                   0.5156 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w01)              0.1626 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1218 sec
+    HOTA.eval_sequence()                                                   0.1848 sec
+    CLEAR.eval_sequence()                                                  0.0265 sec
+    Identity.eval_sequence()                                               0.0103 sec
+    Count.eval_sequence()                                                  0.0000 sec
+25 eval_sequence(118576_w01, matchlens)                                   0.5093 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w02)              0.1751 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1267 sec
+    HOTA.eval_sequence()                                                   0.1932 sec
+    CLEAR.eval_sequence()                                                  0.0290 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+26 eval_sequence(118576_w02, matchlens)                                   0.5345 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w03)              0.1662 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1297 sec
+    HOTA.eval_sequence()                                                   0.1956 sec
+    CLEAR.eval_sequence()                                                  0.0300 sec
+    Identity.eval_sequence()                                               0.0087 sec
+    Count.eval_sequence()                                                  0.0000 sec
+27 eval_sequence(118576_w03, matchlens)                                   0.5335 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w04)              0.1808 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1245 sec
+    HOTA.eval_sequence()                                                   0.1906 sec
+    CLEAR.eval_sequence()                                                  0.0309 sec
+    Identity.eval_sequence()                                               0.0076 sec
+    Count.eval_sequence()                                                  0.0000 sec
+28 eval_sequence(118576_w04, matchlens)                                   0.5377 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w05)              0.1646 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1271 sec
+    HOTA.eval_sequence()                                                   0.1879 sec
+    CLEAR.eval_sequence()                                                  0.0280 sec
+    Identity.eval_sequence()                                               0.0080 sec
+    Count.eval_sequence()                                                  0.0000 sec
+29 eval_sequence(118576_w05, matchlens)                                   0.5192 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w06)              0.1643 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1297 sec
+    HOTA.eval_sequence()                                                   0.1862 sec
+    CLEAR.eval_sequence()                                                  0.0294 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+30 eval_sequence(118576_w06, matchlens)                                   0.5202 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w07)              0.1753 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1275 sec
+    HOTA.eval_sequence()                                                   0.1928 sec
+    CLEAR.eval_sequence()                                                  0.0288 sec
+    Identity.eval_sequence()                                               0.0076 sec
+    Count.eval_sequence()                                                  0.0000 sec
+31 eval_sequence(118576_w07, matchlens)                                   0.5354 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118576_w08)              0.1630 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1245 sec
+    HOTA.eval_sequence()                                                   0.1849 sec
+    CLEAR.eval_sequence()                                                  0.0282 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+32 eval_sequence(118576_w08, matchlens)                                   0.5115 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w01)              0.1596 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1186 sec
+    HOTA.eval_sequence()                                                   0.1735 sec
+    CLEAR.eval_sequence()                                                  0.0274 sec
+    Identity.eval_sequence()                                               0.0070 sec
+    Count.eval_sequence()                                                  0.0000 sec
+33 eval_sequence(118577_w01, matchlens)                                   0.4892 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w02)              0.1823 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1243 sec
+    HOTA.eval_sequence()                                                   0.1895 sec
+    CLEAR.eval_sequence()                                                  0.0307 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+34 eval_sequence(118577_w02, matchlens)                                   0.5372 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w03)              0.1680 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1224 sec
+    HOTA.eval_sequence()                                                   0.1885 sec
+    CLEAR.eval_sequence()                                                  0.0314 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+35 eval_sequence(118577_w03, matchlens)                                   0.5208 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w04)              0.1591 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1181 sec
+    HOTA.eval_sequence()                                                   0.1867 sec
+    CLEAR.eval_sequence()                                                  0.0266 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+36 eval_sequence(118577_w04, matchlens)                                   0.5010 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w05)              0.1783 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1242 sec
+    HOTA.eval_sequence()                                                   0.1888 sec
+    CLEAR.eval_sequence()                                                  0.0304 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+37 eval_sequence(118577_w05, matchlens)                                   0.5322 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w06)              0.1575 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1296 sec
+    HOTA.eval_sequence()                                                   0.1866 sec
+    CLEAR.eval_sequence()                                                  0.0296 sec
+    Identity.eval_sequence()                                               0.0075 sec
+    Count.eval_sequence()                                                  0.0000 sec
+38 eval_sequence(118577_w06, matchlens)                                   0.5139 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w07)              0.1703 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1241 sec
+    HOTA.eval_sequence()                                                   0.1859 sec
+    CLEAR.eval_sequence()                                                  0.0274 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+39 eval_sequence(118577_w07, matchlens)                                   0.5184 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118577_w08)              0.1810 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1242 sec
+    HOTA.eval_sequence()                                                   0.1850 sec
+    CLEAR.eval_sequence()                                                  0.0279 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+40 eval_sequence(118577_w08, matchlens)                                   0.5293 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w01)              0.1672 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1214 sec
+    HOTA.eval_sequence()                                                   0.1859 sec
+    CLEAR.eval_sequence()                                                  0.0282 sec
+    Identity.eval_sequence()                                               0.0088 sec
+    Count.eval_sequence()                                                  0.0000 sec
+41 eval_sequence(118578_w01, matchlens)                                   0.5149 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w02)              0.1686 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1278 sec
+    HOTA.eval_sequence()                                                   0.1863 sec
+    CLEAR.eval_sequence()                                                  0.0291 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+42 eval_sequence(118578_w02, matchlens)                                   0.5224 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w03)              0.1884 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1254 sec
+    HOTA.eval_sequence()                                                   0.1841 sec
+    CLEAR.eval_sequence()                                                  0.0288 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+43 eval_sequence(118578_w03, matchlens)                                   0.5373 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w04)              0.1746 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1311 sec
+    HOTA.eval_sequence()                                                   0.2232 sec
+    CLEAR.eval_sequence()                                                  0.0330 sec
+    Identity.eval_sequence()                                               0.0130 sec
+    Count.eval_sequence()                                                  0.0000 sec
+44 eval_sequence(118578_w04, matchlens)                                   0.5799 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w05)              0.2175 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1353 sec
+    HOTA.eval_sequence()                                                   0.1979 sec
+    CLEAR.eval_sequence()                                                  0.0325 sec
+    Identity.eval_sequence()                                               0.0075 sec
+    Count.eval_sequence()                                                  0.0000 sec
+45 eval_sequence(118578_w05, matchlens)                                   0.5941 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w06)              0.2100 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1436 sec
+    HOTA.eval_sequence()                                                   0.2072 sec
+    CLEAR.eval_sequence()                                                  0.0355 sec
+    Identity.eval_sequence()                                               0.0090 sec
+    Count.eval_sequence()                                                  0.0000 sec
+46 eval_sequence(118578_w06, matchlens)                                   0.6091 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w07)              0.1907 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1371 sec
+    HOTA.eval_sequence()                                                   0.2171 sec
+    CLEAR.eval_sequence()                                                  0.0318 sec
+    Identity.eval_sequence()                                               0.0087 sec
+    Count.eval_sequence()                                                  0.0000 sec
+47 eval_sequence(118578_w07, matchlens)                                   0.5888 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 118578_w08)              0.1898 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1273 sec
+    HOTA.eval_sequence()                                                   0.2049 sec
+    CLEAR.eval_sequence()                                                  0.0294 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+48 eval_sequence(118578_w08, matchlens)                                   0.5623 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w01)              0.1971 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1305 sec
+    HOTA.eval_sequence()                                                   0.1812 sec
+    CLEAR.eval_sequence()                                                  0.0305 sec
+    Identity.eval_sequence()                                               0.0077 sec
+    Count.eval_sequence()                                                  0.0000 sec
+49 eval_sequence(128057_w01, matchlens)                                   0.5504 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w02)              0.1872 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1322 sec
+    HOTA.eval_sequence()                                                   0.1963 sec
+    CLEAR.eval_sequence()                                                  0.0303 sec
+    Identity.eval_sequence()                                               0.0075 sec
+    Count.eval_sequence()                                                  0.0000 sec
+50 eval_sequence(128057_w02, matchlens)                                   0.5572 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w03)              0.1837 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1291 sec
+    HOTA.eval_sequence()                                                   0.1982 sec
+    CLEAR.eval_sequence()                                                  0.0298 sec
+    Identity.eval_sequence()                                               0.0081 sec
+    Count.eval_sequence()                                                  0.0000 sec
+51 eval_sequence(128057_w03, matchlens)                                   0.5524 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w04)              0.1981 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1297 sec
+    HOTA.eval_sequence()                                                   0.1937 sec
+    CLEAR.eval_sequence()                                                  0.0309 sec
+    Identity.eval_sequence()                                               0.0076 sec
+    Count.eval_sequence()                                                  0.0000 sec
+52 eval_sequence(128057_w04, matchlens)                                   0.5634 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w05)              0.1689 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1336 sec
+    HOTA.eval_sequence()                                                   0.1938 sec
+    CLEAR.eval_sequence()                                                  0.0284 sec
+    Identity.eval_sequence()                                               0.0083 sec
+    Count.eval_sequence()                                                  0.0000 sec
+53 eval_sequence(128057_w05, matchlens)                                   0.5365 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w06)              0.1609 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1322 sec
+    HOTA.eval_sequence()                                                   0.1888 sec
+    CLEAR.eval_sequence()                                                  0.0280 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+54 eval_sequence(128057_w06, matchlens)                                   0.5201 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w07)              0.1969 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1199 sec
+    HOTA.eval_sequence()                                                   0.1890 sec
+    CLEAR.eval_sequence()                                                  0.0276 sec
+    Identity.eval_sequence()                                               0.0072 sec
+    Count.eval_sequence()                                                  0.0000 sec
+55 eval_sequence(128057_w07, matchlens)                                   0.5440 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128057_w08)              0.1850 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1213 sec
+    HOTA.eval_sequence()                                                   0.1997 sec
+    CLEAR.eval_sequence()                                                  0.0308 sec
+    Identity.eval_sequence()                                               0.0085 sec
+    Count.eval_sequence()                                                  0.0000 sec
+56 eval_sequence(128057_w08, matchlens)                                   0.5491 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w01)              0.2126 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1270 sec
+    HOTA.eval_sequence()                                                   0.1984 sec
+    CLEAR.eval_sequence()                                                  0.0305 sec
+    Identity.eval_sequence()                                               0.0076 sec
+    Count.eval_sequence()                                                  0.0000 sec
+57 eval_sequence(128058_w01, matchlens)                                   0.5795 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w02)              0.1832 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1237 sec
+    HOTA.eval_sequence()                                                   0.1953 sec
+    CLEAR.eval_sequence()                                                  0.0299 sec
+    Identity.eval_sequence()                                               0.0095 sec
+    Count.eval_sequence()                                                  0.0000 sec
+58 eval_sequence(128058_w02, matchlens)                                   0.5464 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w03)              0.1879 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1370 sec
+    HOTA.eval_sequence()                                                   0.2002 sec
+    CLEAR.eval_sequence()                                                  0.0331 sec
+    Identity.eval_sequence()                                               0.0085 sec
+    Count.eval_sequence()                                                  0.0000 sec
+59 eval_sequence(128058_w03, matchlens)                                   0.5704 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w04)              0.2007 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1262 sec
+    HOTA.eval_sequence()                                                   0.2017 sec
+    CLEAR.eval_sequence()                                                  0.0279 sec
+    Identity.eval_sequence()                                               0.0087 sec
+    Count.eval_sequence()                                                  0.0000 sec
+60 eval_sequence(128058_w04, matchlens)                                   0.5691 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w05)              0.1804 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1269 sec
+    HOTA.eval_sequence()                                                   0.1994 sec
+    CLEAR.eval_sequence()                                                  0.0298 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+61 eval_sequence(128058_w05, matchlens)                                   0.5478 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w06)              0.1964 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1312 sec
+    HOTA.eval_sequence()                                                   0.2062 sec
+    CLEAR.eval_sequence()                                                  0.0291 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+62 eval_sequence(128058_w06, matchlens)                                   0.5743 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w07)              0.2090 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1371 sec
+    HOTA.eval_sequence()                                                   0.2033 sec
+    CLEAR.eval_sequence()                                                  0.0288 sec
+    Identity.eval_sequence()                                               0.0100 sec
+    Count.eval_sequence()                                                  0.0000 sec
+63 eval_sequence(128058_w07, matchlens)                                   0.5929 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058_w08)              0.1903 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1304 sec
+    HOTA.eval_sequence()                                                   0.2069 sec
+    CLEAR.eval_sequence()                                                  0.0340 sec
+    Identity.eval_sequence()                                               0.0087 sec
+    Count.eval_sequence()                                                  0.0000 sec
+64 eval_sequence(128058_w08, matchlens)                                   0.5740 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w01)              0.1690 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1149 sec
+    HOTA.eval_sequence()                                                   0.1744 sec
+    CLEAR.eval_sequence()                                                  0.0247 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+65 eval_sequence(132831_w01, matchlens)                                   0.4944 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w02)              0.1925 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1263 sec
+    HOTA.eval_sequence()                                                   0.1929 sec
+    CLEAR.eval_sequence()                                                  0.0309 sec
+    Identity.eval_sequence()                                               0.0082 sec
+    Count.eval_sequence()                                                  0.0000 sec
+66 eval_sequence(132831_w02, matchlens)                                   0.5540 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w03)              0.1830 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1274 sec
+    HOTA.eval_sequence()                                                   0.1992 sec
+    CLEAR.eval_sequence()                                                  0.0311 sec
+    Identity.eval_sequence()                                               0.0083 sec
+    Count.eval_sequence()                                                  0.0000 sec
+67 eval_sequence(132831_w03, matchlens)                                   0.5523 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w04)              0.1924 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1354 sec
+    HOTA.eval_sequence()                                                   0.1930 sec
+    CLEAR.eval_sequence()                                                  0.0290 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+68 eval_sequence(132831_w04, matchlens)                                   0.5607 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w05)              0.1835 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1231 sec
+    HOTA.eval_sequence()                                                   0.1887 sec
+    CLEAR.eval_sequence()                                                  0.0316 sec
+    Identity.eval_sequence()                                               0.0082 sec
+    Count.eval_sequence()                                                  0.0000 sec
+69 eval_sequence(132831_w05, matchlens)                                   0.5382 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w06)              0.1844 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1306 sec
+    HOTA.eval_sequence()                                                   0.2005 sec
+    CLEAR.eval_sequence()                                                  0.0325 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+70 eval_sequence(132831_w06, matchlens)                                   0.5597 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w07)              0.1884 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1290 sec
+    HOTA.eval_sequence()                                                   0.1954 sec
+    CLEAR.eval_sequence()                                                  0.0296 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+71 eval_sequence(132831_w07, matchlens)                                   0.5541 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132831_w08)              0.1905 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1234 sec
+    HOTA.eval_sequence()                                                   0.2190 sec
+    CLEAR.eval_sequence()                                                  0.0366 sec
+    Identity.eval_sequence()                                               0.0070 sec
+    Count.eval_sequence()                                                  0.0000 sec
+72 eval_sequence(132831_w08, matchlens)                                   0.5802 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w01)              0.1833 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1349 sec
+    HOTA.eval_sequence()                                                   0.2057 sec
+    CLEAR.eval_sequence()                                                  0.0282 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+73 eval_sequence(132877_w01, matchlens)                                   0.5632 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w02)              0.1942 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1300 sec
+    HOTA.eval_sequence()                                                   0.1970 sec
+    CLEAR.eval_sequence()                                                  0.0315 sec
+    Identity.eval_sequence()                                               0.0086 sec
+    Count.eval_sequence()                                                  0.0000 sec
+74 eval_sequence(132877_w02, matchlens)                                   0.5649 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w03)              0.2148 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1300 sec
+    HOTA.eval_sequence()                                                   0.2059 sec
+    CLEAR.eval_sequence()                                                  0.0296 sec
+    Identity.eval_sequence()                                               0.0083 sec
+    Count.eval_sequence()                                                  0.0000 sec
+75 eval_sequence(132877_w03, matchlens)                                   0.5919 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w04)              0.1987 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1319 sec
+    HOTA.eval_sequence()                                                   0.2097 sec
+    CLEAR.eval_sequence()                                                  0.0307 sec
+    Identity.eval_sequence()                                               0.0084 sec
+    Count.eval_sequence()                                                  0.0000 sec
+76 eval_sequence(132877_w04, matchlens)                                   0.5832 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w05)              0.2144 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1239 sec
+    HOTA.eval_sequence()                                                   0.2028 sec
+    CLEAR.eval_sequence()                                                  0.0294 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+77 eval_sequence(132877_w05, matchlens)                                   0.5811 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w06)              0.2065 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1206 sec
+    HOTA.eval_sequence()                                                   0.1987 sec
+    CLEAR.eval_sequence()                                                  0.0303 sec
+    Identity.eval_sequence()                                               0.0086 sec
+    Count.eval_sequence()                                                  0.0000 sec
+78 eval_sequence(132877_w06, matchlens)                                   0.5680 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w07)              0.1853 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1272 sec
+    HOTA.eval_sequence()                                                   0.1974 sec
+    CLEAR.eval_sequence()                                                  0.0319 sec
+    Identity.eval_sequence()                                               0.0077 sec
+    Count.eval_sequence()                                                  0.0000 sec
+79 eval_sequence(132877_w07, matchlens)                                   0.5529 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 132877_w08)              0.1787 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1230 sec
+    HOTA.eval_sequence()                                                   0.1875 sec
+    CLEAR.eval_sequence()                                                  0.0293 sec
+    Identity.eval_sequence()                                               0.0074 sec
+    Count.eval_sequence()                                                  0.0000 sec
+80 eval_sequence(132877_w08, matchlens)                                   0.5287 sec
+
+All sequences for matchlens finished in 43.51 seconds
+
+HOTA: matchlens-pedestrian         HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           46.172    59.747    35.807    65.59     79.926    43.372    49.416    86.294    48.452    54.564    83.625    45.629    
+
+CLEAR: matchlens-pedestrian        MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+COMBINED                           68.644    84.587    69.564    75.814    92.384    57.102    38.409    4.4886    56.959    998108    318416    82282     12111     1005      676       79        17103     
+
+Identity: matchlens-pedestrian     IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           52.413    47.713    58.141    628148    688376    452242    
+
+Count: matchlens-pedestrian        Dets      GT_Dets   IDs       GT_IDs    
+COMBINED                           1080390   1316524   1957      1760      
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     14.4493 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            10.2233 sec
+HOTA.eval_sequence                                                     15.5037 sec
+CLEAR.eval_sequence                                                    2.3942 sec
+Identity.eval_sequence                                                 0.6373 sec
+Count.eval_sequence                                                    0.0002 sec
+eval_sequence                                                          43.5014 sec
+Evaluator.evaluate                                                     43.5384 sec

@@ -1,0 +1,855 @@
+[
+  {
+    "game": "Sample_Game_1",
+    "dataset": "metrica",
+    "frames": 145006,
+    "fps": 25.0,
+    "interpolate_ball": false,
+    "tol_s": 2.0,
+    "categories": {
+      "pass": {
+        "gt": 1026,
+        "pred": 958,
+        "tp": 787,
+        "fp": 171,
+        "fn": 239,
+        "precision": 0.8215031315240083,
+        "recall": 0.767056530214425,
+        "recall_type_only": 0.8031189083820662,
+        "recall_team": 0.776803118908382,
+        "f1": 0.7933467741935484,
+        "duplicates": 56,
+        "duplicate_rate": 0.05845511482254697,
+        "timing_median_s": 0.1999999999998181,
+        "timing_p90_s": 0.5600000000001728
+      },
+      "cross": {
+        "gt": 17,
+        "pred": 11,
+        "tp": 3,
+        "fp": 8,
+        "fn": 14,
+        "precision": 0.2727272727272727,
+        "recall": 0.17647058823529413,
+        "recall_type_only": 0.17647058823529413,
+        "recall_team": 0.17647058823529413,
+        "f1": 0.21428571428571427,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.15999999999985448,
+        "timing_p90_s": 0.15999999999985448
+      },
+      "shot": {
+        "gt": 24,
+        "pred": 37,
+        "tp": 13,
+        "fp": 24,
+        "fn": 11,
+        "precision": 0.35135135135135137,
+        "recall": 0.5416666666666666,
+        "recall_type_only": 0.5416666666666666,
+        "recall_team": 0.5416666666666666,
+        "f1": 0.4262295081967213,
+        "duplicates": 1,
+        "duplicate_rate": 0.02702702702702703,
+        "timing_median_s": 0.03999999999996362,
+        "timing_p90_s": 0.07999999999992724
+      },
+      "interception": {
+        "gt": 162,
+        "pred": 135,
+        "tp": 44,
+        "fp": 91,
+        "fn": 118,
+        "precision": 0.32592592592592595,
+        "recall": 0.2716049382716049,
+        "recall_type_only": 0.30864197530864196,
+        "recall_team": 0.2839506172839506,
+        "f1": 0.2962962962962963,
+        "duplicates": 4,
+        "duplicate_rate": 0.02962962962962963,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 1.1599999999999966
+      },
+      "save": {
+        "gt": 7,
+        "pred": 3,
+        "tp": 2,
+        "fp": 1,
+        "fn": 5,
+        "precision": 0.6666666666666666,
+        "recall": 0.2857142857142857,
+        "recall_type_only": 0.2857142857142857,
+        "recall_team": 0.2857142857142857,
+        "f1": 0.4,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.040000000000020464,
+        "timing_p90_s": 0.12000000000000455
+      },
+      "kickoff": {
+        "gt": 6,
+        "pred": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "recall_type_only": 0.8333333333333334,
+        "recall_team": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      },
+      "penalty": {
+        "gt": 0,
+        "pred": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "recall_type_only": null,
+        "recall_team": null,
+        "f1": null,
+        "duplicates": 0,
+        "duplicate_rate": null,
+        "timing_median_s": null,
+        "timing_p90_s": null
+      },
+      "corner": {
+        "gt": 11,
+        "pred": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.7272727272727273,
+        "recall_type_only": 0.7272727272727273,
+        "recall_team": 0.7272727272727273,
+        "f1": 0.8421052631578948,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      },
+      "throw_in": {
+        "gt": 28,
+        "pred": 28,
+        "tp": 27,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9642857142857143,
+        "recall": 0.9642857142857143,
+        "recall_type_only": 0.9642857142857143,
+        "recall_team": 0.9642857142857143,
+        "f1": 0.9642857142857143,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      },
+      "goal_kick": {
+        "gt": 13,
+        "pred": 31,
+        "tp": 10,
+        "fp": 21,
+        "fn": 3,
+        "precision": 0.3225806451612903,
+        "recall": 0.7692307692307693,
+        "recall_type_only": 0.7692307692307693,
+        "recall_team": 0.7692307692307693,
+        "f1": 0.45454545454545453,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 1.2799999999997453
+      },
+      "free_kick": {
+        "gt": 32,
+        "pred": 39,
+        "tp": 30,
+        "fp": 9,
+        "fn": 2,
+        "precision": 0.7692307692307693,
+        "recall": 0.9375,
+        "recall_type_only": 0.96875,
+        "recall_team": 0.9375,
+        "f1": 0.8450704225352113,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.23999999999978172
+      },
+      "goal": {
+        "gt": 4,
+        "pred": 5,
+        "tp": 2,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.4,
+        "recall": 0.5,
+        "recall_type_only": 0.5,
+        "recall_team": 0.5,
+        "f1": 0.4444444444444445,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.01999999999998181,
+        "timing_p90_s": 0.03999999999996362
+      }
+    },
+    "interception_narrow_oracle": {
+      "gt": 61,
+      "pred": 135,
+      "tp": 26,
+      "precision": 0.1925925925925926,
+      "recall": 0.4262295081967213,
+      "recall_team": 0.4262295081967213,
+      "recall_type_only": 0.45901639344262296
+    },
+    "error_buckets": {
+      "correct": 904,
+      "no_candidate_generated": 302,
+      "false_positive": 171,
+      "type_confusion": 73,
+      "duplicate_prediction": 61,
+      "correct_type_wrong_team": 34,
+      "correct_type_wrong_actor": 17
+    },
+    "error_buckets_by_category": {
+      "no_candidate_generated": {
+        "kickoff": 1,
+        "pass": 204,
+        "interception": 80,
+        "goal": 2,
+        "shot": 7,
+        "corner": 2,
+        "throw_in": 1,
+        "cross": 2,
+        "free_kick": 1,
+        "save": 2
+      },
+      "correct": {
+        "pass": 760,
+        "interception": 44,
+        "corner": 8,
+        "kickoff": 5,
+        "throw_in": 27,
+        "shot": 13,
+        "goal_kick": 10,
+        "save": 2,
+        "free_kick": 30,
+        "cross": 3,
+        "goal": 2
+      },
+      "type_confusion": {
+        "interception": 33,
+        "cross": 12,
+        "shot": 4,
+        "pass": 17,
+        "corner": 1,
+        "save": 3,
+        "goal_kick": 3
+      },
+      "correct_type_wrong_team": {
+        "pass": 30,
+        "interception": 3,
+        "free_kick": 1
+      },
+      "correct_type_wrong_actor": {
+        "pass": 15,
+        "interception": 2
+      },
+      "duplicate_prediction": {
+        "pass": 56,
+        "shot": 1,
+        "interception": 4
+      },
+      "false_positive": {
+        "interception": 76,
+        "pass": 53,
+        "goal": 3,
+        "shot": 17,
+        "save": 1,
+        "free_kick": 4,
+        "cross": 3,
+        "goal_kick": 14
+      }
+    },
+    "interception_linkage": [
+      {
+        "window_s": 1.0,
+        "gt_total": 162,
+        "pred_total": 135,
+        "gt_linked_by_pred_pass": 30,
+        "gt_linkage_rate": 0.18518518518518517,
+        "pred_linked": 52,
+        "pred_linkage_rate": 0.3851851851851852,
+        "gt_linked_by_gt_pass": 40,
+        "oracle_linkage_rate": 0.24691358024691357
+      },
+      {
+        "window_s": 2.0,
+        "gt_total": 162,
+        "pred_total": 135,
+        "gt_linked_by_pred_pass": 67,
+        "gt_linkage_rate": 0.41358024691358025,
+        "pred_linked": 77,
+        "pred_linkage_rate": 0.5703703703703704,
+        "gt_linked_by_gt_pass": 102,
+        "oracle_linkage_rate": 0.6296296296296297
+      },
+      {
+        "window_s": 3.0,
+        "gt_total": 162,
+        "pred_total": 135,
+        "gt_linked_by_pred_pass": 82,
+        "gt_linkage_rate": 0.5061728395061729,
+        "pred_linked": 95,
+        "pred_linkage_rate": 0.7037037037037037,
+        "gt_linked_by_gt_pass": 130,
+        "oracle_linkage_rate": 0.8024691358024691
+      },
+      {
+        "window_s": 5.0,
+        "gt_total": 162,
+        "pred_total": 135,
+        "gt_linked_by_pred_pass": 93,
+        "gt_linkage_rate": 0.5740740740740741,
+        "pred_linked": 107,
+        "pred_linkage_rate": 0.7925925925925926,
+        "gt_linked_by_gt_pass": 154,
+        "oracle_linkage_rate": 0.9506172839506173
+      }
+    ],
+    "tolerance_sweep": [],
+    "ball_in_play": {
+      "frame_accuracy": 0.942147221494283,
+      "median_transition_error_s": 0.44,
+      "gt_transitions": 309,
+      "matched_transitions": 204
+    },
+    "direction": {
+      "all_correct": true,
+      "final_all_correct": true,
+      "mid_period_flips": 0,
+      "stable": true,
+      "max_frames_to_lock": 64,
+      "rows": [
+        [
+          1,
+          1,
+          55,
+          54,
+          1,
+          true
+        ],
+        [
+          1,
+          2,
+          55,
+          54,
+          -1,
+          true
+        ],
+        [
+          2,
+          1,
+          71333,
+          64,
+          -1,
+          true
+        ],
+        [
+          2,
+          2,
+          71333,
+          64,
+          1,
+          true
+        ]
+      ],
+      "final_rows": [
+        [
+          1,
+          1,
+          1,
+          true
+        ],
+        [
+          1,
+          2,
+          -1,
+          true
+        ],
+        [
+          2,
+          1,
+          -1,
+          true
+        ],
+        [
+          2,
+          2,
+          1,
+          true
+        ]
+      ]
+    },
+    "possession": {
+      "gains": 1241,
+      "losses": 1241,
+      "same_player_loss_gain_pairs": 16,
+      "oscillation_rate": 0.0128928283642224
+    },
+    "event_type_counts": {
+      "possession_gain": 1241,
+      "possession_loss": 1241,
+      "pass": 958,
+      "duel_start": 591,
+      "duel_end": 530,
+      "carry": 299,
+      "interception": 135,
+      "free_kick": 39,
+      "sweeper_action": 39,
+      "shot": 37,
+      "goal_kick": 31,
+      "throw_in": 28,
+      "cross": 11,
+      "corner": 8,
+      "kickoff": 5,
+      "goal": 5,
+      "save": 3
+    }
+  },
+  {
+    "game": "Sample_Game_2",
+    "dataset": "metrica",
+    "frames": 141156,
+    "fps": 25.0,
+    "interpolate_ball": false,
+    "tol_s": 2.0,
+    "categories": {
+      "pass": {
+        "gt": 1170,
+        "pred": 1105,
+        "tp": 907,
+        "fp": 198,
+        "fn": 263,
+        "precision": 0.820814479638009,
+        "recall": 0.7752136752136752,
+        "recall_type_only": 0.8205128205128205,
+        "recall_team": 0.7965811965811965,
+        "f1": 0.7973626373626373,
+        "duplicates": 95,
+        "duplicate_rate": 0.08597285067873303,
+        "timing_median_s": 0.19999999999998863,
+        "timing_p90_s": 0.5199999999999818
+      },
+      "cross": {
+        "gt": 15,
+        "pred": 15,
+        "tp": 5,
+        "fp": 10,
+        "fn": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "recall_type_only": 0.4,
+        "recall_team": 0.4,
+        "f1": 0.3333333333333333,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.09999999999990905,
+        "timing_p90_s": 0.12000000000034561
+      },
+      "shot": {
+        "gt": 24,
+        "pred": 28,
+        "tp": 9,
+        "fp": 19,
+        "fn": 15,
+        "precision": 0.32142857142857145,
+        "recall": 0.375,
+        "recall_type_only": 0.4166666666666667,
+        "recall_team": 0.4166666666666667,
+        "f1": 0.3461538461538462,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.03999999999996362,
+        "timing_p90_s": 0.040000000000020464
+      },
+      "interception": {
+        "gt": 145,
+        "pred": 120,
+        "tp": 26,
+        "fp": 94,
+        "fn": 119,
+        "precision": 0.21666666666666667,
+        "recall": 0.1793103448275862,
+        "recall_type_only": 0.2689655172413793,
+        "recall_team": 0.2413793103448276,
+        "f1": 0.1962264150943396,
+        "duplicates": 4,
+        "duplicate_rate": 0.03333333333333333,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 1.4800000000000182
+      },
+      "save": {
+        "gt": 6,
+        "pred": 4,
+        "tp": 3,
+        "fp": 1,
+        "fn": 3,
+        "precision": 0.75,
+        "recall": 0.5,
+        "recall_type_only": 0.5,
+        "recall_team": 0.5,
+        "f1": 0.6,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.08000000000004093
+      },
+      "kickoff": {
+        "gt": 7,
+        "pred": 8,
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.875,
+        "recall": 1.0,
+        "recall_type_only": 1.0,
+        "recall_team": 1.0,
+        "f1": 0.9333333333333333,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      },
+      "penalty": {
+        "gt": 1,
+        "pred": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_type_only": 1.0,
+        "recall_team": 1.0,
+        "f1": 1.0,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      },
+      "corner": {
+        "gt": 7,
+        "pred": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "recall_type_only": 0.7142857142857143,
+        "recall_team": 0.7142857142857143,
+        "f1": 0.8333333333333333,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      },
+      "throw_in": {
+        "gt": 32,
+        "pred": 35,
+        "tp": 31,
+        "fp": 4,
+        "fn": 1,
+        "precision": 0.8857142857142857,
+        "recall": 0.96875,
+        "recall_type_only": 0.96875,
+        "recall_team": 0.96875,
+        "f1": 0.9253731343283582,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.07999999999992724
+      },
+      "goal_kick": {
+        "gt": 12,
+        "pred": 18,
+        "tp": 11,
+        "fp": 7,
+        "fn": 1,
+        "precision": 0.6111111111111112,
+        "recall": 0.9166666666666666,
+        "recall_type_only": 0.9166666666666666,
+        "recall_team": 0.9166666666666666,
+        "f1": 0.7333333333333334,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      },
+      "free_kick": {
+        "gt": 30,
+        "pred": 40,
+        "tp": 25,
+        "fp": 15,
+        "fn": 5,
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "recall_type_only": 0.8333333333333334,
+        "recall_team": 0.8333333333333334,
+        "f1": 0.7142857142857143,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.07999999999992724
+      },
+      "goal": {
+        "gt": 5,
+        "pred": 2,
+        "tp": 1,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.5,
+        "recall": 0.2,
+        "recall_type_only": 0.2,
+        "recall_team": 0.2,
+        "f1": 0.28571428571428575,
+        "duplicates": 0,
+        "duplicate_rate": 0.0,
+        "timing_median_s": 0.0,
+        "timing_p90_s": 0.0
+      }
+    },
+    "interception_narrow_oracle": {
+      "gt": 43,
+      "pred": 120,
+      "tp": 18,
+      "precision": 0.15,
+      "recall": 0.4186046511627907,
+      "recall_team": 0.4418604651162791,
+      "recall_type_only": 0.46511627906976744
+    },
+    "error_buckets": {
+      "correct": 999,
+      "no_candidate_generated": 322,
+      "false_positive": 150,
+      "duplicate_prediction": 99,
+      "type_confusion": 57,
+      "correct_type_wrong_team": 39,
+      "correct_type_wrong_actor": 37
+    },
+    "error_buckets_by_category": {
+      "correct": {
+        "kickoff": 7,
+        "pass": 875,
+        "throw_in": 31,
+        "interception": 26,
+        "shot": 9,
+        "save": 3,
+        "corner": 5,
+        "free_kick": 25,
+        "goal_kick": 11,
+        "cross": 5,
+        "penalty": 1,
+        "goal": 1
+      },
+      "no_candidate_generated": {
+        "pass": 215,
+        "interception": 77,
+        "cross": 7,
+        "goal": 4,
+        "shot": 13,
+        "free_kick": 4,
+        "corner": 1,
+        "save": 1
+      },
+      "type_confusion": {
+        "interception": 29,
+        "pass": 19,
+        "free_kick": 1,
+        "corner": 1,
+        "shot": 1,
+        "goal_kick": 1,
+        "save": 2,
+        "cross": 2,
+        "throw_in": 1
+      },
+      "correct_type_wrong_actor": {
+        "pass": 26,
+        "interception": 9,
+        "shot": 1,
+        "cross": 1
+      },
+      "correct_type_wrong_team": {
+        "pass": 35,
+        "interception": 4
+      },
+      "duplicate_prediction": {
+        "pass": 95,
+        "interception": 4
+      },
+      "false_positive": {
+        "pass": 41,
+        "interception": 76,
+        "cross": 4,
+        "shot": 13,
+        "free_kick": 11,
+        "throw_in": 1,
+        "goal_kick": 2,
+        "goal": 1,
+        "save": 1
+      }
+    },
+    "interception_linkage": [
+      {
+        "window_s": 1.0,
+        "gt_total": 145,
+        "pred_total": 120,
+        "gt_linked_by_pred_pass": 30,
+        "gt_linkage_rate": 0.20689655172413793,
+        "pred_linked": 62,
+        "pred_linkage_rate": 0.5166666666666667,
+        "gt_linked_by_gt_pass": 38,
+        "oracle_linkage_rate": 0.2620689655172414
+      },
+      {
+        "window_s": 2.0,
+        "gt_total": 145,
+        "pred_total": 120,
+        "gt_linked_by_pred_pass": 63,
+        "gt_linkage_rate": 0.43448275862068964,
+        "pred_linked": 87,
+        "pred_linkage_rate": 0.725,
+        "gt_linked_by_gt_pass": 96,
+        "oracle_linkage_rate": 0.6620689655172414
+      },
+      {
+        "window_s": 3.0,
+        "gt_total": 145,
+        "pred_total": 120,
+        "gt_linked_by_pred_pass": 79,
+        "gt_linkage_rate": 0.5448275862068965,
+        "pred_linked": 93,
+        "pred_linkage_rate": 0.775,
+        "gt_linked_by_gt_pass": 127,
+        "oracle_linkage_rate": 0.8758620689655172
+      },
+      {
+        "window_s": 5.0,
+        "gt_total": 145,
+        "pred_total": 120,
+        "gt_linked_by_pred_pass": 84,
+        "gt_linkage_rate": 0.5793103448275863,
+        "pred_linked": 95,
+        "pred_linkage_rate": 0.7916666666666666,
+        "gt_linked_by_gt_pass": 141,
+        "oracle_linkage_rate": 0.9724137931034482
+      }
+    ],
+    "tolerance_sweep": [],
+    "ball_in_play": {
+      "frame_accuracy": 0.9725835246110686,
+      "median_transition_error_s": 0.44,
+      "gt_transitions": 336,
+      "matched_transitions": 218
+    },
+    "direction": {
+      "all_correct": true,
+      "final_all_correct": true,
+      "mid_period_flips": 0,
+      "stable": true,
+      "max_frames_to_lock": 94,
+      "rows": [
+        [
+          1,
+          1,
+          51,
+          50,
+          -1,
+          true
+        ],
+        [
+          1,
+          2,
+          51,
+          50,
+          1,
+          true
+        ],
+        [
+          2,
+          1,
+          68036,
+          94,
+          1,
+          true
+        ],
+        [
+          2,
+          2,
+          68036,
+          94,
+          -1,
+          true
+        ]
+      ],
+      "final_rows": [
+        [
+          1,
+          1,
+          -1,
+          true
+        ],
+        [
+          1,
+          2,
+          1,
+          true
+        ],
+        [
+          2,
+          1,
+          1,
+          true
+        ],
+        [
+          2,
+          2,
+          -1,
+          true
+        ]
+      ]
+    },
+    "possession": {
+      "gains": 1373,
+      "losses": 1373,
+      "same_player_loss_gain_pairs": 30,
+      "oscillation_rate": 0.021849963583394028
+    },
+    "event_type_counts": {
+      "possession_gain": 1373,
+      "possession_loss": 1373,
+      "pass": 1105,
+      "duel_start": 662,
+      "duel_end": 587,
+      "carry": 314,
+      "interception": 120,
+      "free_kick": 40,
+      "throw_in": 35,
+      "shot": 28,
+      "goal_kick": 18,
+      "cross": 15,
+      "sweeper_action": 10,
+      "kickoff": 8,
+      "corner": 5,
+      "save": 4,
+      "goal": 2,
+      "penalty": 1
+    }
+  }
+]

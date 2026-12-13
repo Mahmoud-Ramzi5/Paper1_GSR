@@ -1,0 +1,5093 @@
+[evidence] run gsr_perception/2026-10-19T221301Z  params={'split': 'test', 'limit': None}
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.adapters.soccernet_gsr --root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --bench D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test\bench --split test --level smoke --quiet   (cwd=D:\Projects\University\footballtactics\backend)
+
+wrote 49 GSR clip(s) into D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test\bench\manifest.json
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.runners.perception --batch-root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --prefix gsr_ --fps 25 --out D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test\predictions --redo   (cwd=D:\Projects\University\footballtactics\backend)
+⚡ Loading cached TensorRT engine: small.engine
+⚙️ small: no cached engine — starting on PyTorch GPU now, compiling TensorRT @640 in the background.
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+Ultralytics 8.4.116  Python-3.12.7 torch-2.13.0+cu130 CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)
+[10/20/2026-01:13:30] [TRT] [I] Loaded engine size: 22 MiB
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+[10/20/2026-01:13:30] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+YOLO26s summary (fused): 122 layers, 9,477,564 parameters, 0 gradients, 20.8 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\Projects\University\footballtactics\backend\models\pitch\small.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 300, 6) (19.5 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.22.0 opset 18...
+✅ Team colors locked (HSV H+S)
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  5.0s, saved as 'D:\Projects\University\footballtactics\backend\models\pitch\small.onnx' (36.7 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.16.1.11...
+[10/20/2026-01:13:36] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-01:13:36] [TRT] [I] [MemUsageChange] Init CUDA: CPU -1, GPU +0, now: CPU 22008, GPU 1714 (MiB)
+[10/20/2026-01:13:37] [TRT] [I] ----------------------------------------------------------------
+[10/20/2026-01:13:37] [TRT] [I] Input filename:   D:\Projects\University\footballtactics\backend\models\pitch\small.onnx
+[10/20/2026-01:13:37] [TRT] [I] ONNX IR version:  0.0.8
+[10/20/2026-01:13:37] [TRT] [I] Opset version:    18
+[10/20/2026-01:13:37] [TRT] [I] Producer name:    pytorch
+[10/20/2026-01:13:37] [TRT] [I] Producer version: 2.13.0
+[10/20/2026-01:13:37] [TRT] [I] Domain:           
+[10/20/2026-01:13:37] [TRT] [I] Model version:    0
+[10/20/2026-01:13:37] [TRT] [I] Doc string:       
+[10/20/2026-01:13:37] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\Projects\University\footballtactics\backend\models\pitch\small.engine
+[10/20/2026-01:13:39] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +357, GPU +4, now: CPU 22690, GPU 1718 (MiB)
+[10/20/2026-01:13:43] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+✅ Referee kit color locked (separation 0.52)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[1/49] gsr_SNGS-116: 750 frames, 0 with H  (0.7 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.41)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[2/49] gsr_SNGS-117: 750 frames, 0 with H  (1.3 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+✅ Referee kit color locked (separation 0.30)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 38 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 54 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 57 from Team 2 to Team 1
+homography failed
+[3/49] gsr_SNGS-118: 750 frames, 0 with H  (1.9 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.26)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[4/49] gsr_SNGS-119: 750 frames, 0 with H  (2.5 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.65)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 46 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 46 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+[5/49] gsr_SNGS-120: 750 frames, 571 with H  (3.2 min elapsed)
+[10/20/2026-01:16:56] [TRT] [I] Compiler backend is used during engine build.
+✅ Team colors locked (HSV H+S)
+homography failed
+✅ Referee kit color locked (separation 0.29)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 22 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 22 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 28 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[6/49] gsr_SNGS-121: 750 frames, 0 with H  (3.9 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.37)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 33 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 37 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 54 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 47 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[7/49] gsr_SNGS-122: 750 frames, 0 with H  (4.5 min elapsed)
+[10/20/2026-01:18:41] [TRT] [I] Detected 1 inputs and 1 output network tensors.
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.66)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+⚠️  Ball ROI pass: backend rejected imgsz=320, falling back to 640
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 33 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 40 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 44 from Team 2 to Team 1
+homography failed
+homography failed
+[8/49] gsr_SNGS-123: 750 frames, 0 with H  (5.2 min elapsed)
+[10/20/2026-01:18:45] [TRT] [W] Profile kMIN values are not self-consistent. /model.23/TopK_426: length of reduction axis ((BROADCAST_SIZE (MUL_ADD E2 E3 (MUL_ADD (MUL_ADD 2 E0 2) (MUL_ADD 2 E1 2) (* (MUL_ADD 4 E0 4) (MUL_ADD 4 E1 4)))) (* 21 (* E2 E3))) where E0=(CEIL_DIV (+ height -32) 32) E1=(CEIL_DIV (+ width -32) 32) E2=(+ E0 1) E3=(+ E1 1)) is smaller than K (300) Condition '==' violated: 0 != 1. In nvinfer1::rt::ShapeMachineCode::execute::<lambda_6>::operator () at C:\_src\runtime\core\shapeMachine.cpp:640 Instruction: CHECK_EQUAL 0 1. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1103
+[10/20/2026-01:18:45] [TRT] [I] Total Host Persistent Memory: 592960 bytes
+[10/20/2026-01:18:45] [TRT] [I] Total Device Persistent Memory: 2048 bytes
+[10/20/2026-01:18:45] [TRT] [I] Max Scratch Memory: 84377600 bytes
+[10/20/2026-01:18:45] [TRT] [I] [BlockAssignment] Started assigning block shifts. This will take 200 steps to complete.
+[10/20/2026-01:18:45] [TRT] [I] [BlockAssignment] Algorithm ShiftNTopDown took 18.4678ms to assign 12 blocks to 200 nodes requiring 161383424 bytes.
+[10/20/2026-01:18:45] [TRT] [I] Total Activation Memory: 161382400 bytes
+[10/20/2026-01:18:45] [TRT] [I] Total Weights Memory: 18997640 bytes
+[10/20/2026-01:18:45] [TRT] [I] Compiler backend is used during engine execution.
+[10/20/2026-01:18:45] [TRT] [I] Engine generation completed in 301.464 seconds.
+[10/20/2026-01:18:45] [TRT] [I] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 3 MiB, GPU 571 MiB
+✅ Team colors locked (HSV H+S)
+[34m[1mTensorRT:[0m export success  315.6s, saved as 'D:\Projects\University\footballtactics\backend\models\pitch\small.engine' (22.8 MB)
+
+Export complete (316.9s)
+Results saved to [1mD:\Projects\University\footballtactics\backend\models\pitch\small.engine[0m
+Predict:         yolo predict task=detect model=D:\Projects\University\footballtactics\backend\models\pitch\small.engine imgsz=640 quantize=16
+Validate:        yolo val task=detect model=D:\Projects\University\footballtactics\backend\models\pitch\small.engine imgsz=640 data=football-field-detection.v15i.yolov26/data.yaml quantize=16 
+Visualize:       https://netron.app
+⚡ small: TensorRT engine ready — swapped in live.
+homography failed
+homography failed
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[10/20/2026-01:18:47] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-01:18:47] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-01:18:47] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.59)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 34 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 34 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[9/49] gsr_SNGS-124: 750 frames, 0 with H  (5.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.51)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[10/49] gsr_SNGS-125: 750 frames, 0 with H  (6.3 min elapsed)
+✅ Team colors locked (HSV H+S)
+✅ Referee kit color locked (separation 0.34)
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 40 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 45 from Team 2 to Team 1
+[11/49] gsr_SNGS-126: 750 frames, 391 with H  (6.9 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.44)
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+[12/49] gsr_SNGS-127: 750 frames, 0 with H  (7.4 min elapsed)
+✅ Team colors locked (HSV H+S)
+✅ Referee kit color locked (separation 0.40)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+[13/49] gsr_SNGS-128: 750 frames, 0 with H  (8.0 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+✅ Referee kit color locked (separation 0.40)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 41 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 41 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 54 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 48 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 58 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 54 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 70 from Team 2 to Team 1
+homography failed
+[14/49] gsr_SNGS-129: 750 frames, 0 with H  (8.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.44)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 78 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 47 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 74 from Team 2 to Team 1
+homography failed
+homography failed
+[15/49] gsr_SNGS-130: 750 frames, 0 with H  (9.1 min elapsed)
+✅ Team colors locked (HSV H+S)
+✅ Referee kit color locked (separation 0.49)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 22 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 32 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[16/49] gsr_SNGS-131: 750 frames, 0 with H  (9.7 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.23 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 40 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 34 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 42 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 40 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 34 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 49 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 49 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 40 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 52 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 52 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 40 from Team 1 to Team 2
+homography failed
+[17/49] gsr_SNGS-132: 750 frames, 0 with H  (10.2 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.64)
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 38 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+[18/49] gsr_SNGS-133: 750 frames, 0 with H  (10.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.19 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 41 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 45 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 41 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+[19/49] gsr_SNGS-134: 750 frames, 0 with H  (11.3 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+✅ Referee kit color locked (separation 0.38)
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 62 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 77 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 61 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 67 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 63 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 65 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 67 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 76 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[20/49] gsr_SNGS-135: 750 frames, 0 with H  (11.9 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.60)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[21/49] gsr_SNGS-136: 750 frames, 0 with H  (12.4 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.44)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 36 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 32 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+[22/49] gsr_SNGS-137: 750 frames, 0 with H  (13.0 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.19 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 59 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 59 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 68 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 66 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[23/49] gsr_SNGS-138: 750 frames, 0 with H  (13.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.21 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 41 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 55 from Team 2 to Team 1
+homography failed
+[24/49] gsr_SNGS-139: 750 frames, 0 with H  (14.1 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.59)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 60 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 67 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 56 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 58 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 60 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[25/49] gsr_SNGS-140: 750 frames, 0 with H  (14.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.48)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[26/49] gsr_SNGS-141: 750 frames, 0 with H  (15.4 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.21 < 0.25) — player/referee color arbitration disabled.
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 67 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[27/49] gsr_SNGS-142: 750 frames, 0 with H  (16.0 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.46)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[28/49] gsr_SNGS-143: 750 frames, 0 with H  (16.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.35)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 42 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 42 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 42 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 42 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 61 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 42 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+[29/49] gsr_SNGS-144: 750 frames, 0 with H  (17.2 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.21 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[30/49] gsr_SNGS-145: 750 frames, 0 with H  (17.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.44)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[31/49] gsr_SNGS-146: 750 frames, 0 with H  (18.4 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.15 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[32/49] gsr_SNGS-147: 750 frames, 0 with H  (19.0 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.24 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[33/49] gsr_SNGS-148: 750 frames, 0 with H  (19.5 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.39)
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 33 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+homography failed
+[34/49] gsr_SNGS-149: 750 frames, 0 with H  (20.1 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.29)
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 37 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 35 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 37 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 48 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 37 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 37 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 35 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 31 from Team 2 to Team 1
+[35/49] gsr_SNGS-150: 750 frames, 601 with H  (20.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.30)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 33 from Team 2 to Team 1
+homography failed
+[36/49] gsr_SNGS-187: 750 frames, 0 with H  (21.2 min elapsed)
+✅ Team colors locked (HSV H+S)
+✅ Referee kit color locked (separation 0.34)
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 25 from Team 1 to Team 2
+[37/49] gsr_SNGS-188: 750 frames, 720 with H  (21.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+✅ Referee kit color locked (separation 0.32)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 32 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 49 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 50 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 49 from Team 2 to Team 1
+[38/49] gsr_SNGS-189: 750 frames, 0 with H  (22.4 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.20 < 0.25) — player/referee color arbitration disabled.
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 28 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+homography failed
+homography failed
+[39/49] gsr_SNGS-190: 750 frames, 0 with H  (23.0 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.31)
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 22 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+homography failed
+[40/49] gsr_SNGS-191: 750 frames, 61 with H  (23.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+ℹ️  Referee kit color too close to a team kit (separation 0.17 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 22 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 44 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+[41/49] gsr_SNGS-192: 750 frames, 616 with H  (24.2 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.37)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 41 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 46 from Team 1 to Team 2
+[42/49] gsr_SNGS-193: 750 frames, 331 with H  (24.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+✅ Referee kit color locked (separation 0.31)
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+[43/49] gsr_SNGS-194: 750 frames, 720 with H  (25.4 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.47)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+[44/49] gsr_SNGS-195: 750 frames, 661 with H  (26.0 min elapsed)
+✅ Team colors locked (HSV H+S)
+ℹ️  Referee kit color too close to a team kit (separation 0.24 < 0.25) — player/referee color arbitration disabled.
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+[45/49] gsr_SNGS-196: 750 frames, 586 with H  (26.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+✅ Referee kit color locked (separation 0.45)
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 33 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 31 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+[46/49] gsr_SNGS-197: 750 frames, 661 with H  (27.2 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.34)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 43 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+[47/49] gsr_SNGS-198: 750 frames, 361 with H  (27.9 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 22 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.47)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 44 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 44 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[48/49] gsr_SNGS-199: 750 frames, 136 with H  (28.5 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+homography failed
+✅ Referee kit color locked (separation 0.28)
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+homography failed
+[49/49] gsr_SNGS-200: 750 frames, 61 with H  (29.1 min elapsed)
+
+processed 49 clips, 36,750 frames, 6,477 with a homography
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.run --manifest D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test\bench\manifest.json --predictions D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test\predictions --level smoke --runs-dir D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test\eval_runs --quiet   (cwd=D:\Projects\University\footballtactics\backend)
+
+run written to D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test\eval_runs\2026-10-20_001

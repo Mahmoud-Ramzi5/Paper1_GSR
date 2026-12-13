@@ -1,0 +1,358 @@
+{
+  "_per_clip": {
+    "gsr_SNGS-116": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-117": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-118": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-119": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-120": {
+      "athletes_scored": 7368,
+      "frames": 750,
+      "frames_with_homography": 571,
+      "median_error_m": 5.0997053002934365,
+      "within_1_5m": 0.11767100977198697
+    },
+    "gsr_SNGS-121": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-122": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-123": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-124": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-125": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-126": {
+      "athletes_scored": 5072,
+      "frames": 750,
+      "frames_with_homography": 391,
+      "median_error_m": 2.7714486739774262,
+      "within_1_5m": 0.3050078864353312
+    },
+    "gsr_SNGS-127": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-128": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-129": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-130": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-131": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-132": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-133": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-134": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-135": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-136": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-137": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-138": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-139": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-140": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-141": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-142": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-143": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-144": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-145": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-146": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-147": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-148": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-149": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-150": {
+      "athletes_scored": 6528,
+      "frames": 750,
+      "frames_with_homography": 601,
+      "median_error_m": 12.739145995465641,
+      "within_1_5m": 0.05177696078431373
+    },
+    "gsr_SNGS-187": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-188": {
+      "athletes_scored": 14034,
+      "frames": 750,
+      "frames_with_homography": 750,
+      "median_error_m": 0.819454672432862,
+      "within_1_5m": 0.8394613082513895
+    },
+    "gsr_SNGS-189": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-190": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-191": {
+      "athletes_scored": 902,
+      "frames": 750,
+      "frames_with_homography": 61,
+      "median_error_m": 0.5069645304232484,
+      "within_1_5m": 0.9900221729490022
+    },
+    "gsr_SNGS-192": {
+      "athletes_scored": 7821,
+      "frames": 750,
+      "frames_with_homography": 616,
+      "median_error_m": 1.511846870804516,
+      "within_1_5m": 0.49686740825981335
+    },
+    "gsr_SNGS-193": {
+      "athletes_scored": 4112,
+      "frames": 750,
+      "frames_with_homography": 331,
+      "median_error_m": 2.2789486530362124,
+      "within_1_5m": 0.28550583657587547
+    },
+    "gsr_SNGS-194": {
+      "athletes_scored": 11046,
+      "frames": 750,
+      "frames_with_homography": 721,
+      "median_error_m": 1.6623750919417084,
+      "within_1_5m": 0.46107188122397247
+    },
+    "gsr_SNGS-195": {
+      "athletes_scored": 9803,
+      "frames": 750,
+      "frames_with_homography": 661,
+      "median_error_m": 5.887952485698232,
+      "within_1_5m": 0.21371008874834235
+    },
+    "gsr_SNGS-196": {
+      "athletes_scored": 7466,
+      "frames": 750,
+      "frames_with_homography": 586,
+      "median_error_m": 2.170435170868026,
+      "within_1_5m": 0.3470399142780605
+    },
+    "gsr_SNGS-197": {
+      "athletes_scored": 9773,
+      "frames": 750,
+      "frames_with_homography": 661,
+      "median_error_m": 2.9262320811021545,
+      "within_1_5m": 0.31085644121559397
+    },
+    "gsr_SNGS-198": {
+      "athletes_scored": 4548,
+      "frames": 750,
+      "frames_with_homography": 361,
+      "median_error_m": 1.3034990603698364,
+      "within_1_5m": 0.5602462620932278
+    },
+    "gsr_SNGS-199": {
+      "athletes_scored": 1751,
+      "frames": 750,
+      "frames_with_homography": 136,
+      "median_error_m": 0.8497275874381706,
+      "within_1_5m": 0.6841804683038264
+    },
+    "gsr_SNGS-200": {
+      "athletes_scored": 941,
+      "frames": 750,
+      "frames_with_homography": 61,
+      "median_error_m": 0.9315354693783382,
+      "within_1_5m": 0.7024442082890542
+    }
+  },
+  "athlete_error_median_m": 2.0919713092646504,
+  "athlete_error_p95_m": 14.739043025130865,
+  "athlete_within_1_5m": 0.41364558767070697,
+  "athletes_scored": 91165,
+  "clip_median_best_m": 0.5069645304232484,
+  "clip_median_worst_m": 12.739145995465641,
+  "clips": 49,
+  "clips_with_homography": 14,
+  "frames_total": 36750,
+  "frames_with_homography": 6508,
+  "frames_with_homography_rate": 0.17708843537414967
+}

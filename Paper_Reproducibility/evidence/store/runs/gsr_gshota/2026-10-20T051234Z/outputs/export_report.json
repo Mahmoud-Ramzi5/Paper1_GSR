@@ -1,0 +1,38 @@
+{
+  "SNGS-116": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 0,
+    "skipped_ball": 211,
+    "skipped_no_pitch": 6899,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": null,
+      "2": null
+    }
+  },
+  "SNGS-117": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 0,
+    "skipped_ball": 529,
+    "skipped_no_pitch": 7456,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": null,
+      "2": null
+    }
+  },
+  "SNGS-118": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 0,
+    "skipped_ball": 537,
+    "skipped_no_pitch": 9275,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": null,
+      "2": null
+    }
+  }
+}

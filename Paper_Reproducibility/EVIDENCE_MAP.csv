@@ -1,0 +1,366 @@
+id,where,printed,status,evidence,run,context
+abstract.37,Abstract,37,REPRODUCED,`runtime.engine.stats.throughput_fps`,runtime/2026-12-02T033017Z,The chain runs at 37 frames per second on an RTX
+abstract.24_9,Abstract,24.9,REPRODUCED,`runner.fps`,gsr_perception/2026-10-24T195045Z,"on an RTX 3050 laptop graphics card, and at 24.9 (RTX 4080) on the broadcast"
+abstract.1_1,Abstract,1.1,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 2, row Full Baseline)",,game-state reconstruction baseline runs at 1.1; it detects players with
+abstract.89_8,Abstract,89.8,REPRODUCED,`detection.per_class.player.precision`,gsr_perception/2026-10-24T195045Z,"runs at 1.1; it detects players with 89.8% precision, assigns teams"
+abstract.87_1,Abstract,87.1,REPRODUCED,`team.team.accuracy_when_known`,gsr_perception/2026-10-24T195045Z,"with 89.8% precision, assigns teams with 87.1% accuracy and roles with"
+abstract.95_0,Abstract,95.0,REPRODUCED,`team.role.accuracy_when_known`,gsr_perception/2026-10-24T195045Z,"teams with 87.1% accuracy and roles with 95.0% accuracy, gives the correct"
+abstract.76_3,Abstract,76.3,REPRODUCED,"computed from metrica_events/2026-11-18T213957Z, possession_baseline/2026-11-18T215835Z",,gives the correct possession state in 76.3% of the frames of four
+abstract.44_3,Abstract,44.3,REPRODUCED,computed from possession_baseline/2026-11-18T215835Z,,"76.3% of the frames of four matches against 44.3% for a nearest-player rule,"
+abstract.0_797,Abstract,0.797,REPRODUCED,`xga.ours.auc`,xg_analysis/2026-10-20T050704Z,receiver operating characteristic curve of 0.797.
+fig_2.60,Fig 2 caption,60,not linked,,,"with the path of each identity over the last 60 frames (b), team assignment"
+s2_1.0,2.1 Game-state reconstruction,0,not linked,,,The score lies between 0 and 100.
+s2_1.100,2.1 Game-state reconstruction,100,not linked,,,The score lies between 0 and 100.
+s2_2.45,2.2 What a single tactical camera breaks,45,not linked,,,"separate identities, when a player is about 45 pixels tall in the"
+s2_2.15,2.2 What a single tactical camera breaks,15,REPRODUCED,`homography.refit_interval_frames`,code_facts/2026-10-20T200444Z,"The methodology refits the matrix every 15 frames, carries it between"
+table_1.45,Table 1,45,not linked,,,identities (re-identification) players about 45 pixels tall; team-mates in
+table_1.15,Table 1,15,not linked,,,"a carried matrix grows stale refit every 15 frames, propagation with"
+s3_1.105,3.1 Problem formulation,105,REPRODUCED,`pitch.length_m`,code_facts/2026-10-20T200444Z,Pitch coordinates are meters on a 105 × 68 m template with the
+s3_1.68,3.1 Problem formulation,68,REPRODUCED,`pitch.width_m`,code_facts/2026-10-20T200444Z,Pitch coordinates are meters on a 105 × 68 m template with the origin at
+s3_4.3,3.4 Layer 1 — visual perception,3,REPRODUCED,`detector.tiers`,code_facts/2026-10-20T200444Z,"detector (Jocher et al., 2026), trained in 3 model sizes matched to the"
+s3_4.640,3.4 Layer 1 — visual perception,640,REPRODUCED,`detector.tier.small.imgsz`,code_facts/2026-10-20T200444Z,"matched to the available hardware, runs at 640, 960, or 1280 pixels with a"
+s3_4.960,3.4 Layer 1 — visual perception,960,REPRODUCED,`detector.tier.large.imgsz`,code_facts/2026-10-20T200444Z,"to the available hardware, runs at 640, 960, or 1280 pixels with a low"
+s3_4.1280,3.4 Layer 1 — visual perception,1280,REPRODUCED,`detector.tier.l_hr.imgsz`,code_facts/2026-10-20T200444Z,"the available hardware, runs at 640, 960, or 1280 pixels with a low global"
+s3_4.320,3.4 Layer 1 — visual perception,320,REPRODUCED,`const.det.rescue_crop_px`,code_facts/2026-10-20T200444Z,"found, the stage re-runs the detector on a 320-pixel crop at native"
+s3_4.32,3.4 Layer 1 — visual perception,32,REPRODUCED,`pitch.landmarks`,code_facts/2026-10-20T200444Z,A landmark detector finds 32 named pitch points; with at
+s3_4.6,3.4 Layer 1 — visual perception,6,not linked,,,finds 32 named pitch points; with at least 6 reliable correspondences
+s3_4.0_40,3.4 Layer 1 — visual perception,0.40,REPRODUCED,`const.homography.keypoint_conf`,code_facts/2026-10-20T200444Z,"6 reliable correspondences above confidence 0.40, a homography is fitted with"
+s3_4.15,3.4 Layer 1 — visual perception,15,REPRODUCED,`homography.refit_interval_frames`,code_facts/2026-10-20T200444Z,The fit runs every 15 frames.
+s3_4.60,3.4 Layer 1 — visual perception,60,REPRODUCED,`const.team.warmup_frames`,code_facts/2026-10-20T200444Z,"During a warm-up of 60 frames, torso crops are"
+s3_4.45,3.4 Layer 1 — visual perception,45,REPRODUCED,`const.team.lock_votes`,code_facts/2026-10-20T200444Z,"Each track then votes over a window: once 45 of 60 votes agree, the team"
+s3_4.60__2,3.4 Layer 1 — visual perception,60,REPRODUCED,`const.team.lock_window`,code_facts/2026-10-20T200444Z,"track then votes over a window: once 45 of 60 votes agree, the team is"
+s3_4.6__2,3.4 Layer 1 — visual perception,6,REPRODUCED,`const.team.unlock_votes`,code_facts/2026-10-20T200444Z,"team is locked, and the lock flips only if 6 of the last 12 samples favor"
+s3_4.12,3.4 Layer 1 — visual perception,12,REPRODUCED,`const.team.unlock_window`,code_facts/2026-10-20T200444Z,"and the lock flips only if 6 of the last 12 samples favor the other team,"
+s3_5.105,3.5 Layer 2 — match-state representation,105,REPRODUCED,`pitch.length_m`,code_facts/2026-10-20T200444Z,"homography, so that its position lies on the 105 × 68 m template."
+s3_5.68,3.5 Layer 2 — match-state representation,68,not linked,,,so that its position lies on the 105 × 68 m template.
+s3_5.2_3,3.5 Layer 2 — match-state representation,2.3,REPRODUCED,`const.possession.r_dz`,code_facts/2026-10-20T200444Z,"when players of both teams are inside the 2.3 m duel zone, a candidate when"
+s3_5.1_8,3.5 Layer 2 — match-state representation,1.8,REPRODUCED,`const.possession.r_pz`,code_facts/2026-10-20T200444Z,"a candidate when one player is inside the 1.8 m possession zone, a"
+s4.32,4 Datasets,32,REPRODUCED,`pitch.landmarks`,code_facts/2026-10-20T200444Z,"dataset (Roboflow, 2024a), trained the 32 pitch keypoints."
+s4.45,4 Datasets,45,not linked,,,"from several cameras; a player is about 45 pixels tall in both, and we"
+table_2.4,Table 2,4,not linked,,,"(Roboflow, 2024b) match frames, 4 classes ~7,000 frames (372"
+table_2.7000,Table 2,"7,000",not linked,,,"(Roboflow, 2024b) match frames, 4 classes ~7,000 frames (372 annotated × 19"
+table_2.372,Table 2,372,not linked,,,"match frames, 4 classes ~7,000 frames (372 annotated × 19 versions)"
+table_2.19,Table 2,19,not linked,,,"4 classes ~7,000 frames (372 annotated × 19 versions)"
+table_2.32,Table 2,32,REPRODUCED,`pitch.landmarks`,code_facts/2026-10-20T200444Z,"(Roboflow, 2024a) match frames, 32 pitch keypoints 317 frames"
+table_2.317,Table 2,317,not linked,,,"2024a) match frames, 32 pitch keypoints 317 frames"
+table_2.7500,Table 2,"7,500",not linked,,,"view (Scott et al., 2024) fish-eye camera 7,500 frames(10 clips × 30 s)"
+table_2.10,Table 2,10,not linked,,,"et al., 2024) fish-eye camera 7,500 frames(10 clips × 30 s)"
+table_2.30,Table 2,30,not linked,,,"fish-eye camera 7,500 frames(10 clips × 30 s)"
+table_2.2,Table 2,2,not linked,,,"out by (Jian et al., 2025) stitched panorama 2 clips × 4 min"
+table_2.4__2,Table 2,4,not linked,,,"et al., 2025) stitched panorama 2 clips × 4 min"
+table_2.36750,Table 2,"36,750",REPRODUCED,`gsr.frames`,gsr_data/2026-10-19T202915Z,"split (Somers et al., 2024) broadcast camera 36,750 frames(49 clips)"
+table_2.49,Table 2,49,REPRODUCED,`gsr.sequences`,gsr_data/2026-10-19T202915Z,"et al., 2024) broadcast camera 36,750 frames(49 clips)"
+table_2.887,Table 2,887,REPRODUCED,`reg.tswc.nbjw.hold.N1.frames`,field_registration/2026-10-24T205232Z,"split (Chu et al., 2022) broadcast sequences 887 frames(10 sequences)"
+table_2.10__2,Table 2,10,REPRODUCED,`reg.tswc.nbjw.sequences`,field_registration/2026-10-24T205232Z,"et al., 2022) broadcast sequences 887 frames(10 sequences)"
+table_2.3,Table 2,3,not linked,,,"Sports, 2020) tracking and events, no video 3 matches"
+table_2.1,Table 2,1,not linked,,,"et al., 2025) tracking and events, no video 1 match"
+table_2.101227,Table 2,"101,227",REPRODUCED,`xg.dataset.shots`,xg_artifact/2026-10-19T215032Z,"(StatsBomb, 2024) shots with provider xG 101,227 shots(3,961 matches)"
+table_2.3961,Table 2,"3,961",REPRODUCED,`xg.dataset.matches`,xg_artifact/2026-10-19T215032Z,"2024) shots with provider xG 101,227 shots(3,961 matches)"
+table_2.4__3,Table 2,4,not linked,,,"annotated frames our tactical recordings, 4 classes 350 frames"
+table_2.350,Table 2,350,not linked,,,"frames our tactical recordings, 4 classes 350 frames"
+table_2.3750,Table 2,"3,750",not linked,,,"tactical camera, DFL Bundesliga sample clips 3,750 frames(5 clips × 30 s)"
+table_2.5,Table 2,5,not linked,,,"DFL Bundesliga sample clips 3,750 frames(5 clips × 30 s)"
+table_2.30__2,Table 2,30,not linked,,,"sample clips 3,750 frames(5 clips × 30 s)"
+s5.80,5 Results,80,not linked,,,"with an RTX 4080 Laptop GPU limited to 80 W and a Ryzen 9 7940HS CPU,"
+s5.9,5 Results,9,not linked,,,"4080 Laptop GPU limited to 80 W and a Ryzen 9 7940HS CPU, except the"
+s5.4,5 Results,4,not linked,,,"on a laptop with an RTX 3050 Laptop GPU (4 GB) and a"
+s5.60,5 Results,60,not linked,,,"an RTX 3050 Laptop GPU (4 GB) and a Ryzen 7 5800H CPU."
+s5.7,5 Results,7,not linked,,,"GPU (4 GB) and a Ryzen 7 5800H CPU."
+s5_1.37_1,5.1 Runtime,37.1,REPRODUCED,`runtime.engine.stats.throughput_fps`,runtime/2026-12-02T033017Z,events and value models — processes 37.1 frames per second of 1920 ×
+s5_1.1920,5.1 Runtime,1920,not linked,,,models — processes 37.1 frames per second of 1920 × 1080-pixel video (27.0 ms
+s5_1.1080,5.1 Runtime,1080,not linked,,,— processes 37.1 frames per second of 1920 × 1080-pixel video (27.0 ms per
+s5_1.27_0,5.1 Runtime,27.0,REPRODUCED,`runtime.engine.stats.ms_per_frame`,runtime/2026-12-02T033017Z,"per second of 1920 × 1080-pixel video (27.0 ms per frame), above the 25"
+s5_1.25,5.1 Runtime,25,not linked,,,"video (27.0 ms per frame), above the 25 frames per second of"
+s5_1.640,5.1 Runtime,640,not linked,,,"per second of broadcast video, and the 640-pixel detector alone takes"
+s5_1.5_53,5.1 Runtime,5.53,REPRODUCED,`runtime.detector.fast.ms`,runtime/2026-12-02T033017Z,and the 640-pixel detector alone takes 5.53 ms per frame as a TensorRT
+table_3.10_95,Table 3,10.95,REPRODUCED,`runtime.stage.detect.ms`,runtime/2026-12-02T033017Z,Detection Layer 1 10.95
+table_3.6_50,Table 3,6.50,REPRODUCED,`runtime.stage.track.ms`,runtime/2026-12-02T033017Z,Tracking Layer 1 6.50
+table_3.1_45,Table 3,1.45,REPRODUCED,`runtime.stage.pitch.ms`,runtime/2026-12-02T033017Z,Field registration Layer 1 1.45
+table_3.1_00,Table 3,1.00,REPRODUCED,`runtime.stage.teams.ms`,runtime/2026-12-02T033017Z,Team colors Layer 1 1.00
+table_3.0_60,Table 3,0.60,REPRODUCED,`runtime.stage.events.ms`,runtime/2026-12-02T033017Z,Events Layer 3 0.60
+table_3.0_10,Table 3,0.10,REPRODUCED,`runtime.stage.map.ms`,runtime/2026-12-02T033017Z,Projection Layer 2 0.10
+table_3.0_00,Table 3,0.00,REPRODUCED,`runtime.stage.draw.ms`,runtime/2026-12-02T033017Z,Drawing output 0.00
+table_3.20_60,Table 3,20.60,REPRODUCED,computed from runtime/2026-12-02T033017Z,,All timed stages Layers 1–3 20.60
+table_3.6_38,Table 3,6.38,REPRODUCED,computed from runtime/2026-12-02T033017Z,,"end-of-run flush, frame reading and queue — 6.38"
+table_3.1,Table 3,1,not linked,,,Whole frame (1 / 37.1 frames per second) —
+table_3.37_1,Table 3,37.1,REPRODUCED,`runtime.engine.stats.throughput_fps`,runtime/2026-12-02T033017Z,Whole frame (1 / 37.1 frames per second) — 26.98
+table_3.26_98,Table 3,26.98,REPRODUCED,`runtime.engine.stats.ms_per_frame`,runtime/2026-12-02T033017Z,Whole frame (1 / 37.1 frames per second) — 26.98
+s5_1.6_38,5.1 Runtime,6.38,REPRODUCED,computed from runtime/2026-12-02T033017Z,,The 6.38 ms outside the stages are
+s5_1.39_3,5.1 Runtime,39.3,REPRODUCED,`runtime.engine.stats.throughput_fps_to_last_frame`,runtime/2026-12-02T033017Z,"last processed frame, the chain processes 39.3 frames per second (25.5 ms"
+s5_1.25_5,5.1 Runtime,25.5,REPRODUCED,`runtime.engine.stats.ms_per_frame_to_last_frame`,runtime/2026-12-02T033017Z,the chain processes 39.3 frames per second (25.5 ms per frame).
+s5_1.19_90,5.1 Runtime,19.90,REPRODUCED,computed from runtime/2026-12-02T033017Z,,"The four stages of Layer 1 take 19.90 ms, so the detector and the"
+s5_1.49,5.1 Runtime,49,not linked,,,On the 49 test clips of Dataset 5 (also
+s5_1.1920__2,5.1 Runtime,1920,not linked,,,"On the 49 test clips of Dataset 5 (also 1920 × 1080 pixels), reading every"
+s5_1.1080__2,5.1 Runtime,1080,not linked,,,"the 49 test clips of Dataset 5 (also 1920 × 1080 pixels), reading every frame"
+s5_1.24_9,5.1 Runtime,24.9,REPRODUCED,`runner.fps`,gsr_perception/2026-10-24T195045Z,"every prediction, the chain processes 24.9 frames per second on the RTX"
+s5_1.1_1,5.1 Runtime,1.1,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 2, row Full Baseline)",,"on the same clips the GSR baseline processes 1.1, measured by its authors on"
+s5_2.0,5.2 How the results are scored,0,not linked,,,"is reported as not measured, not as 0."
+s5_3_1.65_2,5.3.1 Detection,65.2,REPRODUCED,`detector.ckpt.small.val.mAP50-95`,code_facts/2026-10-20T200444Z,validation split: the small tier reaches 65.2% mAP50–95 and 90.7% mAP50
+s5_3_1.90_7,5.3.1 Detection,90.7,REPRODUCED,`detector.ckpt.small.val.mAP50`,code_facts/2026-10-20T200444Z,"the small tier reaches 65.2% mAP50–95 and 90.7% mAP50 (Fig. 10), and the"
+s5_3_1.99,5.3.1 Detection,99,not linked,,,"and the confusion matrix gives a recall of 99% for players, 95% for"
+s5_3_1.95,5.3.1 Detection,95,not linked,,,"matrix gives a recall of 99% for players, 95% for goalkeepers, 97% for"
+s5_3_1.97,5.3.1 Detection,97,not linked,,,"of 99% for players, 95% for goalkeepers, 97% for referees and 66% for the"
+s5_3_1.66,5.3.1 Detection,66,not linked,,,"95% for goalkeepers, 97% for referees and 66% for the ball."
+fig_10.160,Fig 10 caption,160,not linked,,,and training and validation curves over 160 epochs (right) of the adopted
+s5_3_1.1_41,5.3.1 Detection,1.41,REPRODUCED,`ttc.box.width_ratio`,teamtrack_boxconv/2026-11-13T154357Z,"annotation convention, whose boxes are 1.41 times as wide and 1.12 times"
+s5_3_1.1_12,5.3.1 Detection,1.12,REPRODUCED,`ttc.box.height_ratio`,teamtrack_boxconv/2026-11-13T154357Z,whose boxes are 1.41 times as wide and 1.12 times as tall as ours
+s5_3_1.45_7,5.3.1 Detection,45.7,REPRODUCED,`tt.track.DetA`,teamtrack/2026-11-13T152504Z,"as misses; as trained, the DetA is 45.7."
+s5_3_1.57_5,5.3.1 Detection,57.5,REPRODUCED,`ttc.track.DetA`,teamtrack_boxconv/2026-11-13T154357Z,"Ours reaches 57.5 on Dataset 3, against"
+s5_3_1.62_8,5.3.1 Detection,62.8,not linked,,,"Ours reaches 57.5 on Dataset 3, against 62.8–64.4, and 62.8 on Dataset 4,"
+s5_3_1.64_4,5.3.1 Detection,64.4,not linked,,,"Ours reaches 57.5 on Dataset 3, against 62.8–64.4, and 62.8 on Dataset 4,"
+s5_3_1.62_8__2,5.3.1 Detection,62.8,REPRODUCED,`stv2s.track.DetA`,soccertrack_v2_subset/2026-11-13T153942Z,"57.5 on Dataset 3, against 62.8–64.4, and 62.8 on Dataset 4, against 74–76."
+s5_3_1.74,5.3.1 Detection,74,not linked,,,"62.8–64.4, and 62.8 on Dataset 4, against 74–76."
+s5_3_1.76,5.3.1 Detection,76,not linked,,,"62.8–64.4, and 62.8 on Dataset 4, against 74–76."
+table_4.64_4,Table 4,64.4,not linked,,,"ByteTrack with YOLOv8 (Scott et al., 2024) 64.4"
+table_4.62_8,Table 4,62.8,not linked,,,"BoT-SORT with YOLOv8 (Scott et al., 2024) 62.8"
+table_4.57_5,Table 4,57.5,REPRODUCED,`ttc.track.DetA`,teamtrack_boxconv/2026-11-13T154357Z,Proposed methodology 57.5
+table_4.74,Table 4,74,not linked,,,"ByteTrack baseline (Jian et al., 2025) 74"
+table_4.76,Table 4,76,not linked,,,"Deep-EIoU (Jian et al., 2025) 76"
+table_4.76__2,Table 4,76,not linked,,,"challenge winner (Jian et al., 2025) 76"
+table_4.62_8__2,Table 4,62.8,REPRODUCED,`stv2s.track.DetA`,soccertrack_v2_subset/2026-11-13T153942Z,Proposed methodology 62.8
+s5_3_1.464689,5.3.1 Detection,"464,689",REPRODUCED,`gsr.objects.player`,gsr_data/2026-10-19T202915Z,"Players, 464,689 of the 529,105 annotated"
+s5_3_1.529105,5.3.1 Detection,"529,105",REPRODUCED,`gsr.athletes`,gsr_data/2026-10-19T202915Z,"Players, 464,689 of the 529,105 annotated athletes, are found"
+s5_3_1.89_8,5.3.1 Detection,89.8,REPRODUCED,`detection.per_class.player.precision`,gsr_perception/2026-10-24T195045Z,"529,105 annotated athletes, are found with 89.8% precision and 78.1% recall."
+s5_3_1.78_1,5.3.1 Detection,78.1,REPRODUCED,`detection.per_class.player.recall`,gsr_perception/2026-10-24T195045Z,"athletes, are found with 89.8% precision and 78.1% recall."
+s5_3_1.8,5.3.1 Detection,8,not linked,,,"the ball the size decides: none smaller than 8 pixels is found, 13.6% of"
+s5_3_1.13_6,5.3.1 Detection,13.6,REPRODUCED,`gsrb.recall.<16px`,gsr_ball_by_size/2026-11-15T210131Z,"none smaller than 8 pixels is found, 13.6% of those of 8–16 pixels and"
+s5_3_1.8__2,5.3.1 Detection,8,not linked,,,"than 8 pixels is found, 13.6% of those of 8–16 pixels and 29.2% of those"
+s5_3_1.16,5.3.1 Detection,16,not linked,,,"than 8 pixels is found, 13.6% of those of 8–16 pixels and 29.2% of those of"
+s5_3_1.29_2,5.3.1 Detection,29.2,REPRODUCED,`gsrb.recall.<32px`,gsr_ball_by_size/2026-11-15T210131Z,"is found, 13.6% of those of 8–16 pixels and 29.2% of those of 16–32 pixels,"
+s5_3_1.16__2,5.3.1 Detection,16,not linked,,,"those of 8–16 pixels and 29.2% of those of 16–32 pixels, and detections"
+s5_3_1.32,5.3.1 Detection,32,not linked,,,"of 8–16 pixels and 29.2% of those of 16–32 pixels, and detections"
+s5_3_1.16__3,5.3.1 Detection,16,not linked,,,"of 16–32 pixels, and detections smaller than 16 pixels are almost all false"
+s5_3_1.2_2,5.3.1 Detection,2.2,REPRODUCED,`gsrb.precision.<16px`,gsr_ball_by_size/2026-11-15T210131Z,"than 16 pixels are almost all false alarms (2.2% precision, against 59.3% for"
+s5_3_1.59_3,5.3.1 Detection,59.3,REPRODUCED,`gsrb.precision.<32px`,gsr_ball_by_size/2026-11-15T210131Z,"all false alarms (2.2% precision, against 59.3% for 16–32 pixels)."
+s5_3_1.16__4,5.3.1 Detection,16,not linked,,,"alarms (2.2% precision, against 59.3% for 16–32 pixels)."
+s5_3_1.32__2,5.3.1 Detection,32,not linked,,,"alarms (2.2% precision, against 59.3% for 16–32 pixels)."
+fig_12.1920,Fig 12 caption,"1,920",not linked,,,"and recall of the ball by its size in the 1,920 × 1,080 frame (b)."
+fig_12.1080,Fig 12 caption,"1,080",not linked,,,"of the ball by its size in the 1,920 × 1,080 frame (b)."
+table_5.464689,Table 5,"464,689",REPRODUCED,`gsr.objects.player`,gsr_data/2026-10-19T202915Z,"Player 464,689 89.8 78.1"
+table_5.89_8,Table 5,89.8,REPRODUCED,`detection.per_class.player.precision`,gsr_perception/2026-10-24T195045Z,"Player 464,689 89.8 78.1"
+table_5.78_1,Table 5,78.1,REPRODUCED,`detection.per_class.player.recall`,gsr_perception/2026-10-24T195045Z,"Player 464,689 89.8 78.1"
+table_5.19459,Table 5,"19,459",REPRODUCED,`gsr.objects.goalkeeper`,gsr_data/2026-10-19T202915Z,"Goalkeeper 19,459 90.2 17.5"
+table_5.90_2,Table 5,90.2,REPRODUCED,`detection.per_class.goalkeeper.precision`,gsr_perception/2026-10-24T195045Z,"Goalkeeper 19,459 90.2 17.5"
+table_5.17_5,Table 5,17.5,REPRODUCED,`detection.per_class.goalkeeper.recall`,gsr_perception/2026-10-24T195045Z,"Goalkeeper 19,459 90.2 17.5"
+table_5.44957,Table 5,"44,957",REPRODUCED,`gsr.objects.referee`,gsr_data/2026-10-19T202915Z,"Referee 44,957 72.2 43.3"
+table_5.72_2,Table 5,72.2,REPRODUCED,`detection.per_class.referee.precision`,gsr_perception/2026-10-24T195045Z,"Referee 44,957 72.2 43.3"
+table_5.43_3,Table 5,43.3,REPRODUCED,`detection.per_class.referee.recall`,gsr_perception/2026-10-24T195045Z,"Referee 44,957 72.2 43.3"
+table_5.34129,Table 5,"34,129",REPRODUCED,`gsr.objects.ball`,gsr_data/2026-10-19T202915Z,"Ball 34,129 52.2 25.3"
+table_5.52_2,Table 5,52.2,REPRODUCED,`gsrb.pooled.precision`,gsr_ball_by_size/2026-11-15T210131Z,"Ball 34,129 52.2 25.3"
+table_5.25_3,Table 5,25.3,REPRODUCED,`detection.ball.recall`,gsr_perception/2026-10-24T195045Z,"Ball 34,129 52.2 25.3"
+table_5.1920,Table 5,"1,920",not linked,,,"Ball, by box diagonal in a 1,920 × 1,080 frame"
+table_5.1080,Table 5,"1,080",not linked,,,"Ball, by box diagonal in a 1,920 × 1,080 frame"
+table_5.8,Table 5,8,not linked,,,Smaller than 8 px 37 0.0 0.0
+table_5.37,Table 5,37,REPRODUCED,`gsrb.gt.<8px`,gsr_ball_by_size/2026-11-15T210131Z,Smaller than 8 px 37 0.0 0.0
+table_5.0_0,Table 5,0.0,REPRODUCED,`gsrb.precision.<8px`,gsr_ball_by_size/2026-11-15T210131Z,Smaller than 8 px 37 0.0 0.0
+table_5.0_0__2,Table 5,0.0,REPRODUCED,`gsrb.recall.<8px`,gsr_ball_by_size/2026-11-15T210131Z,Smaller than 8 px 37 0.0 0.0
+table_5.8__2,Table 5,8,not linked,,,"8–16 px 5,695 2.2 13.6"
+table_5.16,Table 5,16,not linked,,,"8–16 px 5,695 2.2 13.6"
+table_5.5695,Table 5,"5,695",REPRODUCED,`gsrb.gt.<16px`,gsr_ball_by_size/2026-11-15T210131Z,"8–16 px 5,695 2.2 13.6"
+table_5.2_2,Table 5,2.2,REPRODUCED,`gsrb.precision.<16px`,gsr_ball_by_size/2026-11-15T210131Z,"8–16 px 5,695 2.2 13.6"
+table_5.13_6,Table 5,13.6,REPRODUCED,`gsrb.recall.<16px`,gsr_ball_by_size/2026-11-15T210131Z,"8–16 px 5,695 2.2 13.6"
+table_5.16__2,Table 5,16,not linked,,,"16–32 px 23,911 59.3 29.2"
+table_5.32,Table 5,32,not linked,,,"16–32 px 23,911 59.3 29.2"
+table_5.23911,Table 5,"23,911",REPRODUCED,`gsrb.gt.<32px`,gsr_ball_by_size/2026-11-15T210131Z,"16–32 px 23,911 59.3 29.2"
+table_5.59_3,Table 5,59.3,REPRODUCED,`gsrb.precision.<32px`,gsr_ball_by_size/2026-11-15T210131Z,"16–32 px 23,911 59.3 29.2"
+table_5.29_2,Table 5,29.2,REPRODUCED,`gsrb.recall.<32px`,gsr_ball_by_size/2026-11-15T210131Z,"16–32 px 23,911 59.3 29.2"
+s5_3_2.36_9,5.3.2 Tracking,36.9,REPRODUCED,`tt.track.HOTA`,teamtrack/2026-11-13T152504Z,"of Section 5.3.1 (as trained: HOTA 36.9, IDF1 48.0); on the fish-eye"
+s5_3_2.48_0,5.3.2 Tracking,48.0,REPRODUCED,`tt.track.IDF1`,teamtrack/2026-11-13T152504Z,"Section 5.3.1 (as trained: HOTA 36.9, IDF1 48.0); on the fish-eye view of"
+s5_3_2.10_2,5.3.2 Tracking,10.2,REPRODUCED,`tt.runner.fps`,teamtrack/2026-11-13T152504Z,"tier runs on an enlarged input, at 10.2 and 13.7 frames per second."
+s5_3_2.13_7,5.3.2 Tracking,13.7,REPRODUCED,`stv2.runner.fps`,soccertrack_v2/2026-11-13T030914Z,"tier runs on an enlarged input, at 10.2 and 13.7 frames per second."
+table_6.59_3,Table 6,59.3,EXTERNAL_VERIFIED,"published: TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos (Table 5(a), row ByteTrack)",,"with YOLOv8 (Scott et al., 2024) yes 59.3 74.2"
+table_6.74_2,Table 6,74.2,EXTERNAL_VERIFIED,"published: TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos (Table 5(a), row ByteTrack)",,"with YOLOv8 (Scott et al., 2024) yes 59.3 74.2"
+table_6.58_4,Table 6,58.4,not linked,,,"with YOLOv8 (Scott et al., 2024) yes 58.4 73.8"
+table_6.73_8,Table 6,73.8,not linked,,,"with YOLOv8 (Scott et al., 2024) yes 58.4 73.8"
+table_6.45_9,Table 6,45.9,REPRODUCED,`ttc.track.HOTA`,teamtrack_boxconv/2026-11-13T154357Z,Proposed methodology yes 45.9 60.0
+table_6.60_0,Table 6,60.0,REPRODUCED,`ttc.track.IDF1`,teamtrack_boxconv/2026-11-13T154357Z,Proposed methodology yes 45.9 60.0
+table_6.42,Table 6,42,not linked,,,"ByteTrack baseline (Jian et al., 2025) yes 42 —"
+table_6.54,Table 6,54,not linked,,,"Deep-EIoU (Jian et al., 2025) yes 54 —"
+table_6.60,Table 6,60,not linked,,,"challenge winner (Jian et al., 2025) no 60 —"
+table_6.25_2,Table 6,25.2,REPRODUCED,`stv2s.track.HOTA`,soccertrack_v2_subset/2026-11-13T153942Z,Proposed methodology yes 25.2 24.9
+table_6.24_9,Table 6,24.9,REPRODUCED,`stv2s.track.IDF1`,soccertrack_v2_subset/2026-11-13T153942Z,Proposed methodology yes 25.2 24.9
+table_6.57_64,Table 6,57.64,not linked,,,"GSR baseline (Somers et al., 2024) no 57.64 —"
+table_6.41_7,Table 6,41.7,REPRODUCED,`gshota.image_iou.person.HOTA`,gsr_gshota/2026-10-20T074340Z,Proposed methodology yes 41.7 52.4
+table_6.52_4,Table 6,52.4,REPRODUCED,`gshota.image_iou.person.IDF1`,gsr_gshota/2026-10-20T074340Z,Proposed methodology yes 41.7 52.4
+s5_3_2.45_9,5.3.2 Tracking,45.9,REPRODUCED,`ttc.track.HOTA`,teamtrack_boxconv/2026-11-13T154357Z,"on Dataset 3 our chain reaches HOTA 45.9 and IDF1 60.0, against 59.3"
+s5_3_2.60_0,5.3.2 Tracking,60.0,REPRODUCED,`ttc.track.IDF1`,teamtrack_boxconv/2026-11-13T154357Z,"3 our chain reaches HOTA 45.9 and IDF1 60.0, against 59.3 and 74.2 for"
+s5_3_2.59_3,5.3.2 Tracking,59.3,EXTERNAL_VERIFIED,"published: TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos (Table 5(a), row ByteTrack)",,"reaches HOTA 45.9 and IDF1 60.0, against 59.3 and 74.2 for ByteTrack with a"
+s5_3_2.74_2,5.3.2 Tracking,74.2,EXTERNAL_VERIFIED,"published: TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos (Table 5(a), row ByteTrack)",,"HOTA 45.9 and IDF1 60.0, against 59.3 and 74.2 for ByteTrack with a detector"
+s5_3_2.1442,5.3.2 Tracking,"1,442",REPRODUCED,computed from soccertrack_v2_subset/2026-11-13T153942Z,,"the four-minute clips of Dataset 4 it makes 1,442 identity switches per clip,"
+s5_3_2.630,5.3.2 Tracking,630,not linked,,,"1,442 identity switches per clip, against 630 for the challenge's ByteTrack"
+s5_3_2.41_7,5.3.2 Tracking,41.7,REPRODUCED,`gshota.image_iou.person.HOTA`,gsr_gshota/2026-10-20T074340Z,"On Dataset 5 our HOTA is 41.7, against 57.64 for the GSR"
+s5_3_2.57_64,5.3.2 Tracking,57.64,not linked,,,"On Dataset 5 our HOTA is 41.7, against 57.64 for the GSR baseline, an"
+s5_3_2.1_1,5.3.2 Tracking,1.1,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 2, row Full Baseline)",,"trained on the GSR training split, at 1.1 frames per second; ours runs"
+s5_3_2.24_9,5.3.2 Tracking,24.9,REPRODUCED,`runner.fps`,gsr_perception/2026-10-24T195045Z,"1.1 frames per second; ours runs online at 24.9, without broadcast training."
+s5_3_3.3600,5.3.3 Field registration,"3,600",REPRODUCED,"computed from homography_drift/2026-10-20T050456Z, homography_drift/2026-11-13T153937Z, homography_drift/2026-11-13T154038Z, homography_drift/2026-11-13T154133Z, homography_drift/2026-11-13T154240Z",,"11 a homography is available on every frame (3,600 of 3,600): 220 of 250"
+s5_3_3.3600__2,5.3.3 Field registration,"3,600",REPRODUCED,"computed from homography_drift/2026-10-20T050456Z, homography_drift/2026-11-13T153937Z, homography_drift/2026-11-13T154038Z, homography_drift/2026-11-13T154133Z, homography_drift/2026-11-13T154240Z",,"is available on every frame (3,600 of 3,600): 220 of 250 landmark fits"
+s5_3_3.220,5.3.3 Field registration,220,REPRODUCED,"computed from homography_drift/2026-10-20T050456Z, homography_drift/2026-11-13T153937Z, homography_drift/2026-11-13T154038Z, homography_drift/2026-11-13T154133Z, homography_drift/2026-11-13T154240Z",,"available on every frame (3,600 of 3,600): 220 of 250 landmark fits succeed"
+s5_3_3.250,5.3.3 Field registration,250,REPRODUCED,"computed from homography_drift/2026-10-20T050456Z, homography_drift/2026-11-13T153937Z, homography_drift/2026-11-13T154038Z, homography_drift/2026-11-13T154133Z, homography_drift/2026-11-13T154240Z",,"on every frame (3,600 of 3,600): 220 of 250 landmark fits succeed and"
+s5_3_3.93_8,5.3.3 Field registration,93.8,REPRODUCED,"computed from homography_drift/2026-10-20T050456Z, homography_drift/2026-11-13T153937Z, homography_drift/2026-11-13T154038Z, homography_drift/2026-11-13T154133Z, homography_drift/2026-11-13T154240Z",,carries the matrix over the others (on 93.8% of the frames from a fit at
+s5_3_3.30,5.3.3 Field registration,30,not linked,,,"(on 93.8% of the frames from a fit at most 30 frames old); the landmarks,"
+s5_3_3.0_37,5.3.3 Field registration,0.37,REPRODUCED,`hdrift.propagate.homography.fit_quality.held_out_reproj_median_m`,homography_drift/2026-11-13T154133Z,"at a time, are predicted within a median of 0.37–0.50 m per clip, and all"
+s5_3_3.0_50,5.3.3 Field registration,0.50,REPRODUCED,`hdrift.propagate.homography.fit_quality.held_out_reproj_median_m`,homography_drift/2026-11-13T154240Z,"time, are predicted within a median of 0.37–0.50 m per clip, and all positions"
+s5_3_3.0_20,5.3.3 Field registration,0.20,REPRODUCED,`hdrift.propagate.homography.stability.refit_frames.median_m`,homography_drift/2026-11-13T154240Z,"m per clip, and all positions jump by only 0.20–0.36 m at a new fit."
+s5_3_3.0_36,5.3.3 Field registration,0.36,REPRODUCED,`hdrift.propagate.homography.stability.refit_frames.median_m`,homography_drift/2026-11-13T154133Z,"clip, and all positions jump by only 0.20–0.36 m at a new fit."
+table_7.0_25,Table 7,0.25,REPRODUCED,`hdrift.propagate.homography.stability.refit_frames.median_m`,homography_drift/2026-10-20T050456Z,Clip 1 0.25
+table_7.0_30,Table 7,0.30,REPRODUCED,`hdrift.propagate.homography.stability.refit_frames.median_m`,homography_drift/2026-11-13T153937Z,Clip 2 0.30
+table_7.0_21,Table 7,0.21,REPRODUCED,`hdrift.propagate.homography.stability.refit_frames.median_m`,homography_drift/2026-11-13T154038Z,Clip 3 0.21
+table_7.0_36,Table 7,0.36,REPRODUCED,`hdrift.propagate.homography.stability.refit_frames.median_m`,homography_drift/2026-11-13T154133Z,Clip 4 0.36
+table_7.0_20,Table 7,0.20,REPRODUCED,`hdrift.propagate.homography.stability.refit_frames.median_m`,homography_drift/2026-11-13T154240Z,Clip 5 0.20
+table_7.0_22,Table 7,0.22,REPRODUCED,`reg.tswc.nbjw.hold.N1.proj_err_m.median`,field_registration/2026-10-24T205232Z,"& Agudo, 2024), fitted on every frame 0.22"
+table_7.0_78,Table 7,0.78,REPRODUCED,`reg.tswc.nbjw.hold.N15.proj_err_m.median`,field_registration/2026-10-24T205232Z,"NBJW, fitted every 15th frame, held still 0.78"
+table_7.0_34,Table 7,0.34,REPRODUCED,`reg.tswc.nbjw.propagate.N15.proj_err_m.median`,field_registration/2026-10-24T205232Z,"every 15th frame, with our propagation 0.34"
+s5_3_3.0_22,5.3.3 Field registration,0.22,REPRODUCED,`reg.tswc.nbjw.per_frame.proj_err_m.median`,field_registration/2026-10-24T205232Z,NBJW reaches a median projection error of 0.22 m in our re-run (its authors
+s5_3_3.0_20__2,5.3.3 Field registration,0.20,not linked,,,"of 0.22 m in our re-run (its authors report 0.20 m) refitted on every frame,"
+s5_3_3.192,5.3.3 Field registration,192,REPRODUCED,`reg.wc14.nbjw.ms_per_frame`,field_registration/2026-10-24T205232Z,"report 0.20 m) refitted on every frame, at 192 ms per fit; fitted only every"
+s5_3_3.0_78,5.3.3 Field registration,0.78,REPRODUCED,`reg.tswc.nbjw.hold.N15.proj_err_m.median`,field_registration/2026-10-24T205232Z,"frame and held still, its error rises to 0.78 m, and carried between fits"
+s5_3_3.0_34,5.3.3 Field registration,0.34,REPRODUCED,`reg.tswc.nbjw.propagate.N15.proj_err_m.median`,field_registration/2026-10-24T205232Z,"fits by our propagation it falls back to 0.34 m, so a slow but accurate"
+s5_3_4.93_4,5.3.4 Team colors,93.4,REPRODUCED,`team.team.coverage`,gsr_perception/2026-10-24T195045Z,"5 the pipeline gives a team and a role to 93.4% of the athletes it detects,"
+s5_3_4.87_1,5.3.4 Team colors,87.1,REPRODUCED,`team.team.accuracy_when_known`,gsr_perception/2026-10-24T195045Z,"when it gives one, the team is correct for 87.1% of them and the role for"
+s5_3_4.95_0,5.3.4 Team colors,95.0,REPRODUCED,`team.role.accuracy_when_known`,gsr_perception/2026-10-24T195045Z,"correct for 87.1% of them and the role for 95.0%, without labelled kit data."
+table_8.100,Table 8,100,not linked,,,Position only 100 100
+table_8.100__2,Table 8,100,not linked,,,Position only 100 100
+table_8.99_0,Table 8,99.0,REPRODUCED,computed from gsr_gshota/2026-10-20T074340Z,,Position + role 99.0 95.6
+table_8.95_6,Table 8,95.6,REPRODUCED,computed from published values,,Position + role 99.0 95.6
+table_8.92_4,Table 8,92.4,REPRODUCED,computed from gsr_gshota/2026-10-20T074340Z,,Position + team 92.4 86.8
+table_8.86_8,Table 8,86.8,REPRODUCED,computed from published values,,Position + team 92.4 86.8
+s5_3_4.99_0,5.3.4 Team colors,99.0,REPRODUCED,computed from gsr_gshota/2026-10-20T074340Z,,Requiring the role keeps 99.0% of our score and 95.6% of
+s5_3_4.95_6,5.3.4 Team colors,95.6,REPRODUCED,computed from published values,,"the role keeps 99.0% of our score and 95.6% of the baseline's, and"
+s5_3_4.92_4,5.3.4 Team colors,92.4,REPRODUCED,computed from gsr_gshota/2026-10-20T074340Z,,"of the baseline's, and requiring the team 92.4% and 86.8%: our label-free"
+s5_3_4.86_8,5.3.4 Team colors,86.8,REPRODUCED,computed from published values,,"baseline's, and requiring the team 92.4% and 86.8%: our label-free assignment"
+s5_4_1.0_05,5.4.1 Athlete positions,0.05,not linked,,,"the pitch, with a similarity that falls to 0.05 at 5 m, beyond which no match"
+s5_4_1.5,5.4.1 Athlete positions,5,not linked,,,"with a similarity that falls to 0.05 at 5 m, beyond which no match is"
+table_9.42_65,Table 9,42.65,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 1, row Test / Pitch ✓ Role ✗ Team ✗ Jersey ✗)",,Position only 42.65 46.2
+table_9.46_2,Table 9,46.2,REPRODUCED,`gshota.pitch_only.person.HOTA`,gsr_gshota/2026-11-18T214717Z,Position only 42.65 46.2
+table_9.40_76,Table 9,40.76,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 1, row Test / Pitch ✓ Role ✓ Team ✗ Jersey ✗)",,Position + role 40.76 45.1
+table_9.45_1,Table 9,45.1,REPRODUCED,`gshota.pitch_role.person.HOTA`,gsr_gshota/2026-11-18T214717Z,Position + role 40.76 45.1
+table_9.37_03,Table 9,37.03,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 1, row Test / Pitch ✓ Role ✗ Team ✓ Jersey ✗)",,Position + team 37.03 39.5
+table_9.39_5,Table 9,39.5,REPRODUCED,`gshota.pitch_team.person.HOTA`,gsr_gshota/2026-11-18T214717Z,Position + team 37.03 39.5
+table_9.99_5,Table 9,99.5,REPRODUCED,`projection.frames_with_homography_rate`,gsr_perception/2026-11-18T210354Z,Frames with a homography (%) — 99.5
+table_9.0_67,Table 9,0.67,REPRODUCED,`projection.athlete_error_median_m`,gsr_perception/2026-11-18T210354Z,"Position error, median (m) — 0.67"
+s5_4_1.99_5,5.4.1 Athlete positions,99.5,REPRODUCED,`projection.frames_with_homography_rate`,gsr_perception/2026-11-18T210354Z,"With NBJW a homography is available on 99.5% of the frames, and the chain"
+s5_4_1.46_2,5.4.1 Athlete positions,46.2,REPRODUCED,`gshota.pitch_only.person.HOTA`,gsr_gshota/2026-11-18T214717Z,"the chain reaches a position-only GS-HOTA of 46.2, against 42.65 for the"
+s5_4_1.42_65,5.4.1 Athlete positions,42.65,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 1, row Test / Pitch ✓ Role ✗ Team ✗ Jersey ✗)",,"a position-only GS-HOTA of 46.2, against 42.65 for the baseline, and 45.1"
+s5_4_1.45_1,5.4.1 Athlete positions,45.1,REPRODUCED,`gshota.pitch_role.person.HOTA`,gsr_gshota/2026-11-18T214717Z,"of 46.2, against 42.65 for the baseline, and 45.1 and 39.5 with the role or the"
+s5_4_1.39_5,5.4.1 Athlete positions,39.5,REPRODUCED,`gshota.pitch_team.person.HOTA`,gsr_gshota/2026-11-18T214717Z,"against 42.65 for the baseline, and 45.1 and 39.5 with the role or the team"
+s5_4_1.40_76,5.4.1 Athlete positions,40.76,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 1, row Test / Pitch ✓ Role ✓ Team ✗ Jersey ✗)",,"with the role or the team required, against 40.76 and 37.03."
+s5_4_1.37_03,5.4.1 Athlete positions,37.03,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 1, row Test / Pitch ✓ Role ✗ Team ✓ Jersey ✗)",,"role or the team required, against 40.76 and 37.03."
+s5_4_1.0_67,5.4.1 Athlete positions,0.67,REPRODUCED,`projection.athlete_error_median_m`,gsr_perception/2026-11-18T210354Z,The median error of the positions placed is 0.67 m; the benchmark publishes no
+table_10.75_5,Table 10,75.5,REPRODUCED,`suite.metrica_Sample_Game_1.possession.frame_accuracy`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9"
+table_10.42_7,Table 10,42.7,REPRODUCED,`posb.metrica_Sample_Game_1.frame_accuracy`,possession_baseline/2026-11-18T215835Z,"Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9"
+table_10.3_56,Table 10,3.56,REPRODUCED,`suite.metrica_Sample_Game_1.possession.share_error_pp`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9"
+table_10.1_73,Table 10,1.73,REPRODUCED,`posb.metrica_Sample_Game_1.share_error_pp`,possession_baseline/2026-11-18T215835Z,"Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9"
+table_10.92_9,Table 10,92.9,REPRODUCED,`suite.metrica_Sample_Game_1.possession.per_state.dead.f1`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 1 75.5 42.7 3.56 1.73 92.9"
+table_10.78_2,Table 10,78.2,REPRODUCED,`suite.metrica_Sample_Game_2.possession.frame_accuracy`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5"
+table_10.43_6,Table 10,43.6,REPRODUCED,`posb.metrica_Sample_Game_2.frame_accuracy`,possession_baseline/2026-11-18T215835Z,"Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5"
+table_10.0_73,Table 10,0.73,REPRODUCED,`suite.metrica_Sample_Game_2.possession.share_error_pp`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5"
+table_10.0_23,Table 10,0.23,REPRODUCED,`posb.metrica_Sample_Game_2.share_error_pp`,possession_baseline/2026-11-18T215835Z,"Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5"
+table_10.96_5,Table 10,96.5,REPRODUCED,`suite.metrica_Sample_Game_2.possession.per_state.dead.f1`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 2 78.2 43.6 0.73 0.23 96.5"
+table_10.74_7,Table 10,74.7,REPRODUCED,`suite.metrica_Sample_Game_3.possession.frame_accuracy`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9"
+table_10.50_2,Table 10,50.2,REPRODUCED,`posb.metrica_Sample_Game_3.frame_accuracy`,possession_baseline/2026-11-18T215835Z,"Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9"
+table_10.1_68,Table 10,1.68,REPRODUCED,`suite.metrica_Sample_Game_3.possession.share_error_pp`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9"
+table_10.1_92,Table 10,1.92,REPRODUCED,`posb.metrica_Sample_Game_3.share_error_pp`,possession_baseline/2026-11-18T215835Z,"Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9"
+table_10.95_9,Table 10,95.9,REPRODUCED,`suite.metrica_Sample_Game_3.possession.per_state.dead.f1`,metrica_events/2026-11-18T213957Z,"Dataset 7, match 3 74.7 50.2 1.68 1.92 95.9"
+table_10.76_8,Table 10,76.8,REPRODUCED,`suite.sportec_Sportec_J03WMX.possession.frame_accuracy`,metrica_events/2026-11-18T213957Z,Dataset 8 76.8 40.9 0.36 4.25 97.1
+table_10.40_9,Table 10,40.9,REPRODUCED,`posb.sportec_Sportec_J03WMX.frame_accuracy`,possession_baseline/2026-11-18T215835Z,Dataset 8 76.8 40.9 0.36 4.25 97.1
+table_10.0_36,Table 10,0.36,REPRODUCED,`suite.sportec_Sportec_J03WMX.possession.share_error_pp`,metrica_events/2026-11-18T213957Z,Dataset 8 76.8 40.9 0.36 4.25 97.1
+table_10.4_25,Table 10,4.25,REPRODUCED,`posb.sportec_Sportec_J03WMX.share_error_pp`,possession_baseline/2026-11-18T215835Z,Dataset 8 76.8 40.9 0.36 4.25 97.1
+table_10.97_1,Table 10,97.1,REPRODUCED,`suite.sportec_Sportec_J03WMX.possession.per_state.dead.f1`,metrica_events/2026-11-18T213957Z,Dataset 8 76.8 40.9 0.36 4.25 97.1
+s5_4_2.76_3,5.4.2 Possession,76.3,REPRODUCED,"computed from metrica_events/2026-11-18T213957Z, possession_baseline/2026-11-18T215835Z",,"— team 1, team 2, duel or dead ball — in 76.3% of the frames, against 44.3%"
+s5_4_2.44_3,5.4.2 Possession,44.3,REPRODUCED,computed from possession_baseline/2026-11-18T215835Z,,"dead ball — in 76.3% of the frames, against 44.3% for the nearest-player"
+s5_4_2.95_6,5.4.2 Possession,95.6,REPRODUCED,computed from metrica_events/2026-11-18T213957Z,,and finds dead-ball periods with an F1 of 95.6.
+s5_4_2.1_6,5.4.2 Possession,1.6,REPRODUCED,computed from metrica_events/2026-11-18T213957Z,,"match is close to the truth for both, off by 1.6 and 2.0 percentage points on"
+s5_4_2.2_0,5.4.2 Possession,2.0,REPRODUCED,computed from possession_baseline/2026-11-18T215835Z,,"close to the truth for both, off by 1.6 and 2.0 percentage points on average,"
+s5_5_1.500,5.5.1 Events and statistics,500,not linked,,,"player performs the annotated event within 500 ms, and crosses, clearances"
+s5_5_1.3738,5.5.1 Events and statistics,"3,738",REPRODUCED,`mp.passlike.gt`,metrica_protocol/2026-11-18T213421Z,"score ours with the same rules on the same 3,738 passes and 68 shots (they"
+s5_5_1.68,5.5.1 Events and statistics,68,REPRODUCED,`mp.shot.gt`,metrica_protocol/2026-11-18T213421Z,"the same rules on the same 3,738 passes and 68 shots (they count 3,699 and"
+s5_5_1.3699,5.5.1 Events and statistics,"3,699",not linked,,,"same 3,738 passes and 68 shots (they count 3,699 and 68); their thresholds"
+s5_5_1.68__2,5.5.1 Events and statistics,68,not linked,,,"passes and 68 shots (they count 3,699 and 68); their thresholds were"
+s5_5_1.65,5.5.1 Events and statistics,65,not linked,,,"and 68); their thresholds were fitted on 65% of the game segments, and"
+table_11.73_3,Table 11,73.3,REPRODUCED,`mp.passlike.precision`,metrica_protocol/2026-11-18T213421Z,Pass precision 73.3 89.0
+table_11.89_0,Table 11,89.0,not linked,,,Pass precision 73.3 89.0
+table_11.68_9,Table 11,68.9,REPRODUCED,`mp.passlike.recall`,metrica_protocol/2026-11-18T213421Z,recall 68.9 90.0
+table_11.90_0,Table 11,90.0,not linked,,,recall 68.9 90.0
+table_11.71_0,Table 11,71.0,REPRODUCED,`mp.passlike.f1`,metrica_protocol/2026-11-18T213421Z,F1 71.0 89.0
+table_11.89_0__2,Table 11,89.0,not linked,,,F1 71.0 89.0
+table_11.54_5,Table 11,54.5,REPRODUCED,`mp.shot.precision`,metrica_protocol/2026-11-18T213421Z,Shot precision 54.5 65.0
+table_11.65_0,Table 11,65.0,not linked,,,Shot precision 54.5 65.0
+table_11.61_8,Table 11,61.8,REPRODUCED,`mp.shot.recall`,metrica_protocol/2026-11-18T213421Z,recall 61.8 65.0
+table_11.65_0__2,Table 11,65.0,not linked,,,recall 61.8 65.0
+table_11.57_9,Table 11,57.9,REPRODUCED,`mp.shot.f1`,metrica_protocol/2026-11-18T213421Z,F1 57.9 65.0
+table_11.65_0__3,Table 11,65.0,not linked,,,F1 57.9 65.0
+s5_5_1.57_9,5.5.1 Events and statistics,57.9,REPRODUCED,`mp.shot.f1`,metrica_protocol/2026-11-18T213421Z,"Our shots reach an F1 of 57.9 against 65.0, and 65.0 on the"
+s5_5_1.65_0,5.5.1 Events and statistics,65.0,not linked,,,"Our shots reach an F1 of 57.9 against 65.0, and 65.0 on the third match"
+s5_5_1.65_0__2,5.5.1 Events and statistics,65.0,not linked,,,"shots reach an F1 of 57.9 against 65.0, and 65.0 on the third match alone; our"
+s5_5_1.71_0,5.5.1 Events and statistics,71.0,REPRODUCED,`mp.pass.f1`,metrica_protocol/2026-11-18T213421Z,on the third match alone; our passes reach 71.0 against 89.0 (67.5 on the
+s5_5_1.89_0,5.5.1 Events and statistics,89.0,not linked,,,match alone; our passes reach 71.0 against 89.0 (67.5 on the third match).
+s5_5_1.67_5,5.5.1 Events and statistics,67.5,not linked,,,alone; our passes reach 71.0 against 89.0 (67.5 on the third match).
+s5_5_1.71_0__2,5.5.1 Events and statistics,71.0,REPRODUCED,`mp.pass.f1`,metrica_protocol/2026-11-18T213421Z,is dated: our pass category alone reaches 71.0 within 500 ms and 77.8 within
+s5_5_1.500__2,5.5.1 Events and statistics,500,not linked,,,our pass category alone reaches 71.0 within 500 ms and 77.8 within 2 s on the
+s5_5_1.77_8,5.5.1 Events and statistics,77.8,REPRODUCED,`events.metrica.pooled.pass.f1`,metrica_events/2026-11-18T213957Z,alone reaches 71.0 within 500 ms and 77.8 within 2 s on the same
+s5_5_1.2,5.5.1 Events and statistics,2,not linked,,,reaches 71.0 within 500 ms and 77.8 within 2 s on the same matches.
+s5_5_1.2__2,5.5.1 Events and statistics,2,not linked,,,the F1 of every event type of ours within 2 s on both datasets: restarts
+s5_5_1.96_2,5.5.1 Events and statistics,96.2,REPRODUCED,`events.metrica.pooled.corner.f1`,metrica_events/2026-11-18T213957Z,"most reliable — on Dataset 7 corners reach 96.2, throw-ins 92.0 and kick-offs"
+s5_5_1.92_0,5.5.1 Events and statistics,92.0,REPRODUCED,`events.metrica.pooled.throw_in.f1`,metrica_events/2026-11-18T213957Z,"— on Dataset 7 corners reach 96.2, throw-ins 92.0 and kick-offs 94.1 — while"
+s5_5_1.94_1,5.5.1 Events and statistics,94.1,REPRODUCED,`events.metrica.pooled.kickoff.f1`,metrica_events/2026-11-18T213957Z,"reach 96.2, throw-ins 92.0 and kick-offs 94.1 — while crosses and"
+fig_19.2,Fig 19 caption,2,not linked,,,3 — EventsF1 per event type of ours within 2 s on Datasets 7 and 8.
+table_12.3585,Table 12,"3,585",REPRODUCED,`events.metrica.pooled.pass.gt`,metrica_events/2026-11-18T213957Z,"Pass 3,585 77.8 883 65.2"
+table_12.77_8,Table 12,77.8,REPRODUCED,`events.metrica.pooled.pass.f1`,metrica_events/2026-11-18T213957Z,"Pass 3,585 77.8 883 65.2"
+table_12.883,Table 12,883,REPRODUCED,`events.sportec.pooled.pass.gt`,metrica_events/2026-11-18T213957Z,"Pass 3,585 77.8 883 65.2"
+table_12.65_2,Table 12,65.2,REPRODUCED,`events.sportec.pooled.pass.f1`,metrica_events/2026-11-18T213957Z,"Pass 3,585 77.8 883 65.2"
+table_12.68,Table 12,68,REPRODUCED,`events.metrica.pooled.shot.gt`,metrica_events/2026-11-18T213957Z,Shot 68 60.7 20 39.1
+table_12.60_7,Table 12,60.7,REPRODUCED,`events.metrica.pooled.shot.f1`,metrica_events/2026-11-18T213957Z,Shot 68 60.7 20 39.1
+table_12.20,Table 12,20,REPRODUCED,`events.sportec.pooled.shot.gt`,metrica_events/2026-11-18T213957Z,Shot 68 60.7 20 39.1
+table_12.39_1,Table 12,39.1,REPRODUCED,`events.sportec.pooled.shot.f1`,metrica_events/2026-11-18T213957Z,Shot 68 60.7 20 39.1
+table_12.44,Table 12,44,REPRODUCED,`events.metrica.pooled.cross.gt`,metrica_events/2026-11-18T213957Z,Cross 44 23.3 — —
+table_12.23_3,Table 12,23.3,REPRODUCED,`events.metrica.pooled.cross.f1`,metrica_events/2026-11-18T213957Z,Cross 44 23.3 — —
+table_12.434,Table 12,434,REPRODUCED,`events.metrica.pooled.interception.gt`,metrica_events/2026-11-18T213957Z,Interception 434 22.3 — —
+table_12.22_3,Table 12,22.3,REPRODUCED,`events.metrica.pooled.interception.f1`,metrica_events/2026-11-18T213957Z,Interception 434 22.3 — —
+table_12.26,Table 12,26,REPRODUCED,`events.metrica.pooled.corner.gt`,metrica_events/2026-11-18T213957Z,Corner 26 96.2 10 95.2
+table_12.96_2,Table 12,96.2,REPRODUCED,`events.metrica.pooled.corner.f1`,metrica_events/2026-11-18T213957Z,Corner 26 96.2 10 95.2
+table_12.10,Table 12,10,REPRODUCED,`events.sportec.pooled.corner.gt`,metrica_events/2026-11-18T213957Z,Corner 26 96.2 10 95.2
+table_12.95_2,Table 12,95.2,REPRODUCED,`events.sportec.pooled.corner.f1`,metrica_events/2026-11-18T213957Z,Corner 26 96.2 10 95.2
+table_12.109,Table 12,109,REPRODUCED,`events.metrica.pooled.throw_in.gt`,metrica_events/2026-11-18T213957Z,Throw-in 109 92.0 52 76.2
+table_12.92_0,Table 12,92.0,REPRODUCED,`events.metrica.pooled.throw_in.f1`,metrica_events/2026-11-18T213957Z,Throw-in 109 92.0 52 76.2
+table_12.52,Table 12,52,REPRODUCED,`events.sportec.pooled.throw_in.gt`,metrica_events/2026-11-18T213957Z,Throw-in 109 92.0 52 76.2
+table_12.76_2,Table 12,76.2,REPRODUCED,`events.sportec.pooled.throw_in.f1`,metrica_events/2026-11-18T213957Z,Throw-in 109 92.0 52 76.2
+table_12.33,Table 12,33,REPRODUCED,`events.metrica.pooled.goal_kick.gt`,metrica_events/2026-11-18T213957Z,Goal kick 33 71.7 14 34.5
+table_12.71_7,Table 12,71.7,REPRODUCED,`events.metrica.pooled.goal_kick.f1`,metrica_events/2026-11-18T213957Z,Goal kick 33 71.7 14 34.5
+table_12.14,Table 12,14,REPRODUCED,`events.sportec.pooled.goal_kick.gt`,metrica_events/2026-11-18T213957Z,Goal kick 33 71.7 14 34.5
+table_12.34_5,Table 12,34.5,REPRODUCED,`events.sportec.pooled.goal_kick.f1`,metrica_events/2026-11-18T213957Z,Goal kick 33 71.7 14 34.5
+table_12.89,Table 12,89,REPRODUCED,`events.metrica.pooled.free_kick.gt`,metrica_events/2026-11-18T213957Z,Free kick 89 79.4 20 53.7
+table_12.79_4,Table 12,79.4,REPRODUCED,`events.metrica.pooled.free_kick.f1`,metrica_events/2026-11-18T213957Z,Free kick 89 79.4 20 53.7
+table_12.20__2,Table 12,20,REPRODUCED,`events.sportec.pooled.free_kick.gt`,metrica_events/2026-11-18T213957Z,Free kick 89 79.4 20 53.7
+table_12.53_7,Table 12,53.7,REPRODUCED,`events.sportec.pooled.free_kick.f1`,metrica_events/2026-11-18T213957Z,Free kick 89 79.4 20 53.7
+table_12.17,Table 12,17,REPRODUCED,`events.metrica.pooled.kickoff.gt`,metrica_events/2026-11-18T213957Z,Kick-off 17 94.1 5 80.0
+table_12.94_1,Table 12,94.1,REPRODUCED,`events.metrica.pooled.kickoff.f1`,metrica_events/2026-11-18T213957Z,Kick-off 17 94.1 5 80.0
+table_12.5,Table 12,5,REPRODUCED,`events.sportec.pooled.kickoff.gt`,metrica_events/2026-11-18T213957Z,Kick-off 17 94.1 5 80.0
+table_12.80_0,Table 12,80.0,REPRODUCED,`events.sportec.pooled.kickoff.f1`,metrica_events/2026-11-18T213957Z,Kick-off 17 94.1 5 80.0
+table_12.11,Table 12,11,REPRODUCED,`events.metrica.pooled.goal.gt`,metrica_events/2026-11-18T213957Z,Goal 11 90.0 2 66.7
+table_12.90_0,Table 12,90.0,REPRODUCED,`events.metrica.pooled.goal.f1`,metrica_events/2026-11-18T213957Z,Goal 11 90.0 2 66.7
+table_12.2,Table 12,2,REPRODUCED,`events.sportec.pooled.goal.gt`,metrica_events/2026-11-18T213957Z,Goal 11 90.0 2 66.7
+table_12.66_7,Table 12,66.7,REPRODUCED,`events.sportec.pooled.goal.f1`,metrica_events/2026-11-18T213957Z,Goal 11 90.0 2 66.7
+table_12.2__2,Table 12 caption,2,not linked,,,"12 Annotated events and F1 of ours within 2 s, per type (the data of Fig."
+s5_5_2.14298,5.5.2 Expected values,"14,298",REPRODUCED,`xga.test_shots`,xg_analysis/2026-10-20T050704Z,"The xG model is scored on 14,298 held-out shots of Dataset 9,"
+s5_5_2.0_5,5.5.2 Expected values,0.5,not linked,,,"receives a higher xG than a random non-goal (0.5 is chance, 1 a perfect"
+s5_5_2.1,5.5.2 Expected values,1,not linked,,,"xG than a random non-goal (0.5 is chance, 1 a perfect ranking), the area"
+table_13.0_741,Table 13,0.741,REPRODUCED,`xga.baseline_dist_angle.auc`,xg_analysis/2026-10-20T050704Z,"et al., 2021) distance and angle to goal 0.741 0.287"
+table_13.0_287,Table 13,0.287,REPRODUCED,`xga.baseline_dist_angle.log_loss`,xg_analysis/2026-10-20T050704Z,"al., 2021) distance and angle to goal 0.741 0.287"
+table_13.0_805,Table 13,0.805,REPRODUCED,`xga.statsbomb.auc`,xg_analysis/2026-10-20T050704Z,"(StatsBomb, 2024) provider annotations 0.805 0.260"
+table_13.0_260,Table 13,0.260,REPRODUCED,`xga.statsbomb.log_loss`,xg_analysis/2026-10-20T050704Z,"(StatsBomb, 2024) provider annotations 0.805 0.260"
+table_13.0_797,Table 13,0.797,REPRODUCED,`xga.ours.auc`,xg_analysis/2026-10-20T050704Z,trees camera-reproducible features only 0.797 0.263
+table_13.0_263,Table 13,0.263,REPRODUCED,`xga.ours.log_loss`,xg_analysis/2026-10-20T050704Z,camera-reproducible features only 0.797 0.263
+s5_5_2.0_797,5.5.2 Expected values,0.797,REPRODUCED,`xga.ours.auc`,xg_analysis/2026-10-20T050704Z,"Ours reaches an AUC of 0.797 and a log loss of 0.263,"
+s5_5_2.0_263,5.5.2 Expected values,0.263,REPRODUCED,`xga.ours.log_loss`,xg_analysis/2026-10-20T050704Z,"reaches an AUC of 0.797 and a log loss of 0.263, against 0.805 and 0.260 for"
+s5_5_2.0_805,5.5.2 Expected values,0.805,REPRODUCED,`xga.statsbomb.auc`,xg_analysis/2026-10-20T050704Z,"of 0.797 and a log loss of 0.263, against 0.805 and 0.260 for the commercial"
+s5_5_2.0_260,5.5.2 Expected values,0.260,REPRODUCED,`xga.statsbomb.log_loss`,xg_analysis/2026-10-20T050704Z,"and a log loss of 0.263, against 0.805 and 0.260 for the commercial model and"
+s5_5_2.0_741,5.5.2 Expected values,0.741,REPRODUCED,`xga.baseline_dist_angle.auc`,xg_analysis/2026-10-20T050704Z,0.805 and 0.260 for the commercial model and 0.741 and 0.287 for the reference:
+s5_5_2.0_287,5.5.2 Expected values,0.287,REPRODUCED,`xga.baseline_dist_angle.log_loss`,xg_analysis/2026-10-20T050704Z,0.260 for the commercial model and 0.741 and 0.287 for the reference: it
+s6.24_9,6 Conclusion,24.9,REPRODUCED,`runner.fps`,gsr_perception/2026-10-24T195045Z,"clips of SoccerNet-GSR the chain runs at 24.9 frames per second, against"
+s6.1_1,6 Conclusion,1.1,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 2, row Full Baseline)",,"runs at 24.9 frames per second, against 1.1 for the published baseline,"
+s6.46_2,6 Conclusion,46.2,REPRODUCED,`gshota.pitch_only.person.HOTA`,gsr_gshota/2026-11-18T214717Z,"stage it reaches a position-only GS-HOTA of 46.2, against 42.65; its"
+s6.42_65,6 Conclusion,42.65,EXTERNAL_VERIFIED,"published: SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap (Table 1, row Test / Pitch ✓ Role ✗ Team ✗ Jersey ✗)",,"a position-only GS-HOTA of 46.2, against 42.65; its possession model is"
+s6.76_3,6 Conclusion,76.3,REPRODUCED,"computed from metrica_events/2026-11-18T213957Z, possession_baseline/2026-11-18T215835Z",,42.65; its possession model is correct in 76.3% of the frames of the four
+s6.44_3,6 Conclusion,44.3,REPRODUCED,computed from possession_baseline/2026-11-18T215835Z,,"of the frames of the four matches, against 44.3% for a nearest-player rule;"
+s6.0_797,6 Conclusion,0.797,REPRODUCED,`xga.ours.auc`,xg_analysis/2026-10-20T050704Z,"its expected-goals model reaches an AUC of 0.797, close to the 0.805 of a"
+s6.0_805,6 Conclusion,0.805,REPRODUCED,`xga.statsbomb.auc`,xg_analysis/2026-10-20T050704Z,"model reaches an AUC of 0.797, close to the 0.805 of a commercial provider on"

@@ -1,0 +1,223 @@
+[evidence] run homography_drift/2026-11-13T153937Z  params={'clip': 'tactical_08fd33_0', 'video': 'data/evidence_work/tactical_clips/clips/08fd33_0.mp4', 'frames': 750, 'start_frame': 0}
+[evidence] $ C:\Python3.12.7\python.exe tools\diagnose_perception.py data/evidence_work/tactical_clips/clips/08fd33_0.mp4 --frames 750 --start-frame 0 --json D:\Projects\University\footballtactics\backend\data\evidence_work\homography_drift\tactical_08fd33_0\propagate.json   (cwd=D:\Projects\University\footballtactics\backend)
+device=0 half=True backend=cuda
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+video fps=25.00  imgsz=640  frames requested=750  start=0
+
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[11/13/2026-18:39:51] [TRT] [I] Loaded engine size: 22 MiB
+[11/13/2026-18:39:51] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[11/13/2026-18:39:51] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[11/13/2026-18:39:51] [TRT] [I] Loaded engine size: 22 MiB
+[11/13/2026-18:39:52] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+✅ Team colors locked (HSV H+S)
+✅ Referee kit color locked (separation 0.56)
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+======================================================================
+  PERCEPTION DIAGNOSTIC
+======================================================================
+  frames read              750
+  post-warmup frames       720
+
+  --- ball, RAW (misleading on its own — see segmented block below) ---
+  These count every frame, including dead-ball time when the ball
+  legitimately need not be found. Judge on the live-play rate instead.
+  raw detector saw ball      590 / 750  (78.7%)
+  tracked, real (conf)       527 / 720  (73.2%)
+  tracked, GHOST (coasted)   129 / 720  (17.9%)
+  no ball at all              64 / 720  (8.9%)
+  detection gaps           n=31  median=4f  p90=11f  max=21f
+
+  --- ball, segmented by ball-INDEPENDENT play state ---
+  proxy: median player speed >= 2.0 m/s == live play
+  live-play frames           550  (76.7% of scored)
+  dead-ball frames           167  (23.3% of scored)
+  BALL FOUND IN LIVE PLAY    495 / 550  (90.0%)   <-- the number that matters
+  ball missing in live        55 / 550  (10.0%)
+  ball found during dead     160 / 167  (95.8%)   (absence here is expected)
+
+  --- Tier 0 ball-track sanity (no labels required) ---
+  Cannot prove the track is right; catches the ways it is wrong.
+    static (<0.5 m/s in play)      11 / 495  (  2.2%)   lower is better
+    teleports (>4 m in 1 frame)     1 / 495  (  0.2%)   lower is better
+    within 2 m of a player        290 / 495  ( 58.6%)   higher is better
+
+  --- homography ---
+  H available                720 / 720  (100.0%)   <-- 'not None', true forever after the first fit
+  H FRESH (<=30f old)       617 / 720  (85.7%)   <-- the honest one
+  H age                    median 10f  p90 46f  max 89f  (3.6s)
+  mean mapped players/frm  19.8
+
+  --- homography FIT QUALITY (per solve) ---
+  fit attempts             50   (too few landmarks 12, solver failed 0)
+  landmarks used           median 7.0  min 3   (fit needs >= 6)
+  RANSAC inlier ratio      median 1.000
+  landmark spread          median 0.348  p10 0.143   (0 = collinear, 1 = isotropic)
+  reproj error, in-sample  median 0.152m        (optimistic — the point helped fit H)
+  reproj error, HELD OUT   median 0.487m  p90 0.849m   <-- the fidelity number
+  longest H staleness      75 frames  (3.0s since a re-solve)
+  H propagated between fits 719 / 720 frames   (no affine 1, rejected as a cut 0)
+
+  --- projection STABILITY (common-mode shift) ---
+  Displacement shared by every mapped player at once. Real players
+  disperse and cancel; a homography that moved does not.
+    all frames   n=  717  median 0.066m  p90 0.129m  max 2.119m
+    H replaced   n=   35  median 0.295m  p90 0.863m  max 2.119m
+    H held       n=  682  median 0.063m  p90 0.115m  max 0.228m
+
+    correction at the refit, by how long H was held:
+    (the step IS the drift accumulated over that hold)
+      held   <=15f  n=  30  median 0.264m  p90 0.575m  max 0.902m
+      held  16-30f  n=   3  median 0.805m  p90 0.903m  max 0.928m
+      held 61-150f  n=   2  median 1.484m  p90 1.992m  max 2.119m
+    refit / held ratio  4.71x
+    VERDICT: the remaining step is already SMALLER than the fit's own
+             held-out error (0.487m), so two consecutive solves simply
+             disagree by that much. Going lower needs the FIT stabilised
+             (a filtered reference quad), not more propagation.
+
+  --- distance covered (the stat jitter inflates fastest) ---
+  mean step / player-frame 0.1526 m   (3.81 m/s)
+  implied distance per 90  20.60 km   (outfield norm 9-12 km)
+    ABOVE the norm. events/aggregates.py integrates this same rectified
+    sum, so whatever inflates it here inflates the published stat.
+
+  --- team assignment ---
+  colours initialised at   frame 30
+  team_sides resolved at   frame 35
+  team_sides final         {1: 'Right', 2: 'Left'}
+  first GK with a team     frame 35
+  GK instances with team   205 / 211  (97.2%)
+  GK missing map_position  0
+  GK team values seen      {'None': 6, '1': 51, '2': 154}
+  unassigned GK, by cause:
+    sides not yet resolved 6
+    no map_position        0
+    UNEXPLAINED            0
+
+  VERDICT: all 6 unassigned goalkeeper frames fall before sides resolved (frame 35). Irreducible without a faster side lock.
+  NOTE: the detector saw the ball on only 79% of frames. Ball conf is already 0.10 (high-recall), so this is a model/resolution ceiling, not a threshold to tune.
+
+  --- footage quality ---
+  --------------------------------------------------------------------
+    ball found in live play    0.90   (weak<0.85, poor<0.5)   OK  
+    homography freshness       0.86   (weak<0.9, poor<0.7)   WEAK
+    mapped players / frame     19.77   (weak<14.0, poor<8.0)   OK  
+    SCORE                      0.98   -> GOOD
+    Event statistics can be published as-is.
+
+  wrote D:\Projects\University\footballtactics\backend\data\evidence_work\homography_drift\tactical_08fd33_0\propagate.json
+[evidence] $ C:\Python3.12.7\python.exe tools\diagnose_perception.py data/evidence_work/tactical_clips/clips/08fd33_0.mp4 --frames 750 --start-frame 0 --json D:\Projects\University\footballtactics\backend\data\evidence_work\homography_drift\tactical_08fd33_0\hold.json --no-propagate   (cwd=D:\Projects\University\footballtactics\backend)
+device=0 half=True backend=cuda
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+video fps=25.00  imgsz=640  frames requested=750  start=0  PROPAGATION OFF
+
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[11/13/2026-18:40:18] [TRT] [I] Loaded engine size: 22 MiB
+[11/13/2026-18:40:18] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[11/13/2026-18:40:18] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[11/13/2026-18:40:19] [TRT] [I] Loaded engine size: 22 MiB
+[11/13/2026-18:40:19] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+✅ Team colors locked (HSV H+S)
+✅ Referee kit color locked (separation 0.56)
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+======================================================================
+  PERCEPTION DIAGNOSTIC
+======================================================================
+  frames read              750
+  post-warmup frames       720
+
+  --- ball, RAW (misleading on its own — see segmented block below) ---
+  These count every frame, including dead-ball time when the ball
+  legitimately need not be found. Judge on the live-play rate instead.
+  raw detector saw ball      590 / 750  (78.7%)
+  tracked, real (conf)       527 / 720  (73.2%)
+  tracked, GHOST (coasted)   129 / 720  (17.9%)
+  no ball at all              64 / 720  (8.9%)
+  detection gaps           n=31  median=4f  p90=11f  max=21f
+
+  --- ball, segmented by ball-INDEPENDENT play state ---
+  proxy: median player speed >= 2.0 m/s == live play
+  live-play frames           611  (85.5% of scored)
+  dead-ball frames           104  (14.5% of scored)
+  BALL FOUND IN LIVE PLAY    556 / 611  (91.0%)   <-- the number that matters
+  ball missing in live        55 / 611  (9.0%)
+  ball found during dead      97 / 104  (93.3%)   (absence here is expected)
+
+  --- Tier 0 ball-track sanity (no labels required) ---
+  Cannot prove the track is right; catches the ways it is wrong.
+    static (<0.5 m/s in play)       3 / 556  (  0.5%)   lower is better
+    teleports (>4 m in 1 frame)     4 / 556  (  0.7%)   lower is better
+    within 2 m of a player        324 / 556  ( 58.3%)   higher is better
+
+  --- homography ---
+  H available                720 / 720  (100.0%)   <-- 'not None', true forever after the first fit
+  H FRESH (<=30f old)       617 / 720  (85.7%)   <-- the honest one
+  H age                    median 10f  p90 46f  max 89f  (3.6s)
+  mean mapped players/frm  19.8
+
+  --- homography FIT QUALITY (per solve) ---
+  fit attempts             50   (too few landmarks 12, solver failed 0)
+  landmarks used           median 7.0  min 3   (fit needs >= 6)
+  RANSAC inlier ratio      median 1.000
+  landmark spread          median 0.348  p10 0.143   (0 = collinear, 1 = isotropic)
+  reproj error, in-sample  median 0.152m        (optimistic — the point helped fit H)
+  reproj error, HELD OUT   median 0.487m  p90 0.849m   <-- the fidelity number
+  longest H staleness      75 frames  (3.0s since a re-solve)
+  H propagated between fits 0 / 0 frames   (no affine 0, rejected as a cut 0)
+
+  --- projection STABILITY (common-mode shift) ---
+  Displacement shared by every mapped player at once. Real players
+  disperse and cancel; a homography that moved does not.
+    all frames   n=  715  median 0.063m  p90 0.138m  max 3.355m
+    H replaced   n=   33  median 0.963m  p90 1.886m  max 3.355m
+    H held       n=  682  median 0.060m  p90 0.117m  max 0.247m
+
+    correction at the refit, by how long H was held:
+    (the step IS the drift accumulated over that hold)
+      held   <=15f  n=  30  median 0.885m  p90 1.809m  max 2.050m
+      held  16-30f  n=   3  median 1.979m  p90 3.080m  max 3.355m
+    refit / held ratio  16.13x
+    VERDICT: the refit STEP dominates. Carrying H forward between
+             re-solves is the fix (see PitchMapper.propagate); filtering the
+             fit would delay the correction and make this worse.
+
+  --- distance covered (the stat jitter inflates fastest) ---
+  mean step / player-frame 0.1866 m   (4.67 m/s)
+  implied distance per 90  25.20 km   (outfield norm 9-12 km)
+    ABOVE the norm. events/aggregates.py integrates this same rectified
+    sum, so whatever inflates it here inflates the published stat.
+
+  --- team assignment ---
+  colours initialised at   frame 30
+  team_sides resolved at   frame 35
+  team_sides final         {1: 'Right', 2: 'Left'}
+  first GK with a team     frame 35
+  GK instances with team   205 / 211  (97.2%)
+  GK missing map_position  0
+  GK team values seen      {'None': 6, '1': 51, '2': 154}
+  unassigned GK, by cause:
+    sides not yet resolved 6
+    no map_position        0
+    UNEXPLAINED            0
+
+  VERDICT: all 6 unassigned goalkeeper frames fall before sides resolved (frame 35). Irreducible without a faster side lock.
+  NOTE: the detector saw the ball on only 79% of frames. Ball conf is already 0.10 (high-recall), so this is a model/resolution ceiling, not a threshold to tune.
+
+  --- footage quality ---
+  --------------------------------------------------------------------
+    ball found in live play    0.91   (weak<0.85, poor<0.5)   OK  
+    homography freshness       0.86   (weak<0.9, poor<0.7)   WEAK
+    mapped players / frame     19.77   (weak<14.0, poor<8.0)   OK  
+    SCORE                      0.98   -> GOOD
+    Event statistics can be published as-is.
+
+  wrote D:\Projects\University\footballtactics\backend\data\evidence_work\homography_drift\tactical_08fd33_0\hold.json

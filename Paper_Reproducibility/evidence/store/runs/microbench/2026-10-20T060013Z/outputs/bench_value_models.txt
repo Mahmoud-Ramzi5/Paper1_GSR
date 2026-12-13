@@ -1,0 +1,14 @@
+xG model: {'available': True, 'kind': 'trees', 'reason': '', 'penalty_xg': 0.755, 'required_features': ['distance_m', 'angle_rad', 'goal_dx_m', 'abs_y_m', 'defenders_in_cone', 'defenders_within_5m', 'attackers_in_box', 'defender_blocking', 'is_first_time', 'is_free_kick', 'visible_players'], 'monotonic': {'abs_y_m': -1, 'angle_rad': 1, 'distance_m': -1, 'goal_dx_m': -1}, 'trained': '2026-08-18', 'train_shots': 69799, 'test_shots': 14298, 'matches': 3961, 'base_rate': 0.1029, 'calibrated': False, 'test_log_loss': 0.26304, 'test_auc': 0.7966, 'test_ece': 0.00759, 'test_total_bias': 0.03345}
+xT grid:  {'available': True, 'reason': '', 'grid_shape': [16, 12], 'trained': '2026-08-18', 'n_x': 16, 'n_y': 12, 'moves': 6844503, 'shots': 99746, 'goal_term': 'xg_model_oof', 'sweeps': 92, 'max_value': 0.28176, 'sparse_cells': 0}
+
+33 real freeze frames from metrica_Sample_Game_1
+
+call                 median        p95        max
+xg per shot          148.6us     234.0us     959.7us
+xt per move            0.9us       5.3us      22.5us
+
+A match of 30 shots and 1400 moves costs 5.7 ms in total.
+Spread over 162,000 frames that is 0.0353 us per frame.
+  at   25 fps: 0.000088% of the 40.0 ms frame budget, 25.00 -> 25.00 fps
+  at   30 fps: 0.000106% of the 33.3 ms frame budget, 30.00 -> 30.00 fps
+  at   60 fps: 0.000212% of the 16.7 ms frame budget, 60.00 -> 60.00 fps

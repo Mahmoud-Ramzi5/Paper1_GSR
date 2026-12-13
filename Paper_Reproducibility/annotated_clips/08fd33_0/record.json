@@ -1,0 +1,37 @@
+{
+  "clip": "08fd33_0",
+  "clip_number_in_paper": 2,
+  "input": {
+    "file": "Datasets/Dataset 11/08fd33_0.mp4",
+    "sha256": "07886454cec2e859edb69b1bef5a3013fed54b887d9b8c5d563619bb511c1766",
+    "frames": 750,
+    "fps": 25
+  },
+  "annotated_video": {
+    "frames": 750,
+    "size": "1920x1080",
+    "fps": 25.0
+  },
+  "pitch_view_video": {
+    "frames": 750,
+    "size": "420x272",
+    "fps": 25.0
+  },
+  "frames_processed_by_the_engine": 750,
+  "settings": {
+    "output": "classic",
+    "display": "annotated",
+    "saves_video": false,
+    "detection_model": "fast",
+    "keypoints_model": "accurate",
+    "backend": "tensorrt",
+    "tracker": "optimized",
+    "interp_frames": 30,
+    "stabilize_velocity": false,
+    "show_names": false
+  },
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "app_version": "authors' development repository, commit ea5b40f7dc34f28e6e9a3ea14125e35b0da5b159 with uncommitted changes made after it",
+  "rendered_utc": "2026-12-13T10:12:43+00:00",
+  "note": "Illustration, not a scored run: Dataset 11 has no annotations. Every processed frame is in the videos, in source order."
+}

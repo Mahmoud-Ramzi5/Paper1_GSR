@@ -1,0 +1,59 @@
+{
+  "match_id": "match_1797156870",
+  "created_at": "2026-12-13T10:14:30+00:00",
+  "updated_at": "2026-12-13T10:14:55+00:00",
+  "status": "completed",
+  "counts": {
+    "events": 34,
+    "frames_processed": 750,
+    "snapshots": 2
+  },
+  "artifacts": {
+    "events_jsonl": true,
+    "events_parquet": false,
+    "stats": true,
+    "stats_timeline": true,
+    "annotated_video": false,
+    "radar_video": false,
+    "heatmaps": true
+  },
+  "source": {
+    "mode": "upload",
+    "path": "data/evidence_work/tactical_clips/clips/573e61_0.mp4",
+    "name": "573e61_0.mp4",
+    "copied": false
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "source_fps": 25.0,
+    "effective_fps": 25.0,
+    "frame_stride": 1,
+    "total_frames": 750,
+    "duration_seconds": 30.0
+  },
+  "settings": {
+    "output": "classic",
+    "display": "annotated",
+    "saves_video": false,
+    "detection_model": "fast",
+    "keypoints_model": "accurate",
+    "backend": "tensorrt",
+    "tracker": "optimized",
+    "interp_frames": 30,
+    "stabilize_velocity": false,
+    "show_names": false
+  },
+  "teams": {},
+  "roster": null,
+  "roster_input": null,
+  "heatmaps": {
+    "tracks": 23,
+    "png": 23,
+    "table": "heatmaps.json",
+    "error": null
+  },
+  "finished_at": "2026-12-13T10:14:55+00:00",
+  "wall_seconds": 24.6,
+  "match_clock_seconds": 30.0
+}

@@ -1,0 +1,36 @@
+{
+  "_per_clip": {
+    "gsr_SNGS-116": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-117": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    },
+    "gsr_SNGS-118": {
+      "athletes_scored": 0,
+      "frames": 750,
+      "frames_with_homography": 0,
+      "median_error_m": null,
+      "within_1_5m": null
+    }
+  },
+  "athlete_error_median_m": null,
+  "athlete_error_p95_m": null,
+  "athlete_within_1_5m": null,
+  "athletes_scored": 0,
+  "clip_median_best_m": null,
+  "clip_median_worst_m": null,
+  "clips": 3,
+  "clips_with_homography": 0,
+  "frames_total": 2250,
+  "frames_with_homography": 0,
+  "frames_with_homography_rate": 0.0
+}

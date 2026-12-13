@@ -1,0 +1,62 @@
+[evidence] run test_suite/2026-10-20T050837Z  params={}
+[evidence] $ C:\Python3.12.7\python.exe -m pytest -q -p no:cacheprovider   (cwd=D:\Projects\University\footballtactics\backend)
+........................................................................ [  8%]
+........................................................................ [ 16%]
+........................................................................ [ 24%]
+........................................................................ [ 32%]
+........................................................................ [ 40%]
+............................................sssssss..................... [ 48%]
+........................................................................ [ 56%]
+...............................F.....ss................................. [ 65%]
+........................................................................ [ 73%]
+........................................................................ [ 81%]
+........................................................................ [ 89%]
+........................................................................ [ 97%]
+......................                                                   [100%]
+================================== FAILURES ===================================
+_____________________ test_no_foreign_cudnn_left_on_path ______________________
+
+    [source of the failing test withheld]
+E       AssertionError: foreign cuDNN still on PATH: ['C:\\Program Files\\NVIDIA\\CUDNN\\v9.20\\bin\\13.2\\x64']
+E       assert not ['C:\\Program Files\\NVIDIA\\CUDNN\\v9.20\\bin\\13.2\\x64']
+
+tests\test_model_config.py:311: AssertionError
+============================== warnings summary ===============================
+tests/test_api.py::test_health
+tests/test_api.py::test_health
+tests/test_api.py::test_health
+tests/test_api.py::test_health
+  DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+
+tests/test_detection.py: 2 warnings
+tests/test_pipeline.py: 8 warnings
+tests/test_trackers.py: 11 warnings
+  DeprecationWarning: Context managers for TensorRT types are deprecated. Memory will be freed automatically when the reference count reaches 0.
+
+tests/test_trackers.py::test_boxmot_reid_trackers[boosttrack]
+  DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+
+tests/test_trackers.py::test_boxmot_reid_trackers[boosttrack]
+  DeprecationWarning: The feature will be removed. Please remove usage of this function
+
+tests/test_trackers.py::test_boxmot_reid_trackers[boosttrack]
+tests/test_trackers.py::test_boxmot_reid_trackers[boosttrack]
+tests/test_trackers.py::test_boxmot_reid_trackers[boosttrack]
+  TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+
+tests/test_trackers.py::test_boxmot_reid_trackers[boosttrack]
+  UserWarning: ONNX export mode is set to TrainingMode.EVAL, but operator 'instance_norm' is set to train=True. Exporting with train=True.
+
+tests/test_trackers.py::test_boxmot_reid_trackers[boosttrack]
+  DeprecationWarning: Use Deprecated in TensorRT 10.12. Superseded by strong typing. instead.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_model_config.py::test_no_foreign_cudnn_left_on_path - Asser...
+1 failed, 876 passed, 9 skipped, 32 warnings in 161.42s (0:02:41)
+[evidence] note: pytest summary: 1 failed, 876 passed, 9 skipped, 32 warnings in 161.42s (0:02:41)
+[evidence] note: some tests fail — the count is still recorded, but claims of a green suite are not

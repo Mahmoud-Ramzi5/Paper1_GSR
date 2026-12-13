@@ -1,0 +1,136 @@
+[evidence] run field_registration/2026-10-24T192339Z  params={'estimators': 'ours,nbjw'}
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+WC14 ours: {'frames': 186, 'completeness': 0.08064516129032258, 'iou_part.mean': 0.9686905795772186, 'iou_part.median': 0.9819055696918292, 'iou_part.strict_mean': 0.07812020803042086, 'iou_whole.mean': 0.9305004881486083, 'iou_whole.median': 0.952052446927495, 'iou_whole.strict_mean': 0.07504036194746841, 'proj_err_m.median': 0.5890157368183135, 'ms_per_frame': 5.63749999855645}
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+TSWC ours hold N=1: IoU_w 0.6885846273327528
+TSWC ours hold N=5: IoU_w 0.47666962331191554
+TSWC ours hold N=15: IoU_w 0.47666962331191554
+TSWC ours hold N=30: IoU_w 0.47666962331191554
+TSWC ours propagate N=1: IoU_w 0.8923074888312659
+TSWC ours propagate N=5: IoU_w 0.8302923487051697
+TSWC ours propagate N=15: IoU_w 0.8302923487051697
+TSWC ours propagate N=30: IoU_w 0.8302923487051697
+TSWC ours propagate_fixed N=1: IoU_w 0.8862777354149087
+TSWC ours propagate_fixed N=5: IoU_w 0.8302923487051697
+TSWC ours propagate_fixed N=15: IoU_w 0.8302923487051697
+TSWC ours propagate_fixed N=30: IoU_w 0.8302923487051697
+TSWC ours ema N=1: IoU_w 0.6284908641927649
+TSWC ours ema N=5: IoU_w 0.47666962331191554
+TSWC ours ema N=15: IoU_w 0.47666962331191554
+TSWC ours ema N=30: IoU_w 0.47666962331191554
+TSWC ours kalman N=1: IoU_w 0.7563815560431411
+TSWC ours kalman N=5: IoU_w 0.47666962331191554
+TSWC ours kalman N=15: IoU_w 0.47666962331191554
+TSWC ours kalman N=30: IoU_w 0.47666962331191554
+WC14 nbjw: {'frames': 186, 'completeness': 0.9946236559139785, 'iou_part.mean': 0.9491657859499915, 'iou_part.median': 0.9739795918367347, 'iou_part.strict_mean': 0.9440627440900452, 'iou_whole.mean': 0.9072846543721359, 'iou_whole.median': 0.9390508927867032, 'iou_whole.strict_mean': 0.9024067798862643, 'proj_err_m.median': 0.5161176246643067, 'ms_per_frame': 138.54229999924428}
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+TSWC nbjw hold N=1: IoU_w 0.9589641080149379
+TSWC nbjw hold N=5: IoU_w 0.9459323727247226
+TSWC nbjw hold N=15: IoU_w 0.8978889086918629
+TSWC nbjw hold N=30: IoU_w 0.8313294266218337
+TSWC nbjw propagate N=1: IoU_w 0.9558180954362244
+TSWC nbjw propagate N=5: IoU_w 0.9568866376300795
+TSWC nbjw propagate N=15: IoU_w 0.9532088884239389
+TSWC nbjw propagate N=30: IoU_w 0.9390883792431806
+TSWC nbjw propagate_fixed N=1: IoU_w 0.9589641080149379
+TSWC nbjw propagate_fixed N=5: IoU_w 0.9587584225195948
+TSWC nbjw propagate_fixed N=15: IoU_w 0.9525981445709464
+TSWC nbjw propagate_fixed N=30: IoU_w 0.9381545874536875
+TSWC nbjw ema N=1: IoU_w 0.9579243617995225
+TSWC nbjw ema N=5: IoU_w 0.9008281646230488
+TSWC nbjw ema N=15: IoU_w 0.8079302831598675
+TSWC nbjw ema N=30: IoU_w 0.7445764883562435
+TSWC nbjw kalman N=1: IoU_w 0.9409754259539989
+TSWC nbjw kalman N=5: IoU_w 0.9316923759535661
+TSWC nbjw kalman N=15: IoU_w 0.9051344905899402
+TSWC nbjw kalman N=30: IoU_w 0.8431914990026586

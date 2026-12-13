@@ -1,0 +1,178 @@
+[evidence] run ball_sources/2026-10-20T051515Z  params={'video': '', 'frames': 150}
+[evidence] $ C:\Python3.12.7\python.exe tools\diagnose_ball.py --video D:\Projects\University\footballtactics\backend\assets\demo_video.mp4 --frames 150 --out D:\Projects\University\footballtactics\backend\data\evidence_work\ball_sources --max-crops 0   (cwd=D:\Projects\University\footballtactics\backend)
+Loading models (same as TacticalEngine._run_pipeline)...
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+ball_specialist.pt not found -> ROI pass will use the main model only
+Source video: 750 frames @ 25.0fps (30.0s) -> processing 150 frames
+(--frames 150 requested; pass --frames -1 to process the whole video)
+Processing 150 frames from D:\Projects\University\footballtactics\backend\assets\demo_video.mp4 ...
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-08:15:27] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-08:15:27] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[10/20/2026-08:15:27] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-08:15:27] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-08:15:28] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+f    1  lost                    conf=None
+f    2  lost                    conf=None
+f    3  global       global     conf=0.4843800365924835
+f    4  global       global     conf=0.2845759987831116
+f    5  global       global     conf=0.7461389899253845
+f    6  global       global     conf=0.5331543684005737
+f    7  interpolated            conf=None
+f    8  global       global     conf=0.5869964361190796
+f    9  global       global     conf=0.7371581792831421
+f   10  global       global     conf=0.7264256477355957
+f   11  global       global     conf=0.7563575506210327
+f   12  global       global     conf=0.7248703241348267
+f   13  global       global     conf=0.7341195344924927
+f   14  global       global     conf=0.7446563243865967
+f   15  interpolated            conf=None
+f   16  interpolated            conf=None
+f   17  interpolated            conf=None
+f   18  interpolated            conf=None
+f   19  global       global     conf=0.6825737357139587
+f   20  global       global     conf=0.5214712023735046
+f   21  global       global     conf=0.37022536993026733
+f   22  kalman                  conf=None
+f   23  kalman                  conf=None
+f   24  kalman                  conf=None
+f   25  kalman                  conf=None
+f   26  kalman                  conf=None
+f   27  kalman                  conf=None
+f   28  kalman                  conf=None
+f   29  kalman                  conf=None
+f   30  kalman                  conf=None
+f   31  kalman                  conf=None
+f   32  lost                    conf=None
+f   33  lost                    conf=None
+f   34  lost                    conf=None
+f   35  lost                    conf=None
+f   36  lost                    conf=None
+f   37  lost                    conf=None
+f   38  lost                    conf=None
+f   39  lost                    conf=None
+f   40  lost                    conf=None
+f   41  lost                    conf=None
+f   42  lost                    conf=None
+f   43  lost                    conf=None
+f   44  lost                    conf=None
+f   45  lost                    conf=None
+f   46  lost                    conf=None
+f   47  lost                    conf=None
+f   48  lost                    conf=None
+f   49  lost                    conf=None
+f   50  lost                    conf=None
+f   51  lost                    conf=None
+f   52  lost                    conf=None
+f   53  lost                    conf=None
+f   54  lost                    conf=None
+f   55  lost                    conf=None
+f   56  lost                    conf=None
+f   57  lost                    conf=None
+f   58  lost                    conf=None
+f   59  lost                    conf=None
+f   60  lost                    conf=None
+f   61  lost                    conf=None
+f   62  lost                    conf=None
+f   63  lost                    conf=None
+f   64  lost                    conf=None
+f   65  lost                    conf=None
+f   66  lost                    conf=None
+f   67  lost                    conf=None
+f   68  lost                    conf=None
+f   69  lost                    conf=None
+f   70  lost                    conf=None
+f   71  lost                    conf=None
+f   72  lost                    conf=None
+f   73  lost                    conf=None
+f   74  lost                    conf=None
+f   75  lost                    conf=None
+f   76  lost                    conf=None
+f   77  lost                    conf=None
+f   78  lost                    conf=None
+f   79  lost                    conf=None
+f   80  lost                    conf=None
+f   81  lost                    conf=None
+f   82  lost                    conf=None
+f   83  lost                    conf=None
+f   84  lost                    conf=None
+f   85  lost                    conf=None
+f   86  lost                    conf=None
+f   87  lost                    conf=None
+f   88  lost                    conf=None
+f   89  lost                    conf=None
+f   90  lost                    conf=None
+f   91  lost                    conf=None
+f   92  lost                    conf=None
+f   93  lost                    conf=None
+f   94  lost                    conf=None
+f   95  lost                    conf=None
+f   96  lost                    conf=None
+f   97  lost                    conf=None
+f   98  lost                    conf=None
+f   99  lost                    conf=None
+f  100  lost                    conf=None
+f  101  lost                    conf=None
+f  102  lost                    conf=None
+f  103  lost                    conf=None
+f  104  lost                    conf=None
+f  105  lost                    conf=None
+f  106  lost                    conf=None
+f  107  lost                    conf=None
+f  108  lost                    conf=None
+f  109  lost                    conf=None
+f  110  global       global     conf=0.6460136771202087
+f  111  global       global     conf=0.6442251205444336
+f  112  global       global     conf=0.6893056035041809
+f  113  interpolated            conf=None
+f  114  global       global     conf=0.672331690788269
+f  115  global       global     conf=0.793105959892273
+f  116  global       global     conf=0.7718434929847717
+f  117  global       global     conf=0.7892336845397949
+f  118  global       global     conf=0.8019358515739441
+f  119  global       global     conf=0.7994422912597656
+f  120  global       global     conf=0.8175744414329529
+f  121  global       global     conf=0.8210441470146179
+f  122  global       global     conf=0.8031737804412842
+f  123  global       global     conf=0.7981867790222168
+f  124  global       global     conf=0.7490872144699097
+f  125  global       global     conf=0.7690802216529846
+f  126  global       global     conf=0.7732163667678833
+f  127  global       global     conf=0.7620701193809509
+f  128  global       global     conf=0.709019124507904
+f  129  global       global     conf=0.7264256477355957
+f  130  global       global     conf=0.7416740655899048
+f  131  global       global     conf=0.6706082820892334
+f  132  interpolated            conf=None
+f  133  interpolated            conf=None
+f  134  interpolated            conf=None
+f  135  interpolated            conf=None
+f  136  interpolated            conf=None
+f  137  interpolated            conf=None
+f  138  interpolated            conf=None
+f  139  interpolated            conf=None
+f  140  interpolated            conf=None
+f  141  interpolated            conf=None
+f  142  interpolated            conf=None
+f  143  interpolated            conf=None
+f  144  interpolated            conf=None
+f  145  interpolated            conf=None
+f  146  interpolated            conf=None
+f  147  global       global     conf=0.2901756167411804
+f  148  global       global     conf=0.7057850360870361
+f  149  global       global     conf=0.5698526501655579
+f  150  global       global     conf=0.7563575506210327
+
+--- Summary ---
+  global      :   39  (26.0%)
+  roi_main    :    0  (0.0%)
+  specialist  :    0  (0.0%)
+  interpolated:   21  (14.0%)
+  kalman      :   10  (6.7%)
+  lost        :   80  (53.3%)
+
+Saved: D:\Projects\University\footballtactics\backend\data\evidence_work\ball_sources\annotated.mp4
+Saved: D:\Projects\University\footballtactics\backend\data\evidence_work\ball_sources\ball_log.csv
+Saved: 0 ROI crops -> D:\Projects\University\footballtactics\backend\data\evidence_work\ball_sources\roi_crops

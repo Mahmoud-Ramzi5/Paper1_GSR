@@ -1,0 +1,286 @@
+{
+  "players": {
+    "F_20220220_1_1680_1710": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 15313,
+        "untracked_detections": 698
+      }
+    },
+    "F_20220220_1_1710_1740": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 14678,
+        "untracked_detections": 690
+      }
+    },
+    "F_20220220_1_1740_1770": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 14461,
+        "untracked_detections": 758
+      }
+    },
+    "F_20220220_1_1770_1800": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 14939,
+        "untracked_detections": 639
+      }
+    },
+    "F_20220220_1_1800_1830": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 15859,
+        "untracked_detections": 681
+      }
+    },
+    "F_20220220_1_1830_1860": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 16253,
+        "untracked_detections": 734
+      }
+    },
+    "F_20220220_1_1860_1890": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 15270,
+        "untracked_detections": 718
+      }
+    },
+    "F_20220220_1_1890_1920": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 14943,
+        "untracked_detections": 729
+      }
+    },
+    "F_20220220_1_1920_1950": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 14940,
+        "untracked_detections": 745
+      }
+    },
+    "F_20220220_1_1950_1980": {
+      "ground_truth": {
+        "boxes": 16500,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 22
+      },
+      "prediction": {
+        "ball_rows": 0,
+        "frames": 750,
+        "rows": 14370,
+        "untracked_detections": 692
+      }
+    }
+  },
+  "players_and_ball": {
+    "F_20220220_1_1680_1710": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 507,
+        "frames": 750,
+        "rows": 15820,
+        "untracked_detections": 698
+      }
+    },
+    "F_20220220_1_1710_1740": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 384,
+        "frames": 750,
+        "rows": 15062,
+        "untracked_detections": 690
+      }
+    },
+    "F_20220220_1_1740_1770": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 504,
+        "frames": 750,
+        "rows": 14965,
+        "untracked_detections": 758
+      }
+    },
+    "F_20220220_1_1770_1800": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 647,
+        "frames": 750,
+        "rows": 15586,
+        "untracked_detections": 639
+      }
+    },
+    "F_20220220_1_1800_1830": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 597,
+        "frames": 750,
+        "rows": 16456,
+        "untracked_detections": 681
+      }
+    },
+    "F_20220220_1_1830_1860": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 561,
+        "frames": 750,
+        "rows": 16814,
+        "untracked_detections": 734
+      }
+    },
+    "F_20220220_1_1860_1890": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 472,
+        "frames": 750,
+        "rows": 15742,
+        "untracked_detections": 718
+      }
+    },
+    "F_20220220_1_1890_1920": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 586,
+        "frames": 750,
+        "rows": 15529,
+        "untracked_detections": 729
+      }
+    },
+    "F_20220220_1_1920_1950": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 486,
+        "frames": 750,
+        "rows": 15426,
+        "untracked_detections": 745
+      }
+    },
+    "F_20220220_1_1950_1980": {
+      "ground_truth": {
+        "boxes": 17250,
+        "first_frame": 1,
+        "frames": 750,
+        "ids": 23
+      },
+      "prediction": {
+        "ball_rows": 337,
+        "frames": 750,
+        "rows": 14707,
+        "untracked_detections": 692
+      }
+    }
+  }
+}

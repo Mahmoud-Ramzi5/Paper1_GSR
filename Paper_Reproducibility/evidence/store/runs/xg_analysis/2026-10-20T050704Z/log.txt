@@ -1,0 +1,42 @@
+[evidence] run xg_analysis/2026-10-20T050704Z  params={'bootstrap': 2000, 'seed': 0}
+[evidence] $ C:\Python3.12.7\python.exe -m training.value_models.build_dataset --shots D:\Projects\University\footballtactics\backend\data\value_models\shots.parquet --matches D:\Projects\University\footballtactics\backend\data\value_models\matches.parquet --out D:\Projects\University\footballtactics\backend\data\evidence_work\xg_unmasked\xg_dataset_unmasked.parquet   (cwd=D:\Projects\University\footballtactics\backend)
+shots in:            101,227
+rows out:            101,227 (99,746 excluding penalties)
+goals:               11,328 (11.2%)
+penalty conversion:  73.9% over 1481
+matches:             3,961
+with freeze frame:   98.7%
+-> D:\Projects\University\footballtactics\backend\data\evidence_work\xg_unmasked\xg_dataset_unmasked.parquet
+[evidence] $ C:\Python3.12.7\python.exe -m training.value_models.train_xg --dataset D:\Projects\University\footballtactics\backend\data\evidence_work\xg_unmasked\xg_dataset_unmasked.parquet --out D:\Projects\University\footballtactics\backend\data\evidence_work\xg_unmasked\xg_model_unmasked.json --report D:\Projects\University\footballtactics\backend\data\evidence_work\xg_unmasked\report_unmasked.json   (cwd=D:\Projects\University\footballtactics\backend)
+train   69,799 shots   7183 goals (10.3%)   2779 matches
+valid   15,649 shots   1633 goals (10.4%)    620 matches
+test    14,298 shots   1417 goals (9.9%)    562 matches
+penalties held out: 1,481 total, 1,053 in train at 75.5%
+competition test share: 0.0% .. 100.0% (nominal 15%, unstratified)
+
+early stopping held out 10,420 shots from 416 matches
+monotonic: abs_y_m -1, angle_rad +1, distance_m -1, goal_dx_m -1
+boosting stopped after 154 iterations
+
+calibration fit on 10,660 valid shots, selection on the other 4,989
+
+--- logistic ---
+  held-out raw        {'n': 4989, 'goals': 522, 'log_loss': 0.2728, 'brier': 0.07874, 'auc': 0.8037, 'ece': 0.01281, 'total_bias': -0.01169, 'sum_predicted': 515.9, 'sum_observed': 522}
+  held-out calibrated {'n': 4989, 'goals': 522, 'log_loss': 0.27313, 'brier': 0.0791, 'auc': 0.8034, 'ece': 0.00864, 'total_bias': -0.00186, 'sum_predicted': 521.0, 'sum_observed': 522}
+--- trees ---
+  held-out raw        {'n': 4989, 'goals': 522, 'log_loss': 0.26908, 'brier': 0.07815, 'auc': 0.8135, 'ece': 0.0057, 'total_bias': -0.01253, 'sum_predicted': 515.5, 'sum_observed': 522}
+  held-out calibrated {'n': 4989, 'goals': 522, 'log_loss': 0.27155, 'brier': 0.07878, 'auc': 0.8113, 'ece': 0.01116, 'total_bias': 0.00156, 'sum_predicted': 522.8, 'sum_observed': 522}
+
+selected: trees uncalibrated (log loss 0.26908, total bias -1.25%)
+    logistic  raw         log loss 0.27280  bias -1.17%
+    logistic  calibrated  log loss 0.27313  bias -0.19%
+    trees     raw         log loss 0.26908  bias -1.25%  <- selected
+    trees     calibrated  log loss 0.27155  bias +0.16%
+  test             {'n': 14298, 'goals': 1417, 'log_loss': 0.25815, 'brier': 0.07344, 'auc': 0.809, 'ece': 0.00449, 'total_bias': 0.03546, 'sum_predicted': 1467.2, 'sum_observed': 1417}
+  StatsBomb xG     {'n': 14298, 'goals': 1417, 'log_loss': 0.26013, 'brier': 0.07314, 'auc': 0.8049, 'ece': 0.00543, 'total_bias': -0.02685, 'sum_predicted': 1379.0, 'sum_observed': 1417}
+
+required at inference (17): distance_m, angle_rad, goal_dx_m, abs_y_m, defenders_in_cone, nearest_defender_m, defenders_within_5m, gk_dist_to_shooter_m, gk_dist_to_goal_m, gk_in_cone, is_one_on_one, attackers_in_box, defender_blocking, is_header, is_first_time, is_free_kick, visible_players
+servable without (0): 
+
+-> D:\Projects\University\footballtactics\backend\data\evidence_work\xg_unmasked\xg_model_unmasked.json (261 KB)
+-> D:\Projects\University\footballtactics\backend\data\evidence_work\xg_unmasked\report_unmasked.json

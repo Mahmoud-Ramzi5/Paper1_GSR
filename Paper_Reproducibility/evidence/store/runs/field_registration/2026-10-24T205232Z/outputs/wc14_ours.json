@@ -1,0 +1,12 @@
+{
+  "completeness": 0.08064516129032258,
+  "frames": 186,
+  "iou_part.mean": 0.9686905795772186,
+  "iou_part.median": 0.9819055696918292,
+  "iou_part.strict_mean": 0.07812020803042086,
+  "iou_whole.mean": 0.9305004881486083,
+  "iou_whole.median": 0.952052446927495,
+  "iou_whole.strict_mean": 0.07504036194746841,
+  "ms_per_frame": 7.189299998572096,
+  "proj_err_m.median": 0.5890157368183135
+}

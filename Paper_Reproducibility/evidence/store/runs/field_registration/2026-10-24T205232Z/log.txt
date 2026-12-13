@@ -1,0 +1,159 @@
+[evidence] run field_registration/2026-10-24T205232Z  params={'estimators': 'ours,nbjw'}
+tuning on 33 train sequences, 2925 frames
+  ema alpha=0.25: 0.7314
+  ema alpha=0.5: 0.8084
+  ema alpha=0.75: 0.8610
+  ema alpha=0.9: 0.8844
+not intersects
+not intersects
+  kalman q=0.0001 r=0.005: 0.8772
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+  kalman q=0.0001 r=0.02: 0.8630
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+  kalman q=0.0001 r=0.1: 0.8382
+not intersects
+  kalman q=0.001 r=0.005: 0.8963
+not intersects
+not intersects
+  kalman q=0.001 r=0.02: 0.8878
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+  kalman q=0.001 r=0.1: 0.8518
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+  kalman q=0.01 r=0.005: 0.8866
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+  kalman q=0.01 r=0.02: 0.8864
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+not intersects
+  kalman q=0.01 r=0.1: 0.8833
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+WC14 ours: {'frames': 186, 'completeness': 0.08064516129032258, 'iou_part.mean': 0.9686905795772186, 'iou_part.median': 0.9819055696918292, 'iou_part.strict_mean': 0.07812020803042086, 'iou_whole.mean': 0.9305004881486083, 'iou_whole.median': 0.952052446927495, 'iou_whole.strict_mean': 0.07504036194746841, 'proj_err_m.median': 0.5890157368183135, 'ms_per_frame': 7.189299998572096}
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+not intersects
+[]
+[]
+[]
+[]
+TSWC ours hold N=1: IoU_w 0.6885846273327528
+TSWC ours hold N=5: IoU_w 0.47666962331191554
+TSWC ours hold N=15: IoU_w 0.47666962331191554
+TSWC ours hold N=30: IoU_w 0.47666962331191554
+TSWC ours propagate N=1: IoU_w 0.8923074888312659
+TSWC ours propagate N=5: IoU_w 0.8302923487051697
+TSWC ours propagate N=15: IoU_w 0.8302923487051697
+TSWC ours propagate N=30: IoU_w 0.8302923487051697
+TSWC ours propagate_fixed N=1: IoU_w 0.8862777354149087
+TSWC ours propagate_fixed N=5: IoU_w 0.8302923487051697
+TSWC ours propagate_fixed N=15: IoU_w 0.8302923487051697
+TSWC ours propagate_fixed N=30: IoU_w 0.8302923487051697
+TSWC ours ema N=1: IoU_w 0.6774522627284173
+TSWC ours ema N=5: IoU_w 0.47666962331191554
+TSWC ours ema N=15: IoU_w 0.47666962331191554
+TSWC ours ema N=30: IoU_w 0.47666962331191554
+TSWC ours kalman N=1: IoU_w 0.6938986898449552
+TSWC ours kalman N=5: IoU_w 0.47666962331191554
+TSWC ours kalman N=15: IoU_w 0.47666962331191554
+TSWC ours kalman N=30: IoU_w 0.47666962331191554
+WC14 nbjw: {'frames': 186, 'completeness': 0.9946236559139785, 'iou_part.mean': 0.9491657859499915, 'iou_part.median': 0.9739795918367347, 'iou_part.strict_mean': 0.9440627440900452, 'iou_whole.mean': 0.9072846543721359, 'iou_whole.median': 0.9390508927867032, 'iou_whole.strict_mean': 0.9024067798862643, 'proj_err_m.median': 0.5161176246643067, 'ms_per_frame': 192.22369999988587}
+not intersects
+TSWC nbjw hold N=1: IoU_w 0.9589641080149379
+TSWC nbjw hold N=5: IoU_w 0.9459323727247226
+TSWC nbjw hold N=15: IoU_w 0.8978889086918629
+TSWC nbjw hold N=30: IoU_w 0.8313294266218337
+TSWC nbjw propagate N=1: IoU_w 0.9558180954362244
+TSWC nbjw propagate N=5: IoU_w 0.9568866376300795
+TSWC nbjw propagate N=15: IoU_w 0.9532088884239389
+TSWC nbjw propagate N=30: IoU_w 0.9390883792431806
+TSWC nbjw propagate_fixed N=1: IoU_w 0.9589641080149379
+TSWC nbjw propagate_fixed N=5: IoU_w 0.9587584225195948
+TSWC nbjw propagate_fixed N=15: IoU_w 0.9525981445709464
+TSWC nbjw propagate_fixed N=30: IoU_w 0.9381545874536875
+TSWC nbjw ema N=1: IoU_w 0.9597603818196196
+TSWC nbjw ema N=5: IoU_w 0.9404150702075875
+TSWC nbjw ema N=15: IoU_w 0.8892236258671968
+TSWC nbjw ema N=30: IoU_w 0.8214096542851397
+TSWC nbjw kalman N=1: IoU_w 0.9535190953263728
+TSWC nbjw kalman N=5: IoU_w 0.9372378321853915
+TSWC nbjw kalman N=15: IoU_w 0.9027307227094135
+TSWC nbjw kalman N=30: IoU_w 0.8440012614282452

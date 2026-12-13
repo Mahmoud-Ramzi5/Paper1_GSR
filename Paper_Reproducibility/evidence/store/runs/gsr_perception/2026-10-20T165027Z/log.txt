@@ -1,0 +1,2329 @@
+[evidence] run gsr_perception/2026-10-20T165027Z  params={'split': 'test', 'limit': None, 'tracker': 'hybridsort', 'ablate': ''}
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.adapters.soccernet_gsr --root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --bench D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_hybridsort\bench --split test --level smoke --quiet   (cwd=D:\Projects\University\footballtactics\backend)
+
+wrote 49 GSR clip(s) into D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_hybridsort\bench\manifest.json
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.runners.perception --batch-root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --prefix gsr_ --fps 25 --out D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_hybridsort\predictions --redo --tracker hybridsort   (cwd=D:\Projects\University\footballtactics\backend)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:51:05] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:51:05] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 1, GPU 8 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:51:05] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:51:05] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:51:05] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 3, GPU 17 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD38C40590>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-19:51:05] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:51:05] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-19:51:06] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +154, now: CPU 2, GPU 180 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[10/20/2026-19:51:06] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:51:06] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-19:51:06] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +154, now: CPU 3, GPU 352 (MiB)
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+[1/49] gsr_SNGS-116: 750 frames, 0 with H  (2.1 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:53:09] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:53:09] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:53:09] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:53:09] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:53:09] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:53:09] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD38C34EF0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 42 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 42 from Team 1 to Team 2
+[2/49] gsr_SNGS-117: 750 frames, 0 with H  (4.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:55:19] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:55:19] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:55:19] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:55:19] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:55:19] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:55:19] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C60E90>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 36 from Team 2 to Team 1
+[3/49] gsr_SNGS-118: 750 frames, 0 with H  (6.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:57:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:57:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:57:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:57:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:57:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:57:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C61AF0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+[4/49] gsr_SNGS-119: 750 frames, 0 with H  (8.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:59:42] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:59:42] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:59:42] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-19:59:42] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-19:59:42] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-19:59:42] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48946240>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 34 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+[5/49] gsr_SNGS-120: 750 frames, 571 with H  (11.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:02:14] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:02:14] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:02:14] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:02:14] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:02:14] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:02:14] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C9B830>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 28 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+[6/49] gsr_SNGS-121: 750 frames, 0 with H  (13.5 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:04:37] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:04:37] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:04:37] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:04:37] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:04:37] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:04:37] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C99F10>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+[7/49] gsr_SNGS-122: 750 frames, 0 with H  (15.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:06:42] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:06:42] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:06:42] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:06:42] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:06:42] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:06:42] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD442608F0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+[8/49] gsr_SNGS-123: 750 frames, 0 with H  (17.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:08:56] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:08:56] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:08:56] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:08:56] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:08:56] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:08:56] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD652334D0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+[9/49] gsr_SNGS-124: 750 frames, 0 with H  (19.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:10:55] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:10:55] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:10:55] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:10:55] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:10:55] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:10:55] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD442609E0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+[10/49] gsr_SNGS-125: 750 frames, 0 with H  (21.5 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:12:37] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:12:37] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:12:37] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:12:37] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:12:37] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:12:37] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48B70AA0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+[11/49] gsr_SNGS-126: 750 frames, 391 with H  (23.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:14:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:14:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:14:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:14:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:14:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:14:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 16, GPU 431 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD7E1B8440>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+[12/49] gsr_SNGS-127: 750 frames, 0 with H  (25.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:16:56] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:16:56] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:16:57] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 16, GPU 431 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:16:57] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:16:57] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:16:57] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 18, GPU 440 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD5F1E9C70>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+[13/49] gsr_SNGS-128: 750 frames, 0 with H  (28.3 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:19:25] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:19:25] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:19:25] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 3, GPU 352 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:19:25] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:19:25] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:19:25] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48CBA4B0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 48 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 36 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 36 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 48 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 48 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 36 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 48 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 36 from Team 1 to Team 2
+[14/49] gsr_SNGS-129: 750 frames, 0 with H  (30.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:21:40] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:21:40] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:21:40] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:21:40] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:21:40] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:21:40] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48B3D4F0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+[15/49] gsr_SNGS-130: 750 frames, 0 with H  (32.8 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:23:53] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:23:53] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:23:53] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:23:53] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:23:53] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:23:53] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD38A41D90>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+[16/49] gsr_SNGS-131: 750 frames, 0 with H  (35.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:26:14] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:26:14] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:26:14] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:26:14] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:26:14] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:26:14] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD30058F80>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 31 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 31 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+[17/49] gsr_SNGS-132: 750 frames, 0 with H  (37.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:28:18] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:28:18] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:28:18] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:28:18] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:28:18] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:28:18] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD7E1F5AC0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+[18/49] gsr_SNGS-133: 750 frames, 0 with H  (39.3 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:30:22] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:30:22] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:30:22] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:30:22] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:30:22] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:30:22] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD442B6BA0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 22 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 22 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+[19/49] gsr_SNGS-134: 750 frames, 0 with H  (41.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:32:15] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:32:15] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:32:15] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:32:15] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:32:15] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:32:15] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD9C54CEF0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 36 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 35 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 36 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+[20/49] gsr_SNGS-135: 750 frames, 0 with H  (43.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:34:14] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:34:14] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:34:14] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:34:14] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:34:14] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:34:14] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C621E0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+[21/49] gsr_SNGS-136: 750 frames, 0 with H  (44.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:35:59] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:35:59] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:35:59] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:35:59] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:35:59] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:35:59] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 16, GPU 431 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C12450>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 28 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+[22/49] gsr_SNGS-137: 750 frames, 0 with H  (46.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:37:43] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:37:43] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:37:43] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 3, GPU 352 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:37:43] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:37:43] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:37:43] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C614F0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+[23/49] gsr_SNGS-138: 750 frames, 0 with H  (48.7 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:39:48] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:39:48] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:39:48] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:39:48] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:39:48] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:39:48] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48B9D790>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+[24/49] gsr_SNGS-139: 750 frames, 0 with H  (50.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:41:42] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:41:42] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:41:42] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:41:42] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:41:42] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:41:42] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD7E1B8350>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+[25/49] gsr_SNGS-140: 750 frames, 0 with H  (52.5 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:43:36] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:43:36] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:43:36] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:43:36] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:43:36] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:43:36] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48CADA90>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+[26/49] gsr_SNGS-141: 750 frames, 0 with H  (54.3 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:45:23] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:45:23] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:45:23] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:45:23] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:45:23] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:45:23] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD38C37C20>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 34 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+[27/49] gsr_SNGS-142: 750 frames, 0 with H  (55.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:47:01] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:47:01] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:47:01] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:47:01] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:47:01] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:47:01] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48CAEAE0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 32 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+[28/49] gsr_SNGS-143: 750 frames, 0 with H  (57.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:48:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:48:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:48:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:48:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:48:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:48:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD652427B0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+[29/49] gsr_SNGS-144: 750 frames, 0 with H  (59.3 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:50:23] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:50:23] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:50:23] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:50:23] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:50:23] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:50:24] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD860DFA40>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 38 from Team 1 to Team 2
+[30/49] gsr_SNGS-145: 750 frames, 0 with H  (60.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:52:01] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:52:01] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:52:01] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:52:01] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:52:01] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:52:01] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 16, GPU 431 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD9C54E7B0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+[31/49] gsr_SNGS-146: 750 frames, 0 with H  (62.5 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:53:36] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:53:36] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:53:36] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 3, GPU 352 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:53:36] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:53:36] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:53:36] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD9C54D520>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+[32/49] gsr_SNGS-147: 750 frames, 0 with H  (63.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:54:57] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:54:57] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:54:57] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:54:57] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:54:57] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:54:57] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD2ED90CB0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+[33/49] gsr_SNGS-148: 750 frames, 0 with H  (65.8 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:56:52] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:56:52] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:56:52] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:56:52] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:56:52] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:56:52] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48B73410>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 27 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 25 from Team 1 to Team 2
+[34/49] gsr_SNGS-149: 750 frames, 0 with H  (67.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:58:43] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:58:43] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:58:43] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-20:58:43] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-20:58:43] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-20:58:43] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C998E0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 39 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 25 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+[35/49] gsr_SNGS-150: 750 frames, 601 with H  (69.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:00:41] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:00:41] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:00:41] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:00:41] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:00:41] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:00:41] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD860DE390>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+[36/49] gsr_SNGS-187: 750 frames, 0 with H  (71.8 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:02:55] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:02:55] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:02:55] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:02:55] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:02:55] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:02:55] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C9A060>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+[37/49] gsr_SNGS-188: 750 frames, 720 with H  (74.3 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:05:23] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:05:23] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:05:23] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:05:23] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:05:23] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:05:23] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD9C54EA50>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+[38/49] gsr_SNGS-189: 750 frames, 0 with H  (76.4 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:07:31] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:07:31] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:07:31] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:07:31] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:07:31] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:07:31] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD652418B0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+[39/49] gsr_SNGS-190: 750 frames, 0 with H  (78.5 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:09:34] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:09:34] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:09:34] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:09:34] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:09:34] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:09:34] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 16, GPU 431 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD652FAAB0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+[40/49] gsr_SNGS-191: 750 frames, 61 with H  (80.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:11:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:11:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:11:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 3, GPU 352 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:11:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:11:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:11:40] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD442C4DA0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 28 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+[41/49] gsr_SNGS-192: 750 frames, 616 with H  (82.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:13:38] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:13:38] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:13:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 4, GPU 360 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:13:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:13:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:13:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48CB9FD0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+[42/49] gsr_SNGS-193: 750 frames, 331 with H  (84.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:15:38] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:15:38] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:15:38] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 6, GPU 369 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:15:38] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:15:38] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:15:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48CAFC20>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+[43/49] gsr_SNGS-194: 750 frames, 720 with H  (86.9 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:17:58] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:17:58] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:17:58] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 7, GPU 378 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:17:58] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:17:58] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:17:58] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD9E1679E0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 25 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+[44/49] gsr_SNGS-195: 750 frames, 661 with H  (89.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:20:13] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:20:13] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:20:13] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 9, GPU 387 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:20:13] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:20:13] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:20:14] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD489AFCB0>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+[45/49] gsr_SNGS-196: 750 frames, 586 with H  (91.2 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:22:16] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:22:16] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:22:16] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 10, GPU 396 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:22:16] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:22:16] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:22:16] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48C98F80>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 33 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 33 from Team 2 to Team 1
+[46/49] gsr_SNGS-197: 750 frames, 661 with H  (93.6 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:24:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:24:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:24:39] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 12, GPU 405 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:24:39] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:24:39] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:24:40] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD442C7F80>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+[47/49] gsr_SNGS-198: 750 frames, 361 with H  (95.8 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:26:53] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:26:53] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:26:53] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +5, now: CPU 13, GPU 414 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:26:53] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:26:53] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:26:53] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48CBBC50>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 25 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+[48/49] gsr_SNGS-199: 750 frames, 136 with H  (98.0 min elapsed)
+INFO     BoxMOT v19.0.0 🚀 Python-3.12.7 torch-2.13.0+cu130                    
+         CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)                 
+INFO     D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine                                      
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:29:02] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:29:02] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:29:02] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 15, GPU 422 (MiB)
+INFO     Loading                                                               
+         D:\Projects\University\footballtactics\backend\core\trackers\reid_weig
+         hts\osnet_ain_x1_0_msmt17.engine for TensorRT inference...            
+[10/20/2026-21:29:02] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-21:29:02] [TRT] [I] Loaded engine size: 5 MiB
+[10/20/2026-21:29:02] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +4, now: CPU 16, GPU 431 (MiB)
+WARNING  Max age > max observations, increasing size of max observations...    
+INFO     HybridSort: det_thresh=0.3, max_age=230, max_obs=90, min_hits=1,      
+         iou_threshold=0.24623615333496582, per_class=None, class_ids=None,    
+         asso_func=diou,                                                       
+         reid_model=<boxmot.reid.backends.tensorrt_backend.TensorRTBackend     
+         object at 0x000001FD48CBA600>, cmc_method=ecc, with_reid=True,        
+         low_thresh=0.1, delta_t=4, inertia=0.07385224556640951,               
+         use_byte=False, longterm_bank_length=270, alpha=0.9189916764734039,   
+         adapfs=True, track_thresh=0.3190991353484191,                         
+         EG_weight_high_score=3.8961609177336562,                              
+         EG_weight_low_score=0.5096125821683565, TCM_first_step=True,          
+         TCM_byte_step=True, TCM_byte_step_weight=1.0,                         
+         high_score_matching_thresh=0.6764212909416498,                        
+         with_longterm_reid=True, longterm_reid_weight=1.9752492019041523,     
+         with_longterm_reid_correction=True,                                   
+         longterm_reid_correction_thresh=0.11310432273756706,                  
+         longterm_reid_correction_thresh_low=0.3479740001301599, dataset=      
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+[49/49] gsr_SNGS-200: 750 frames, 61 with H  (100.0 min elapsed)
+
+processed 49 clips, 36,750 frames, 6,477 with a homography
+processing wall time 5959 s (6.2 fps, tracker=hybridsort)
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.run --manifest D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_hybridsort\bench\manifest.json --predictions D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_hybridsort\predictions --level smoke --runs-dir D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_hybridsort\eval_runs --quiet   (cwd=D:\Projects\University\footballtactics\backend)
+
+run written to D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_hybridsort\eval_runs\2026-10-20_001

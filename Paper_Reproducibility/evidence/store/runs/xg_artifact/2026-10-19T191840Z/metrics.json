@@ -1,0 +1,22 @@
+{
+  "xg.base_rate": 0.1029,
+  "xg.calibrated": false,
+  "xg.matches": 3961,
+  "xg.required_features": 11,
+  "xg.test_auc": 0.7966,
+  "xg.test_ece": 0.00759,
+  "xg.test_log_loss": 0.26304,
+  "xg.test_shots": 14298,
+  "xg.test_total_bias": 0.03345,
+  "xg.train_shots": 69799,
+  "xg.trained": "2026-08-18",
+  "xt.first_attacking_column_mean": 0.011830989739271974,
+  "xt.max_value": 0.28175994314264863,
+  "xt.moves": 6844503,
+  "xt.n_x": 16,
+  "xt.n_y": 12,
+  "xt.shots": 99746,
+  "xt.sparse_cells": 0,
+  "xt.sweeps": 92,
+  "xt.trained": "2026-08-18"
+}

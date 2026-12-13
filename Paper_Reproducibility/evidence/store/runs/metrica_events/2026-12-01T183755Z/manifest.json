@@ -1,0 +1,97 @@
+{
+  "code_ref": null,
+  "command_line": [
+    "C:\\Python\\Python312\\python.exe",
+    "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\evidence\\__main__.py",
+    "run",
+    "metrica_events",
+    "--set",
+    "games=1,2,3"
+  ],
+  "environment": {
+    "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+    "cpu_logical_cores": 16,
+    "git": {
+      "branch": null,
+      "commit": null,
+      "diff_sha256": null,
+      "dirty": null,
+      "dirty_files": [],
+      "untracked_files": []
+    },
+    "gpus": [
+      {
+        "default_power_limit": "60.00 W",
+        "driver": "610.47",
+        "max_sm_clock": "2100 MHz",
+        "memory": "4096 MiB",
+        "name": "NVIDIA GeForce RTX 3050 Laptop GPU"
+      }
+    ],
+    "packages": {
+      "PyYAML": "6.0.3",
+      "SoccerNet": null,
+      "boxmot": "16.0.9",
+      "kloppy": "3.19.1",
+      "numpy": "2.2.6",
+      "onnxruntime": null,
+      "opencv-python": "4.13.0.90",
+      "pandas": "2.3.3",
+      "pyarrow": "22.0.0",
+      "scipy": "1.16.3",
+      "supervision": "0.27.0",
+      "tensorrt": "10.14.1.48.post1",
+      "torch": "2.9.1+cu130",
+      "ultralytics": "8.4.7"
+    },
+    "packages_fingerprint": "3b7374426bbb5ef12627b8b22d46b6bd42c7d309def4f99d149c5c9ed337c98d",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "python_executable": "C:\\Python\\Python312\\python.exe",
+    "torch": {
+      "cuda": "13.0",
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "version": "2.9.1+cu130"
+    }
+  },
+  "error": null,
+  "finished_utc": "2026-12-01T19:04:00.149676+00:00",
+  "inputs": {
+    "eval_results_json": {
+      "bytes": 155046,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\eval_runs\\2026-12-01_001\\results.json",
+      "sha256": "340b60900fdc1412ea5d04278b7b4e5c07d8727ce4183a66f4b5eaefe1a21278"
+    },
+    "metrica_commit": {
+      "value": "e706dd506b360d69d9d123d5b8026e7294b13996"
+    },
+    "metrica_data": {
+      "bytes": 129779296,
+      "files": 7,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica-sample-data\\data",
+      "patterns": [
+        ".csv",
+        ".json"
+      ],
+      "sha256": "72ec682b07f77e38174ea3887d7722acf5ec2eb69bee93482108ab7ac77c31bb"
+    }
+  },
+  "notes": [
+    "command (26s, rc=0): git clone https://github.com/metrica-sports/sample-data.git D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica-sample-data",
+    "command (337s, rc=0): C:\\Python\\Python312\\python.exe -m events.eval.run_benchmark --data D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica-sample-data\\data --games 1,2,3 --json D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\events_metrica.json --quiet",
+    "command (657s, rc=0): C:\\Python\\Python312\\python.exe -m events.eval.run_benchmark --dataset sportec --games 1 --json D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\events_sportec.json --quiet",
+    "command (283s, rc=0): C:\\Python\\Python312\\python.exe -m evaluation.adapters.metrica_replay --dataset metrica --games 1,2,3 --data D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica-sample-data\\data --bench D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\bench --predictions D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\predictions --quiet",
+    "command (249s, rc=0): C:\\Python\\Python312\\python.exe -m evaluation.adapters.metrica_replay --dataset sportec --games 1 --data D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica-sample-data\\data --bench D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\bench --predictions D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\predictions --quiet",
+    "command (9s, rc=0): C:\\Python\\Python312\\python.exe -m evaluation.run --manifest D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\bench\\manifest.json --predictions D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\predictions --level full --runs-dir D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\metrica_events\\eval_runs --quiet"
+  ],
+  "params": {
+    "games": "1,2,3",
+    "metrica_ref": "",
+    "sportec": true
+  },
+  "recipe": "metrica_events",
+  "run_id": "2026-12-01T183755Z",
+  "started_utc": "2026-12-01T18:37:55.423231+00:00",
+  "status": "ok"
+}

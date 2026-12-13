@@ -1,0 +1,4 @@
+# The evidence is verified byte by byte (SHA-256): git must never convert its line endings.
+Paper_Reproducibility/** -text
+*.mp4 binary
+*.png binary

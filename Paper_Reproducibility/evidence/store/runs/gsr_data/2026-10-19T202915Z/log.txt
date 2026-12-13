@@ -1,0 +1,25 @@
+[evidence] run gsr_data/2026-10-19T202915Z  params={'split': 'test'}
+[gsr_data] downloading SoccerNet/SN-GSR-2024/test.zip into D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS …
+[gsr_data] attempt 1: 0.00 of 8.24 GiB
+[gsr_data] attempt 2: 0.17 of 8.24 GiB
+[gsr_data] attempt 3: 0.23 of 8.24 GiB
+[gsr_data] attempt 4: 0.28 of 8.24 GiB
+[gsr_data] attempt 5: 0.52 of 8.24 GiB
+[gsr_data] attempt 6: 0.65 of 8.24 GiB
+[gsr_data] attempt 7: 0.72 of 8.24 GiB
+[gsr_data] attempt 8: 0.76 of 8.24 GiB
+[gsr_data] attempt 9: 1.01 of 8.24 GiB
+[gsr_data] attempt 10: 1.07 of 8.24 GiB
+[gsr_data] attempt 11: 1.28 of 8.24 GiB
+[gsr_data] attempt 12: 1.48 of 8.24 GiB
+[gsr_data] attempt 13: 1.59 of 8.24 GiB
+[gsr_data] attempt 14: 1.70 of 8.24 GiB
+[gsr_data] attempt 15: 1.92 of 8.24 GiB
+[gsr_data] attempt 16: 2.00 of 8.24 GiB
+[gsr_data] attempt 17: 2.24 of 8.24 GiB
+[gsr_data] attempt 18: 2.27 of 8.24 GiB
+[gsr_data] attempt 19: 4.55 of 8.24 GiB
+[gsr_data] attempt 20: 4.77 of 8.24 GiB
+[evidence] note: downloaded https://huggingface.co/datasets/SoccerNet/SN-GSR-2024/resolve/main/test.zip
+[gsr_data] archive SHA-256 matches the one Hugging Face publishes (ac40080fadaebf34…)
+[gsr_data] extracting D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\gamestate-2024\test.zip -> D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test

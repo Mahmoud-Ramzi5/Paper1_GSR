@@ -1,0 +1,99 @@
+{
+  "code_ref": null,
+  "command_line": [
+    "C:\\Python\\Python312\\python.exe",
+    "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\evidence\\__main__.py",
+    "run",
+    "code_facts"
+  ],
+  "environment": {
+    "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+    "cpu_logical_cores": 16,
+    "git": {
+      "branch": null,
+      "commit": null,
+      "diff_sha256": null,
+      "dirty": null,
+      "dirty_files": [],
+      "untracked_files": []
+    },
+    "gpus": [
+      {
+        "default_power_limit": "60.00 W",
+        "driver": "610.47",
+        "max_sm_clock": "2100 MHz",
+        "memory": "4096 MiB",
+        "name": "NVIDIA GeForce RTX 3050 Laptop GPU"
+      }
+    ],
+    "packages": {
+      "PyYAML": "6.0.3",
+      "SoccerNet": null,
+      "boxmot": "16.0.9",
+      "kloppy": "3.19.1",
+      "numpy": "2.2.6",
+      "onnxruntime": null,
+      "opencv-python": "4.13.0.90",
+      "pandas": "2.3.3",
+      "pyarrow": "22.0.0",
+      "scipy": "1.16.3",
+      "supervision": "0.27.0",
+      "tensorrt": "10.14.1.48.post1",
+      "torch": "2.9.1+cu130",
+      "ultralytics": "8.4.7"
+    },
+    "packages_fingerprint": "3b7374426bbb5ef12627b8b22d46b6bd42c7d309def4f99d149c5c9ed337c98d",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "python_executable": "C:\\Python\\Python312\\python.exe",
+    "torch": {
+      "cuda": "13.0",
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "version": "2.9.1+cu130"
+    }
+  },
+  "error": null,
+  "finished_utc": "2026-12-01T18:37:27.088050+00:00",
+  "inputs": {
+    "analytics/geometry.py": {
+      "bytes": 7161,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\analytics\\geometry.py",
+      "sha256": "d366163ac127126942147d63bc40a00034d59d4c7a0828f6dd373aa7bb028825"
+    },
+    "code_constants.yaml": {
+      "bytes": 10728,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\evidence\\code_constants.yaml",
+      "sha256": "b98019156235ba7669dc0361556372073e32d3fa95154fa97e2ec8e0e32202f3"
+    },
+    "core/engine/__init__.py": {
+      "bytes": 16460,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\core\\engine\\__init__.py",
+      "sha256": "1d5f5e2abf2070ffef80bba0b16b2fb3182369691fe672d12b5563154585c6de"
+    },
+    "weights:models/main": {
+      "bytes": 126580061,
+      "files": 3,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\models\\main",
+      "patterns": [
+        ".pt"
+      ],
+      "sha256": "cc574aa4cba7630bc367a08a3bf7663d22e63950e2844b6f001b6ea3748fbfca"
+    },
+    "weights:models/pitch": {
+      "bytes": 25927178,
+      "files": 2,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\models\\pitch",
+      "patterns": [
+        ".pt"
+      ],
+      "sha256": "91aa4d8c99739d34eb91107680f20bd1922433220d614e8dcf7851fc7e32da51"
+    }
+  },
+  "notes": [],
+  "params": {},
+  "recipe": "code_facts",
+  "run_id": "2026-12-01T183716Z",
+  "started_utc": "2026-12-01T18:37:16.852816+00:00",
+  "status": "ok"
+}

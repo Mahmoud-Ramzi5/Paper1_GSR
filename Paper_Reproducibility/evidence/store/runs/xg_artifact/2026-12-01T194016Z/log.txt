@@ -1,0 +1,233 @@
+[evidence] run xg_artifact/2026-12-01T194016Z  params={'retrain': True}
+[evidence] $ C:\Python\Python312\python.exe -m training.value_models.fetch_statsbomb --out D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models --workers 16   (cwd=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend)
+80 competition-seasons to pull, 16 workers
+[done] 9_281 1. Bundesliga 2023/2024: 34 matches, 916 shots, 71583 moves
+  (1/80, 23s elapsed)
+[done] 9_27 1. Bundesliga 2015/2016: 34 matches, 840 shots, 52925 moves
+  (2/80, 44s elapsed)
+[done] 1267_107 African Cup of Nations 2023: 52 matches, 1244 shots, 79288 moves
+  (3/80, 78s elapsed)
+[done] 16_4 Champions League 2018/2019: 1 matches, 30 shots, 1559 moves
+  (4/80, 82s elapsed)
+[done] 16_1 Champions League 2017/2018: 1 matches, 28 shots, 1829 moves
+  (5/80, 90s elapsed)
+[done] 16_2 Champions League 2016/2017: 1 matches, 27 shots, 1846 moves
+  (6/80, 94s elapsed)
+[done] 16_27 Champions League 2015/2016: 1 matches, 53 shots, 2482 moves
+  (7/80, 98s elapsed)
+[done] 16_26 Champions League 2014/2015: 1 matches, 32 shots, 1802 moves
+  (8/80, 103s elapsed)
+[done] 16_25 Champions League 2013/2014: 1 matches, 32 shots, 2225 moves
+  (9/80, 106s elapsed)
+[done] 16_24 Champions League 2012/2013: 1 matches, 30 shots, 1732 moves
+  (10/80, 111s elapsed)
+[done] 16_23 Champions League 2011/2012: 1 matches, 59 shots, 2374 moves
+  (11/80, 116s elapsed)
+[done] 16_22 Champions League 2010/2011: 1 matches, 26 shots, 2307 moves
+  (12/80, 119s elapsed)
+[done] 16_21 Champions League 2009/2010: 1 matches, 34 shots, 1724 moves
+  (13/80, 123s elapsed)
+[done] 16_41 Champions League 2008/2009: 1 matches, 23 shots, 1790 moves
+  (14/80, 126s elapsed)
+[done] 16_39 Champions League 2006/2007: 1 matches, 20 shots, 1448 moves
+  (15/80, 130s elapsed)
+[done] 16_37 Champions League 2004/2005: 1 matches, 49 shots, 2286 moves
+  (16/80, 133s elapsed)
+[done] 16_44 Champions League 2003/2004: 1 matches, 13 shots, 1582 moves
+  (17/80, 136s elapsed)
+[done] 16_76 Champions League 1999/2000: 1 matches, 27 shots, 1735 moves
+  (18/80, 140s elapsed)
+[done] 16_277 Champions League 1972/1973: 1 matches, 42 shots, 1467 moves
+  (19/80, 144s elapsed)
+[done] 16_71 Champions League 1971/1972: 1 matches, 35 shots, 1484 moves
+  (20/80, 147s elapsed)
+[done] 16_276 Champions League 1970/1971: 1 matches, 34 shots, 1667 moves
+  (21/80, 151s elapsed)
+[done] 223_282 Copa America 2024: 32 matches, 790 shots, 49492 moves
+  (22/80, 179s elapsed)
+[done] 87_84 Copa del Rey 1983/1984: 1 matches, 22 shots, 1230 moves
+  (23/80, 183s elapsed)
+[done] 87_268 Copa del Rey 1982/1983: 1 matches, 25 shots, 1208 moves
+  (24/80, 187s elapsed)
+[done] 87_279 Copa del Rey 1977/1978: 1 matches, 27 shots, 1325 moves
+  (25/80, 193s elapsed)
+[done] 37_281 FA Women's Super League 2023/2024: 132 matches, 3529 shots, 242045 moves
+  (26/80, 363s elapsed)
+[done] 37_90 FA Women's Super League 2020/2021: 131 matches, 3248 shots, 215749 moves
+  (27/80, 444s elapsed)
+[done] 37_42 FA Women's Super League 2019/2020: 87 matches, 2223 shots, 142086 moves
+  (28/80, 516s elapsed)
+[done] 37_4 FA Women's Super League 2018/2019: 107 matches, 2816 shots, 176995 moves
+  (29/80, 571s elapsed)
+[done] 1470_274 FIFA U20 World Cup 1979: 1 matches, 30 shots, 1552 moves
+  (30/80, 575s elapsed)
+[done] 43_106 FIFA World Cup 2022: 64 matches, 1494 shots, 122279 moves
+  (31/80, 621s elapsed)
+[done] 43_3 FIFA World Cup 2018: 64 matches, 1706 shots, 113402 moves
+  (32/80, 658s elapsed)
+[done] 43_55 FIFA World Cup 1990: 1 matches, 23 shots, 1484 moves
+  (33/80, 661s elapsed)
+[done] 43_54 FIFA World Cup 1986: 3 matches, 88 shots, 4113 moves
+  (34/80, 665s elapsed)
+[done] 43_51 FIFA World Cup 1974: 6 matches, 177 shots, 9407 moves
+  (35/80, 671s elapsed)
+[done] 43_272 FIFA World Cup 1970: 6 matches, 285 shots, 9898 moves
+  (36/80, 678s elapsed)
+[done] 43_270 FIFA World Cup 1962: 1 matches, 43 shots, 1789 moves
+  (37/80, 683s elapsed)
+[done] 43_269 FIFA World Cup 1958: 2 matches, 88 shots, 3355 moves
+  (38/80, 688s elapsed)
+[done] 135_281 Frauen Bundesliga 2023/2024: 132 matches, 3300 shots, 216839 moves
+  (39/80, 765s elapsed)
+[done] 1238_108 Indian Super league 2021/2022: 115 matches, 3095 shots, 166067 moves
+  (40/80, 838s elapsed)
+[done] 11_90 La Liga 2020/2021: 35 matches, 839 shots, 73237 moves
+  (41/80, 875s elapsed)
+[done] 11_42 La Liga 2019/2020: 33 matches, 752 shots, 67637 moves
+  (42/80, 897s elapsed)
+[done] 11_4 La Liga 2018/2019: 34 matches, 887 shots, 68653 moves
+  (43/80, 922s elapsed)
+[done] 11_1 La Liga 2017/2018: 36 matches, 971 shots, 70576 moves
+  (44/80, 951s elapsed)
+[done] 11_2 La Liga 2016/2017: 34 matches, 882 shots, 63225 moves
+  (45/80, 978s elapsed)
+[done] 11_27 La Liga 2015/2016: 380 matches, 9168 shots, 641459 moves
+  (46/80, 1217s elapsed)
+[done] 11_26 La Liga 2014/2015: 38 matches, 931 shots, 73187 moves
+  (47/80, 1243s elapsed)
+[done] 11_25 La Liga 2013/2014: 31 matches, 810 shots, 59929 moves
+  (48/80, 1283s elapsed)
+[done] 11_24 La Liga 2012/2013: 32 matches, 721 shots, 68126 moves
+  (49/80, 1315s elapsed)
+[done] 11_23 La Liga 2011/2012: 37 matches, 873 shots, 75081 moves
+  (50/80, 1344s elapsed)
+[done] 11_22 La Liga 2010/2011: 33 matches, 739 shots, 67990 moves
+  (51/80, 1381s elapsed)
+[done] 11_21 La Liga 2009/2010: 35 matches, 843 shots, 64864 moves
+  (52/80, 1409s elapsed)
+[done] 11_41 La Liga 2008/2009: 31 matches, 765 shots, 53340 moves
+  (53/80, 1439s elapsed)
+[done] 11_40 La Liga 2007/2008: 27 matches, 700 shots, 49068 moves
+  (54/80, 1521s elapsed)
+[done] 11_39 La Liga 2006/2007: 26 matches, 681 shots, 46541 moves
+  (55/80, 1646s elapsed)
+[done] 11_38 La Liga 2005/2006: 17 matches, 433 shots, 27780 moves
+  (56/80, 1674s elapsed)
+[done] 11_37 La Liga 2004/2005: 7 matches, 158 shots, 11351 moves
+  (57/80, 1704s elapsed)
+[done] 11_278 La Liga 1973/1974: 1 matches, 28 shots, 1415 moves
+  (58/80, 1710s elapsed)
+[done] 182_281 Liga F 2023/2024: 240 matches, 6166 shots, 400984 moves
+  (59/80, 3555s elapsed)
+[done] 81_48 Liga Profesional 1997/1998: 1 matches, 32 shots, 1639 moves
+  (60/80, 3562s elapsed)
+[done] 81_275 Liga Profesional 1981: 1 matches, 24 shots, 1367 moves
+  (61/80, 3568s elapsed)
+[done] 7_235 Ligue 1 2022/2023: 32 matches, 851 shots, 68153 moves
+  (62/80, 4139s elapsed)
+[done] 7_108 Ligue 1 2021/2022: 26 matches, 681 shots, 53502 moves
+  (63/80, 4418s elapsed)
+[done] 7_27 Ligue 1 2015/2016: 377 matches, 8814 shots, 657495 moves
+  (64/80, 6649s elapsed)
+[done] 44_107 Major League Soccer 2023: 6 matches, 146 shots, 11055 moves
+  (65/80, 6699s elapsed)
+[done] 116_68 North American League 1977: 1 matches, 50 shots, 1535 moves
+  (66/80, 6705s elapsed)
+[done] 49_107 NWSL 2023: 137 matches, 3530 shots, 220414 moves
+  (67/80, 7794s elapsed)
+[done] 49_3 NWSL 2018: 36 matches, 1041 shots, 56655 moves
+  (68/80, 7936s elapsed)
+[done] 2_27 Premier League 2015/2016: 380 matches, 9908 shots, 645568 moves
+  (69/80, 10513s elapsed)
+[done] 2_44 Premier League 2003/2004: 38 matches, 929 shots, 63064 moves
+  (70/80, 10787s elapsed)
+[done] 12_27 Serie A 2015/2016: 380 matches, 9998 shots, 654487 moves
+  (71/80, 12754s elapsed)
+[done] 12_86 Serie A 1986/1987: 1 matches, 35 shots, 1375 moves
+  (72/80, 12759s elapsed)
+[done] 131_281 Serie A Women 2023/2024: 130 matches, 3734 shots, 207613 moves
+  (73/80, 13375s elapsed)
+[done] 55_282 UEFA Euro 2024: 51 matches, 1340 shots, 98045 moves
+  (74/80, 14002s elapsed)
+[done] 55_43 UEFA Euro 2020: 51 matches, 1289 shots, 98620 moves
+  (75/80, 14574s elapsed)
+[done] 35_75 UEFA Europa League 1988/1989: 3 matches, 89 shots, 4886 moves
+  (76/80, 14591s elapsed)
+[done] 53_315 UEFA Women's Euro 2025: 31 matches, 913 shots, 52085 moves
+  (77/80, 14877s elapsed)
+[done] 53_106 UEFA Women's Euro 2022: 31 matches, 881 shots, 52045 moves
+  (78/80, 15124s elapsed)
+[done] 72_107 Women's World Cup 2023: 64 matches, 1678 shots, 106552 moves
+  (79/80, 15384s elapsed)
+[done] 72_30 Women's World Cup 2019: 52 matches, 1314 shots, 86455 moves
+  (80/80, 15571s elapsed)
+[merge] shots: 101,227 rows from 80 shards -> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\shots.parquet
+[merge] moves: 6,844,503 rows from 80 shards -> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\moves.parquet
+[merge] matches: 3,961 rows from 80 shards -> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\matches.parquet
+finished in 15574s
+[evidence] $ C:\Python\Python312\python.exe -m training.value_models.measure_missingness --out D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\mask_rates.json   (cwd=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend)
+no event dumps under data/benchmark/predictions — nothing to measure.
+Wrote the documented robustness floor instead (6 features).
+Run the benchmark and re-run this target to measure anything above it.
+[evidence] $ C:\Python\Python312\python.exe -m training.value_models.build_dataset --shots D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\shots.parquet --matches D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\matches.parquet --out D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\xg_dataset.parquet --mask-rates D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\mask_rates.json   (cwd=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend)
+masking 6 features to match live availability
+  masked body_part (is_header): 86135/101227 rows (85%)
+  masked keeper (gk_dist_to_shooter_m, gk_dist_to_goal_m, gk_in_cone, is_one_on_one): 30625/101227 rows (30%)
+  masked nearest_defender (nearest_defender_m): 25346/101227 rows (25%)
+shots in:            101,227
+rows out:            101,227 (99,746 excluding penalties)
+goals:               11,328 (11.2%)
+penalty conversion:  73.9% over 1481
+matches:             3,961
+with freeze frame:   98.7%
+-> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\xg_dataset.parquet
+[evidence] $ C:\Python\Python312\python.exe -m training.value_models.train_xg --dataset D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\xg_dataset.parquet --out D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\xg_retrain\xg_model.json --report D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\xg_retrain\xg_training_report.json   (cwd=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend)
+train   69,799 shots   7183 goals (10.3%)   2779 matches
+valid   15,649 shots   1633 goals (10.4%)    620 matches
+test    14,298 shots   1417 goals (9.9%)    562 matches
+penalties held out: 1,481 total, 1,053 in train at 75.5%
+competition test share: 0.0% .. 100.0% (nominal 15%, unstratified)
+
+early stopping held out 10,420 shots from 416 matches
+monotonic: abs_y_m -1, angle_rad +1, distance_m -1, goal_dx_m -1
+boosting stopped after 171 iterations
+
+calibration fit on 10,660 valid shots, selection on the other 4,989
+
+--- logistic ---
+  held-out raw        {'n': 4989, 'goals': 522, 'log_loss': 0.2773, 'brier': 0.07966, 'auc': 0.7913, 'ece': 0.00859, 'total_bias': -0.01678, 'sum_predicted': 513.2, 'sum_observed': 522}
+  held-out calibrated {'n': 4989, 'goals': 522, 'log_loss': 0.27726, 'brier': 0.07966, 'auc': 0.7907, 'ece': 0.00878, 'total_bias': -0.00082, 'sum_predicted': 521.6, 'sum_observed': 522}
+--- trees ---
+  held-out raw        {'n': 4989, 'goals': 522, 'log_loss': 0.27143, 'brier': 0.07878, 'auc': 0.8094, 'ece': 0.0126, 'total_bias': -0.01342, 'sum_predicted': 515.0, 'sum_observed': 522}
+  held-out calibrated {'n': 4989, 'goals': 522, 'log_loss': 0.27605, 'brier': 0.07881, 'auc': 0.8088, 'ece': 0.00921, 'total_bias': 0.00673, 'sum_predicted': 525.5, 'sum_observed': 522}
+
+selected: trees uncalibrated (log loss 0.27143, total bias -1.34%)
+    logistic  raw         log loss 0.27730  bias -1.68%
+    logistic  calibrated  log loss 0.27726  bias -0.08%
+    trees     raw         log loss 0.27143  bias -1.34%  <- selected
+    trees     calibrated  log loss 0.27605  bias +0.67%
+  test             {'n': 14298, 'goals': 1417, 'log_loss': 0.2624, 'brier': 0.07456, 'auc': 0.7992, 'ece': 0.00681, 'total_bias': 0.03215, 'sum_predicted': 1462.6, 'sum_observed': 1417}
+  StatsBomb xG     {'n': 14298, 'goals': 1417, 'log_loss': 0.26013, 'brier': 0.07314, 'auc': 0.8049, 'ece': 0.00543, 'total_bias': -0.02685, 'sum_predicted': 1379.0, 'sum_observed': 1417}
+
+required at inference (11): distance_m, angle_rad, goal_dx_m, abs_y_m, defenders_in_cone, defenders_within_5m, attackers_in_box, defender_blocking, is_first_time, is_free_kick, visible_players
+servable without (6): nearest_defender_m 25%, gk_dist_to_shooter_m 31%, gk_dist_to_goal_m 31%, gk_in_cone 31%, is_one_on_one 30%, is_header 85%
+
+-> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\xg_retrain\xg_model.json (289 KB)
+-> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\xg_retrain\xg_training_report.json
+[evidence] $ C:\Python\Python312\python.exe -m training.value_models.train_xt --moves D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\moves.parquet --shots D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\value_models\xg_dataset.parquet --xg-model D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\xg_retrain\xg_model.json --out D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\xg_retrain\xt_grid.json   (cwd=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend)
+penalties dropped from the shot term: 1,481
+scoring the shot term out of fold (folds are by match):
+  fold 1/5: 19,343 shots scored out of fold
+  fold 2/5: 20,507 shots scored out of fold
+  fold 3/5: 20,262 shots scored out of fold
+  fold 4/5: 19,466 shots scored out of fold
+  fold 5/5: 20,168 shots scored out of fold
+moves:            6,844,503
+shots:            99,746  (g from xg_model_oof)
+grid:             16 x 12 = 192 cells
+sparse cells:     0 with fewer than 50 actions
+converged after:  92 sweeps, last delta 9.31e-10
+value range:      0.00236 .. 0.28325
+halfway line:     0.01183
+edge of the box:  0.03816
+-> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\xg_retrain\xt_grid.json (4 KB)

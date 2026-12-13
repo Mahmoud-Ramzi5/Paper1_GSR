@@ -1,0 +1,590 @@
+{
+  "SNGS-116": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6262,
+    "skipped_ball": 166,
+    "skipped_no_pitch": 529,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-117": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6502,
+    "skipped_ball": 528,
+    "skipped_no_pitch": 888,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-118": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8260,
+    "skipped_ball": 532,
+    "skipped_no_pitch": 876,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-119": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6182,
+    "skipped_ball": 240,
+    "skipped_no_pitch": 506,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-120": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8676,
+    "skipped_ball": 357,
+    "skipped_no_pitch": 1319,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-121": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8403,
+    "skipped_ball": 311,
+    "skipped_no_pitch": 965,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-122": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 7564,
+    "skipped_ball": 420,
+    "skipped_no_pitch": 1068,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-123": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 9508,
+    "skipped_ball": 227,
+    "skipped_no_pitch": 1087,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-124": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6700,
+    "skipped_ball": 366,
+    "skipped_no_pitch": 878,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-125": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 4943,
+    "skipped_ball": 275,
+    "skipped_no_pitch": 613,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-126": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 7674,
+    "skipped_ball": 402,
+    "skipped_no_pitch": 1093,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-127": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 11236,
+    "skipped_ball": 39,
+    "skipped_no_pitch": 1201,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-128": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 9932,
+    "skipped_ball": 285,
+    "skipped_no_pitch": 1942,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-129": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8153,
+    "skipped_ball": 370,
+    "skipped_no_pitch": 1127,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-130": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8149,
+    "skipped_ball": 493,
+    "skipped_no_pitch": 935,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-131": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 10060,
+    "skipped_ball": 227,
+    "skipped_no_pitch": 1250,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-132": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8119,
+    "skipped_ball": 527,
+    "skipped_no_pitch": 753,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-133": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 7272,
+    "skipped_ball": 282,
+    "skipped_no_pitch": 1302,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-134": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6464,
+    "skipped_ball": 542,
+    "skipped_no_pitch": 734,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-135": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6401,
+    "skipped_ball": 242,
+    "skipped_no_pitch": 536,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-136": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 5652,
+    "skipped_ball": 200,
+    "skipped_no_pitch": 758,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-137": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 5657,
+    "skipped_ball": 299,
+    "skipped_no_pitch": 1165,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-138": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 7964,
+    "skipped_ball": 354,
+    "skipped_no_pitch": 774,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-139": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6587,
+    "skipped_ball": 405,
+    "skipped_no_pitch": 660,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-140": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6442,
+    "skipped_ball": 123,
+    "skipped_no_pitch": 707,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-141": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6649,
+    "skipped_ball": 314,
+    "skipped_no_pitch": 759,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-142": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 4444,
+    "skipped_ball": 208,
+    "skipped_no_pitch": 253,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-143": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 4431,
+    "skipped_ball": 312,
+    "skipped_no_pitch": 1056,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-144": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 5899,
+    "skipped_ball": 163,
+    "skipped_no_pitch": 605,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-145": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 3495,
+    "skipped_ball": 285,
+    "skipped_no_pitch": 517,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-146": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 4071,
+    "skipped_ball": 273,
+    "skipped_no_pitch": 1015,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-147": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 3139,
+    "skipped_ball": 97,
+    "skipped_no_pitch": 142,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-148": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6608,
+    "skipped_ball": 457,
+    "skipped_no_pitch": 935,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-149": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6586,
+    "skipped_ball": 315,
+    "skipped_no_pitch": 1467,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-150": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 6964,
+    "skipped_ball": 227,
+    "skipped_no_pitch": 1244,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-187": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 11251,
+    "skipped_ball": 251,
+    "skipped_no_pitch": 831,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-188": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 13564,
+    "skipped_ball": 115,
+    "skipped_no_pitch": 1071,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-189": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 9650,
+    "skipped_ball": 436,
+    "skipped_no_pitch": 617,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-190": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8192,
+    "skipped_ball": 319,
+    "skipped_no_pitch": 1767,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-191": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 9718,
+    "skipped_ball": 251,
+    "skipped_no_pitch": 884,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-192": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8797,
+    "skipped_ball": 599,
+    "skipped_no_pitch": 880,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-193": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 8605,
+    "skipped_ball": 221,
+    "skipped_no_pitch": 875,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-194": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 12142,
+    "skipped_ball": 352,
+    "skipped_no_pitch": 1036,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-195": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 10035,
+    "skipped_ball": 531,
+    "skipped_no_pitch": 1579,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-196": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 7956,
+    "skipped_ball": 429,
+    "skipped_no_pitch": 1206,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-197": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 10670,
+    "skipped_ball": 527,
+    "skipped_no_pitch": 1270,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-198": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 9654,
+    "skipped_ball": 318,
+    "skipped_no_pitch": 1683,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "left",
+      "2": "right"
+    }
+  },
+  "SNGS-199": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 7365,
+    "skipped_ball": 257,
+    "skipped_no_pitch": 781,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  },
+  "SNGS-200": {
+    "frames_in_dump": 750,
+    "frames_unmatched": 0,
+    "objects_exported": 7761,
+    "skipped_ball": 539,
+    "skipped_no_pitch": 744,
+    "skipped_no_track": 0,
+    "team_sides": {
+      "1": "right",
+      "2": "left"
+    }
+  }
+}

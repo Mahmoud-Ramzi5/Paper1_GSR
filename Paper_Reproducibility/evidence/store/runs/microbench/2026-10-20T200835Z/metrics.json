@@ -1,0 +1,20 @@
+{
+  "backend.onnx_cpu.fast.ms": 54.581349992076866,
+  "backend.pytorch.accurate.imgsz": 1280,
+  "backend.pytorch.accurate.ms": 38.33495000435505,
+  "backend.pytorch.fast.imgsz": 640,
+  "backend.pytorch.fast.ms": 21.451649983646348,
+  "backend.pytorch.stable.imgsz": 960,
+  "backend.pytorch.stable.ms": 38.49824999633711,
+  "kinematics.ms_per_frame": 0.22969998826738447,
+  "machine.cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "machine.cpu_load_percent_at_start": 2.9,
+  "sg.calls_replaced_per_frame": 46,
+  "sg.dot_ms_per_frame": 0.08274998981505632,
+  "sg.max_abs_diff": 8.193445921733655e-14,
+  "sg.max_abs_diff_order": -14,
+  "sg.scipy_ms_per_frame": 21.972899994580075,
+  "sg.speedup": 265.5335673598127,
+  "sg.windows": 2000,
+  "values.match_total_ms": 5.5
+}

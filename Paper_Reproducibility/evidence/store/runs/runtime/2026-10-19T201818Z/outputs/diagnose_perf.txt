@@ -1,0 +1,240 @@
+MatchLens performance diagnostic
+Run on both machines and diff the output.
+
+====================================================================
+1 · HOST
+====================================================================
+OS          : Windows-11-10.0.26300-SP0
+Python      : 3.12.7  (C:\Python3.12.7\python.exe)
+CPU         : AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD
+CPU cores   : 16 logical
+Power plan  : Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+GPU         : NVIDIA GeForce RTX 4080 Laptop GPU, 617.42, 80.00 W, 125.00 W, 3105 MHz, 12282 MiB
+              (fields: name, driver, default power limit, max power limit,
+               max SM clock, total memory)
+
+====================================================================
+2 · INFERENCE STACK
+====================================================================
+torch       : 2.13.0+cu130
+torch CUDA  : 13.0
+cuda avail  : True
+device      : NVIDIA GeForce RTX 4080 Laptop GPU
+tensorrt    : 10.16.1.11
+onnxruntime : 1.28.0
+ultralytics : 8.4.116
+
+>> TensorRT IS importable -> engine path will be used.
+
+====================================================================
+3 · MODELS: EXPORTED SIZE vs INFERENCE SIZE
+====================================================================
+MATCHLENS_DETECT_IMGSZ override: <not set>
+Configured detect imgsz        : {'fast': 640, 'stable': 960, 'accurate': 1280}
+Packaged model cache dir       : C:\Users\ROG ZEPHYRUS\AppData\Local\MatchLens\models
+
+  [detection/fast]  base=D:\Projects\University\footballtactics\backend\models\main\small
+    OK .pt         20.4 MB
+    -- .onnx   
+    -- .engine 
+
+  [detection/stable]  base=D:\Projects\University\footballtactics\backend\models\main\large
+    OK .pt         53.1 MB
+    -- .onnx   
+    -- .engine 
+
+  [detection/accurate]  base=D:\Projects\University\footballtactics\backend\models\main\l_hr
+    OK .pt         53.2 MB
+    -- .onnx   
+    -- .engine 
+
+  [keypoints/fast]  base=D:\Projects\University\footballtactics\backend\models\pitch\nano
+    OK .pt          5.5 MB
+    -- .onnx   
+    -- .engine 
+
+  [keypoints/accurate]  base=D:\Projects\University\footballtactics\backend\models\pitch\small
+    OK .pt         20.4 MB
+    -- .onnx   
+    -- .engine 
+
+====================================================================
+4 · MEASURED DETECTOR COST (real demo frames)
+====================================================================
+frames: 72  shape: (1080, 1920, 3)  device: 0
+
+⚙️ Building TensorRT engine for small @640 (blocking)...
+Ultralytics 8.4.116  Python-3.12.7 torch-2.13.0+cu130 CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+YOLO26s summary (fused): 122 layers, 9,466,728 parameters, 0 gradients, 20.8 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\Projects\University\footballtactics\backend\models\main\small.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 300, 6) (19.4 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.22.0 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  5.0s, saved as 'D:\Projects\University\footballtactics\backend\models\main\small.onnx' (36.8 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.16.1.11...
+[10/19/2026-23:18:43] [TRT] [I] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 24914, GPU 1408 (MiB)
+[10/19/2026-23:18:44] [TRT] [I] ----------------------------------------------------------------
+[10/19/2026-23:18:44] [TRT] [I] Input filename:   D:\Projects\University\footballtactics\backend\models\main\small.onnx
+[10/19/2026-23:18:44] [TRT] [I] ONNX IR version:  0.0.8
+[10/19/2026-23:18:44] [TRT] [I] Opset version:    18
+[10/19/2026-23:18:44] [TRT] [I] Producer name:    pytorch
+[10/19/2026-23:18:44] [TRT] [I] Producer version: 2.13.0
+[10/19/2026-23:18:44] [TRT] [I] Domain:           
+[10/19/2026-23:18:44] [TRT] [I] Model version:    0
+[10/19/2026-23:18:44] [TRT] [I] Doc string:       
+[10/19/2026-23:18:44] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\Projects\University\footballtactics\backend\models\main\small.engine
+[10/19/2026-23:18:46] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +356, GPU +2, now: CPU 25601, GPU 1410 (MiB)
+[10/19/2026-23:18:50] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[10/19/2026-23:21:36] [TRT] [I] Compiler backend is used during engine build.
+[10/19/2026-23:23:12] [TRT] [I] Detected 1 inputs and 1 output network tensors.
+[10/19/2026-23:23:16] [TRT] [W] Profile kMIN values are not self-consistent. /model.23/TopK_426: length of reduction axis ((BROADCAST_SIZE (MUL_ADD E2 E3 (MUL_ADD (MUL_ADD 2 E0 2) (MUL_ADD 2 E1 2) (* (MUL_ADD 4 E0 4) (MUL_ADD 4 E1 4)))) (* 21 (* E2 E3))) where E0=(CEIL_DIV (+ height -32) 32) E1=(CEIL_DIV (+ width -32) 32) E2=(+ E0 1) E3=(+ E1 1)) is smaller than K (300) Condition '==' violated: 0 != 1. In nvinfer1::rt::ShapeMachineCode::execute::<lambda_6>::operator () at C:\_src\runtime\core\shapeMachine.cpp:640 Instruction: CHECK_EQUAL 0 1. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1103
+[10/19/2026-23:23:16] [TRT] [I] Total Host Persistent Memory: 600800 bytes
+[10/19/2026-23:23:16] [TRT] [I] Total Device Persistent Memory: 2048 bytes
+[10/19/2026-23:23:16] [TRT] [I] Max Scratch Memory: 83558400 bytes
+[10/19/2026-23:23:16] [TRT] [I] [BlockAssignment] Started assigning block shifts. This will take 183 steps to complete.
+[10/19/2026-23:23:16] [TRT] [I] [BlockAssignment] Algorithm ShiftNTopDown took 9.5026ms to assign 11 blocks to 183 nodes requiring 160563712 bytes.
+[10/19/2026-23:23:16] [TRT] [I] Total Activation Memory: 160563200 bytes
+[10/19/2026-23:23:16] [TRT] [I] Total Weights Memory: 18973208 bytes
+[10/19/2026-23:23:16] [TRT] [I] Compiler backend is used during engine execution.
+[10/19/2026-23:23:16] [TRT] [I] Engine generation completed in 266.484 seconds.
+[10/19/2026-23:23:16] [TRT] [I] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 2 MiB, GPU 400 MiB
+[34m[1mTensorRT:[0m export success  279.8s, saved as 'D:\Projects\University\footballtactics\backend\models\main\small.engine' (22.7 MB)
+
+Export complete (281.6s)
+Results saved to [1mD:\Projects\University\footballtactics\backend\models\main\small.engine[0m
+Predict:         yolo predict task=detect model=D:\Projects\University\footballtactics\backend\models\main\small.engine imgsz=640 quantize=16
+Validate:        yolo val task=detect model=D:\Projects\University\footballtactics\backend\models\main\small.engine imgsz=640 data=/dataset/Ghassan Dataset/data.yaml quantize=16 
+Visualize:       https://netron.app
+[fast] imgsz=640  loaded=small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/19/2026-23:23:18] [TRT] [I] Loaded engine size: 22 MiB
+[10/19/2026-23:23:18] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+    full frame @640         :   9.36 ms  (106.8 fps)
+    ball ROI crop @320       :   4.74 ms
+    alternating (both)       :  13.71 ms
+    shape-switch penalty     :  -0.39 ms  
+
+⚙️ Building TensorRT engine for large @960 (blocking)...
+Ultralytics 8.4.116  Python-3.12.7 torch-2.13.0+cu130 CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+YOLO26l summary (fused): 190 layers, 24,748,824 parameters, 0 gradients, 195.6 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\Projects\University\footballtactics\backend\models\main\large.pt' with input shape (1, 3, 960, 960) BCHW and output shape(s) (1, 300, 6) (50.6 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.22.0 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  5.1s, saved as 'D:\Projects\University\footballtactics\backend\models\main\large.onnx' (95.6 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.16.1.11...
+[10/19/2026-23:23:26] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/19/2026-23:23:26] [TRT] [I] ----------------------------------------------------------------
+[10/19/2026-23:23:26] [TRT] [I] Input filename:   D:\Projects\University\footballtactics\backend\models\main\large.onnx
+[10/19/2026-23:23:26] [TRT] [I] ONNX IR version:  0.0.8
+[10/19/2026-23:23:26] [TRT] [I] Opset version:    18
+[10/19/2026-23:23:26] [TRT] [I] Producer name:    pytorch
+[10/19/2026-23:23:26] [TRT] [I] Producer version: 2.13.0
+[10/19/2026-23:23:26] [TRT] [I] Domain:           
+[10/19/2026-23:23:26] [TRT] [I] Model version:    0
+[10/19/2026-23:23:26] [TRT] [I] Doc string:       
+[10/19/2026-23:23:26] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\Projects\University\footballtactics\backend\models\main\large.engine
+[10/19/2026-23:23:26] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +122, GPU +0, now: CPU 26613, GPU 1990 (MiB)
+[10/19/2026-23:23:27] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[10/19/2026-23:25:15] [TRT] [I] Compiler backend is used during engine build.
+[10/19/2026-23:26:58] [TRT] [I] Detected 1 inputs and 1 output network tensors.
+[10/19/2026-23:27:01] [TRT] [W] Profile kMIN values are not self-consistent. /model.23/TopK_456: length of reduction axis ((BROADCAST_SIZE (MUL_ADD E2 E3 (MUL_ADD (MUL_ADD 2 E0 2) (MUL_ADD 2 E1 2) (* (MUL_ADD 4 E0 4) (MUL_ADD 4 E1 4)))) (* 21 (* E2 E3))) where E0=(CEIL_DIV (+ height -32) 32) E1=(CEIL_DIV (+ width -32) 32) E2=(+ E0 1) E3=(+ E1 1)) is smaller than K (300) Condition '==' violated: 0 != 1. In nvinfer1::rt::ShapeMachineCode::execute::<lambda_6>::operator () at C:\_src\runtime\core\shapeMachine.cpp:640 Instruction: CHECK_EQUAL 0 1. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1103
+[10/19/2026-23:27:01] [TRT] [I] Total Host Persistent Memory: 964832 bytes
+[10/19/2026-23:27:01] [TRT] [I] Total Device Persistent Memory: 6144 bytes
+[10/19/2026-23:27:01] [TRT] [I] Max Scratch Memory: 210124800 bytes
+[10/19/2026-23:27:01] [TRT] [I] [BlockAssignment] Started assigning block shifts. This will take 258 steps to complete.
+[10/19/2026-23:27:01] [TRT] [I] [BlockAssignment] Algorithm ShiftNTopDown took 14.3526ms to assign 11 blocks to 258 nodes requiring 460800512 bytes.
+[10/19/2026-23:27:01] [TRT] [I] Total Activation Memory: 460800000 bytes
+[10/19/2026-23:27:01] [TRT] [I] Total Weights Memory: 49539976 bytes
+[10/19/2026-23:27:01] [TRT] [I] Compiler backend is used during engine execution.
+[10/19/2026-23:27:01] [TRT] [I] Engine generation completed in 214.15 seconds.
+[10/19/2026-23:27:01] [TRT] [I] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 5 MiB, GPU 1972 MiB
+[34m[1mTensorRT:[0m export success  221.8s, saved as 'D:\Projects\University\footballtactics\backend\models\main\large.engine' (53.0 MB)
+
+Export complete (222.2s)
+Results saved to [1mD:\Projects\University\footballtactics\backend\models\main\large.engine[0m
+Predict:         yolo predict task=detect model=D:\Projects\University\footballtactics\backend\models\main\large.engine imgsz=960 quantize=16
+Validate:        yolo val task=detect model=D:\Projects\University\footballtactics\backend\models\main\large.engine imgsz=960 data=/workspace/Ghassan Dataset/data.yaml quantize=16 
+Visualize:       https://netron.app
+[stable] imgsz=960  loaded=large.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\large.engine for TensorRT inference...
+[10/19/2026-23:27:02] [TRT] [I] Loaded engine size: 52 MiB
+[10/19/2026-23:27:03] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +439, now: CPU 1, GPU 486 (MiB)
+    full frame @960         :   9.88 ms  (101.3 fps)
+    ball ROI crop @320       :   6.04 ms
+    alternating (both)       :  18.85 ms
+    shape-switch penalty     :  +2.93 ms  <-- dynamic-shape reconfig cost
+
+⚙️ Building TensorRT engine for l_hr @1280 (blocking)...
+Ultralytics 8.4.116  Python-3.12.7 torch-2.13.0+cu130 CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+YOLO26l summary (fused): 190 layers, 24,748,824 parameters, 0 gradients, 350.3 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\Projects\University\footballtactics\backend\models\main\l_hr.pt' with input shape (1, 3, 1280, 1280) BCHW and output shape(s) (1, 300, 6) (50.7 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.22.0 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  4.7s, saved as 'D:\Projects\University\footballtactics\backend\models\main\l_hr.onnx' (95.6 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.16.1.11...
+[10/19/2026-23:27:10] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/19/2026-23:27:10] [TRT] [I] ----------------------------------------------------------------
+[10/19/2026-23:27:10] [TRT] [I] Input filename:   D:\Projects\University\footballtactics\backend\models\main\l_hr.onnx
+[10/19/2026-23:27:10] [TRT] [I] ONNX IR version:  0.0.8
+[10/19/2026-23:27:10] [TRT] [I] Opset version:    18
+[10/19/2026-23:27:10] [TRT] [I] Producer name:    pytorch
+[10/19/2026-23:27:10] [TRT] [I] Producer version: 2.13.0
+[10/19/2026-23:27:10] [TRT] [I] Domain:           
+[10/19/2026-23:27:10] [TRT] [I] Model version:    0
+[10/19/2026-23:27:10] [TRT] [I] Doc string:       
+[10/19/2026-23:27:10] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\Projects\University\footballtactics\backend\models\main\l_hr.engine
+[10/19/2026-23:27:11] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +135, GPU +0, now: CPU 25114, GPU 2742 (MiB)
+[10/19/2026-23:27:11] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[10/19/2026-23:29:09] [TRT] [I] Compiler backend is used during engine build.
+[10/19/2026-23:31:01] [TRT] [I] Detected 1 inputs and 1 output network tensors.
+[10/19/2026-23:31:04] [TRT] [W] Profile kMIN values are not self-consistent. /model.23/TopK_456: length of reduction axis ((BROADCAST_SIZE (MUL_ADD E2 E3 (MUL_ADD (MUL_ADD 2 E0 2) (MUL_ADD 2 E1 2) (* (MUL_ADD 4 E0 4) (MUL_ADD 4 E1 4)))) (* 21 (* E2 E3))) where E0=(CEIL_DIV (+ height -32) 32) E1=(CEIL_DIV (+ width -32) 32) E2=(+ E0 1) E3=(+ E1 1)) is smaller than K (300) Condition '==' violated: 0 != 1. In nvinfer1::rt::ShapeMachineCode::execute::<lambda_6>::operator () at C:\_src\runtime\core\shapeMachine.cpp:640 Instruction: CHECK_EQUAL 0 1. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1103
+[10/19/2026-23:31:04] [TRT] [I] Total Host Persistent Memory: 940816 bytes
+[10/19/2026-23:31:04] [TRT] [I] Total Device Persistent Memory: 10240 bytes
+[10/19/2026-23:31:04] [TRT] [I] Max Scratch Memory: 1320550400 bytes
+[10/19/2026-23:31:04] [TRT] [I] [BlockAssignment] Started assigning block shifts. This will take 277 steps to complete.
+[10/19/2026-23:31:04] [TRT] [I] [BlockAssignment] Algorithm ShiftNTopDown took 15.6273ms to assign 12 blocks to 277 nodes requiring 1766196224 bytes.
+[10/19/2026-23:31:04] [TRT] [I] Total Activation Memory: 1766195200 bytes
+[10/19/2026-23:31:04] [TRT] [I] Total Weights Memory: 49545224 bytes
+[10/19/2026-23:31:04] [TRT] [I] Compiler backend is used during engine execution.
+[10/19/2026-23:31:04] [TRT] [I] Engine generation completed in 232.453 seconds.
+[10/19/2026-23:31:04] [TRT] [I] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 5 MiB, GPU 3689 MiB
+[34m[1mTensorRT:[0m export success  239.6s, saved as 'D:\Projects\University\footballtactics\backend\models\main\l_hr.engine' (53.0 MB)
+
+Export complete (240.0s)
+Results saved to [1mD:\Projects\University\footballtactics\backend\models\main\l_hr.engine[0m
+Predict:         yolo predict task=detect model=D:\Projects\University\footballtactics\backend\models\main\l_hr.engine imgsz=1280 quantize=16
+Validate:        yolo val task=detect model=D:\Projects\University\footballtactics\backend\models\main\l_hr.engine imgsz=1280 data=/Ghassan Dataset/data.yaml quantize=16 
+Visualize:       https://netron.app
+[accurate] imgsz=1280  loaded=l_hr.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\l_hr.engine for TensorRT inference...
+[10/19/2026-23:31:05] [TRT] [I] Loaded engine size: 52 MiB
+[10/19/2026-23:31:06] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +1684, now: CPU 1, GPU 1731 (MiB)
+    full frame @1280        :  14.54 ms  ( 68.8 fps)
+    ball ROI crop @320       :   6.07 ms
+    alternating (both)       :  22.92 ms
+    shape-switch penalty     :  +2.31 ms  <-- dynamic-shape reconfig cost
+
+
+====================================================================
+DONE — send this whole output for comparison
+====================================================================

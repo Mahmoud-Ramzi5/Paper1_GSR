@@ -1,0 +1,268 @@
+{
+  "clips": 49,
+  "detection": {
+    "ball": {
+      "by_size": {
+        "<16px": {
+          "detected": 778,
+          "gt": 5695,
+          "recall": 0.13661106233538192
+        },
+        "<32px": {
+          "detected": 6968,
+          "gt": 23911,
+          "recall": 0.29141399355944964
+        },
+        "<8px": {
+          "detected": 0,
+          "gt": 37,
+          "recall": 0.0
+        },
+        ">=32px": {
+          "detected": 876,
+          "gt": 4486,
+          "recall": 0.19527418635755683
+        }
+      },
+      "detected": 8622,
+      "gt_visible": 34129,
+      "longest_gap_frames": {
+        "max": 729.0,
+        "median": 174.0,
+        "min": 48.0,
+        "n": 49,
+        "p25": 120.0,
+        "p75": 238.0
+      },
+      "missed": 25507,
+      "precision": {
+        "max": 0.8988970588235294,
+        "median": 0.5149501661129569,
+        "min": 0.0,
+        "n": 49,
+        "p25": 0.42424242424242425,
+        "p75": 0.6652078774617067
+      },
+      "recall": 0.2526297283834862
+    },
+    "clips": 49,
+    "frames": 36750,
+    "per_class": {
+      "goalkeeper": {
+        "fn": 16060,
+        "fp": 368,
+        "map50": {
+          "max": 0.8184222464203289,
+          "median": 0.0297029702970297,
+          "min": 0.0,
+          "n": 47,
+          "p25": 0.0,
+          "p75": 0.14199795119043182
+        },
+        "map50_95": {
+          "max": 0.4306083534052084,
+          "median": 0.01386138613861386,
+          "min": 0.0,
+          "n": 47,
+          "p25": 0.0,
+          "p75": 0.05342036118189393
+        },
+        "precision": 0.902309530130077,
+        "recall": 0.17467495760316562,
+        "tp": 3399
+      },
+      "player": {
+        "fn": 101659,
+        "fp": 41237,
+        "map50": {
+          "max": 0.9075687647611297,
+          "median": 0.7794412174997677,
+          "min": 0.363788150790303,
+          "n": 49,
+          "p25": 0.6681752476865392,
+          "p75": 0.8430792901984212
+        },
+        "map50_95": {
+          "max": 0.5792474612597849,
+          "median": 0.397044462414914,
+          "min": 0.15179317788322683,
+          "n": 49,
+          "p25": 0.31978401137878876,
+          "p75": 0.44071825341915816
+        },
+        "precision": 0.897995631599908,
+        "recall": 0.7812321789411844,
+        "tp": 363030
+      },
+      "referee": {
+        "fn": 25475,
+        "fp": 7501,
+        "map50": {
+          "max": 0.7248660142862616,
+          "median": 0.36999646867667996,
+          "min": 0.022831323754674504,
+          "n": 49,
+          "p25": 0.227561642138721,
+          "p75": 0.5035244566281435
+        },
+        "map50_95": {
+          "max": 0.35295877485638316,
+          "median": 0.1745649553199478,
+          "min": 0.009339668366130016,
+          "n": 49,
+          "p25": 0.10394437411034252,
+          "p75": 0.25601898658023325
+        },
+        "precision": 0.7220101545417486,
+        "recall": 0.4333474208688302,
+        "tp": 19482
+      }
+    }
+  },
+  "identity": {
+    "clips": 49,
+    "duplicate_name_events": 0,
+    "identity": {
+      "accuracy_when_known": null,
+      "coverage": 0.0,
+      "known": 0,
+      "total": 311121,
+      "unknown_rate": 1.0
+    },
+    "identity_changes": 0
+  },
+  "run_id": "2026-10-20_001",
+  "statuses": {
+    "calibration": {
+      "error": 0,
+      "no_data": 49,
+      "notes": {
+        "no annotated events to score confidence against": 49
+      },
+      "ok": 0
+    },
+    "detection": {
+      "error": 0,
+      "no_data": 0,
+      "notes": {},
+      "ok": 49
+    },
+    "events": {
+      "error": 0,
+      "no_data": 49,
+      "notes": {
+        "no annotated events; expected events.jsonl in the clip's annotation directory": 49
+      },
+      "ok": 0
+    },
+    "identity": {
+      "error": 0,
+      "no_data": 0,
+      "notes": {},
+      "ok": 49
+    },
+    "possession": {
+      "error": 0,
+      "no_data": 49,
+      "notes": {
+        "no possession annotations; expected possession.jsonl with a state per frame or f": 49
+      },
+      "ok": 0
+    },
+    "projection": {
+      "error": 0,
+      "no_data": 35,
+      "notes": {
+        "no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch posit": 35
+      },
+      "ok": 14
+    },
+    "stats": {
+      "error": 0,
+      "no_data": 49,
+      "notes": {
+        "no annotated match totals; expected stats.json in the clip's annotation director": 49
+      },
+      "ok": 0
+    },
+    "team": {
+      "error": 0,
+      "no_data": 0,
+      "notes": {},
+      "ok": 49
+    },
+    "tracking": {
+      "error": 0,
+      "no_data": 0,
+      "notes": {},
+      "ok": 49
+    },
+    "value": {
+      "error": 0,
+      "no_data": 49,
+      "notes": {
+        "the run dumped no events; the value models annotate events, so there is nothing ": 49
+      },
+      "ok": 0
+    }
+  },
+  "team": {
+    "clips": 49,
+    "incorrect_lock_rate": 0.09438377535101404,
+    "incorrect_locks": 121,
+    "lock_latency_frames": {
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 49,
+      "p25": 0.0,
+      "p75": 0.0
+    },
+    "role": {
+      "accuracy_when_known": 0.9503926163004137,
+      "coverage": 1.0,
+      "known": 405867,
+      "total": 405867,
+      "unknown_rate": 0.0
+    },
+    "role_flips": 0,
+    "team": {
+      "accuracy_when_known": 0.8711632914520762,
+      "coverage": 0.9336422249746053,
+      "known": 352027,
+      "total": 377047,
+      "unknown_rate": 0.06635777502539471
+    },
+    "team_flips": 9,
+    "tracks": 1282
+  },
+  "tracking": {
+    "clips": 49,
+    "detection_precision": 0.933595866902706,
+    "detection_recall": 0.732586159646951,
+    "fragmentations": 14331,
+    "fragmentations_per_track": 12.571052631578947,
+    "gt_tracks": 1140,
+    "hota": {
+      "max": 0.6765100607221777,
+      "median": 0.4548201197937315,
+      "min": 0.25307057795233934,
+      "n": 49,
+      "p25": 0.37194783882265636,
+      "p75": 0.5208685001466518
+    },
+    "hota_alpha50": {
+      "max": 0.7958123111203765,
+      "median": 0.5234599247780435,
+      "min": 0.2989435126153556,
+      "n": 49,
+      "p25": 0.43892625336516944,
+      "p75": 0.6290768433078225
+    },
+    "id_switches": 6538,
+    "idf1": 0.5129271727964926,
+    "idp": 0.5832966027192698,
+    "idr": 0.45770877236087354,
+    "switches_per_track": 5.735087719298246
+  }
+}

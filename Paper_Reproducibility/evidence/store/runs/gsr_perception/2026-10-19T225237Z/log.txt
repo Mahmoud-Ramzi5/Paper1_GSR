@@ -1,0 +1,289 @@
+[evidence] run gsr_perception/2026-10-19T225237Z  params={'split': 'test', 'limit': 3}
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.adapters.soccernet_gsr --root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --bench D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_first3\bench --split test --level smoke --quiet --limit 3   (cwd=D:\Projects\University\footballtactics\backend)
+
+wrote 3 GSR clip(s) into D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_first3\bench\manifest.json
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.runners.perception --batch-root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --prefix gsr_ --fps 25 --out D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_first3\predictions --redo --limit 3   (cwd=D:\Projects\University\footballtactics\backend)
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-01:52:49] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-01:52:49] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[10/20/2026-01:52:49] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-01:52:49] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-01:52:50] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+✅ Referee kit color locked (separation 0.52)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[1/3] gsr_SNGS-116: 750 frames, 0 with H  (0.4 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.41)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+[2/3] gsr_SNGS-117: 750 frames, 0 with H  (0.7 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+✅ Referee kit color locked (separation 0.30)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 38 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 35 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 54 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 57 from Team 2 to Team 1
+homography failed
+[3/3] gsr_SNGS-118: 750 frames, 0 with H  (1.1 min elapsed)
+
+processed 3 clips, 2,250 frames, 0 with a homography
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.run --manifest D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_first3\bench\manifest.json --predictions D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_first3\predictions --level smoke --runs-dir D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_first3\eval_runs --quiet   (cwd=D:\Projects\University\footballtactics\backend)
+
+run written to D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_first3\eval_runs\2026-10-20_001

@@ -1,0 +1,200 @@
+[
+  {
+    "game": "Sportec J03WMX",
+    "frames": 145967,
+    "fps": 25.0,
+    "interpolate_ball": false,
+    "tol_s": 2.0,
+    "categories": {
+      "pass": {
+        "gt": 883,
+        "pred": 1118,
+        "tp": 647,
+        "fp": 471,
+        "fn": 236,
+        "precision": 0.5787119856887298,
+        "recall": 0.7327293318233296,
+        "recall_type_only": 0.8493771234428086
+      },
+      "cross": {
+        "gt": 0,
+        "pred": 13,
+        "tp": 0,
+        "fp": 13,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "recall_type_only": null
+      },
+      "shot": {
+        "gt": 20,
+        "pred": 38,
+        "tp": 3,
+        "fp": 35,
+        "fn": 17,
+        "precision": 0.07894736842105263,
+        "recall": 0.15,
+        "recall_type_only": 0.15
+      },
+      "interception": {
+        "gt": 0,
+        "pred": 504,
+        "tp": 0,
+        "fp": 504,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "recall_type_only": null
+      },
+      "save": {
+        "gt": 0,
+        "pred": 2,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "recall_type_only": null
+      },
+      "kickoff": {
+        "gt": 5,
+        "pred": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "recall_type_only": 0.0
+      },
+      "penalty": {
+        "gt": 1,
+        "pred": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0.0,
+        "recall_type_only": 0.0
+      },
+      "corner": {
+        "gt": 10,
+        "pred": 7,
+        "tp": 1,
+        "fp": 6,
+        "fn": 9,
+        "precision": 0.14285714285714285,
+        "recall": 0.1,
+        "recall_type_only": 0.1
+      },
+      "throw_in": {
+        "gt": 52,
+        "pred": 27,
+        "tp": 11,
+        "fp": 16,
+        "fn": 41,
+        "precision": 0.4074074074074074,
+        "recall": 0.21153846153846154,
+        "recall_type_only": 0.36538461538461536
+      },
+      "goal_kick": {
+        "gt": 14,
+        "pred": 3,
+        "tp": 1,
+        "fp": 2,
+        "fn": 13,
+        "precision": 0.3333333333333333,
+        "recall": 0.07142857142857142,
+        "recall_type_only": 0.07142857142857142
+      },
+      "free_kick": {
+        "gt": 20,
+        "pred": 54,
+        "tp": 5,
+        "fp": 49,
+        "fn": 15,
+        "precision": 0.09259259259259259,
+        "recall": 0.25,
+        "recall_type_only": 0.5
+      },
+      "goal": {
+        "gt": 2,
+        "pred": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "recall_type_only": 0.0
+      }
+    },
+    "ball_in_play": {
+      "frame_accuracy": 0.9242568525762672,
+      "median_transition_error_s": 0.44,
+      "gt_transitions": 205,
+      "matched_transitions": 167
+    },
+    "direction": {
+      "all_correct": true,
+      "max_frames_to_lock": 59,
+      "rows": [
+        [
+          1,
+          1,
+          10059,
+          59,
+          -1,
+          true
+        ],
+        [
+          1,
+          2,
+          10059,
+          59,
+          1,
+          true
+        ],
+        [
+          2,
+          1,
+          100059,
+          59,
+          1,
+          true
+        ],
+        [
+          2,
+          2,
+          100059,
+          59,
+          -1,
+          true
+        ]
+      ]
+    },
+    "possession": {
+      "gains": 1456,
+      "losses": 1456,
+      "same_player_loss_gain_pairs": 4,
+      "oscillation_rate": 0.0027472527472527475
+    },
+    "event_type_counts": {
+      "possession_gain": 1456,
+      "possession_loss": 1456,
+      "pass": 1118,
+      "duel_start": 803,
+      "duel_end": 771,
+      "interception": 504,
+      "carry": 298,
+      "free_kick": 54,
+      "sweeper_action": 41,
+      "shot": 38,
+      "throw_in": 27,
+      "cross": 13,
+      "corner": 7,
+      "goal_kick": 3,
+      "save": 2,
+      "goal": 1,
+      "kickoff": 1
+    }
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "clips": {
+    "117092": {
+      "frames": 6000,
+      "wall_time_s": 607,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "117093": {
+      "frames": 5976,
+      "wall_time_s": 425,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118575": {
+      "frames": 6000,
+      "wall_time_s": 364,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118576": {
+      "frames": 5975,
+      "wall_time_s": 462,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118577": {
+      "frames": 6000,
+      "wall_time_s": 409,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "118578": {
+      "frames": 6000,
+      "wall_time_s": 409,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "128057": {
+      "frames": 5976,
+      "wall_time_s": 393,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "128058": {
+      "frames": 5981,
+      "wall_time_s": 394,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "132831": {
+      "frames": 5976,
+      "wall_time_s": 507,
+      "warmup": 30,
+      "with_h": 0
+    },
+    "132877": {
+      "frames": 5958,
+      "wall_time_s": 411,
+      "warmup": 30,
+      "with_h": 0
+    }
+  },
+  "fps": 13.6594384843643,
+  "frames": 59842,
+  "imgsz": 2560,
+  "tier": "accurate",
+  "wall_time_s": 4381
+}

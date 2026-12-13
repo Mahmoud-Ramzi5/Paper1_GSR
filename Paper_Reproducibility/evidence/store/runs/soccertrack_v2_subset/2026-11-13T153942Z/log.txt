@@ -1,0 +1,65 @@
+[evidence] run soccertrack_v2_subset/2026-11-13T153942Z  params={'tier': 'accurate', 'imgsz': 2560, 'clips': '117093,128058', 'trackeval_ref': ''}
+[evidence] $ C:\Python3.12.7\python.exe d:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_mot_challenge.py --GT_FOLDER d:\Projects\University\footballtactics\backend\data\evidence_work\soccertrack_v2\runs\accurate_2560\subset_117093_128058\gt --TRACKERS_FOLDER d:\Projects\University\footballtactics\backend\data\evidence_work\soccertrack_v2\runs\accurate_2560\subset_117093_128058\trackers --BENCHMARK STV2S117093x128058 --SPLIT_TO_EVAL all --TRACKERS_TO_EVAL matchlens --METRICS HOTA CLEAR Identity --USE_PARALLEL False --PRINT_CONFIG False --PLOT_CURVES False   (cwd=d:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 2 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating matchlens
+
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 117093)                  1.8689 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.3967 sec
+    HOTA.eval_sequence()                                                   2.0895 sec
+    CLEAR.eval_sequence()                                                  0.3418 sec
+    Identity.eval_sequence()                                               0.0987 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(117093, matchlens)                                       5.8426 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, 128058)                  2.3895 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.4908 sec
+    HOTA.eval_sequence()                                                   2.1149 sec
+    CLEAR.eval_sequence()                                                  0.3279 sec
+    Identity.eval_sequence()                                               0.0897 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(128058, matchlens)                                       6.4537 sec
+
+All sequences for matchlens finished in 12.30 seconds
+
+HOTA: matchlens-pedestrian         HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+117093                             20.413    59.917    6.9712    66.362    80.036    10.566    15.759    87.428    21.507    23.746    85.169    20.225    
+128058                             29.31     65.631    13.106    71.768    82.44     18.304    23.529    87.789    30.667    34.238    85.282    29.198    
+COMBINED                           25.228    62.756    10.16     69.066    81.268    14.59     19.799    87.615    26.488    29.417    85.228    25.071    
+
+CLEAR: matchlens-pedestrian        MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+117093                             67.54     85.942    68.787    75.851    91.48     22.727    77.273    0         56.877    99723     31749     9288      1639      5         17        0         1825      
+128058                             75.566    86.457    76.512    81.783    93.945    59.091    40.909    0         64.49     107612    23970     6936      1245      13        9         0         1361      
+COMBINED                           71.555    86.209    72.651    78.818    92.743    40.909    59.091    0         60.685    207335    55719     16224     2884      18        26        0         3186      
+
+Identity: matchlens-pedestrian     IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+117093                             20.768    18.994    22.908    24972     106500    84039     
+128058                             28.989    27.112    31.144    35675     95907     78873     
+COMBINED                           24.926    23.055    27.128    60647     202407    162912    
+
+Count: matchlens-pedestrian        Dets      GT_Dets   IDs       GT_IDs    
+117093                             109011    131472    31        22        
+128058                             114548    131582    28        22        
+COMBINED                           223559    263054    59        44        
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     4.2584 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            2.8875 sec
+HOTA.eval_sequence                                                     4.2044 sec
+CLEAR.eval_sequence                                                    0.6697 sec
+Identity.eval_sequence                                                 0.1884 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          12.2962 sec
+Evaluator.evaluate                                                     12.3012 sec

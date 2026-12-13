@@ -1,0 +1,103 @@
+{
+  "ball": {
+    "dead_rate": 0.9293286219081273,
+    "ghost_rate": 0.17222222222222222,
+    "live_missing_rate": 0.24193548387096775,
+    "live_play_rate": 0.7580645161290323,
+    "raw_detect_rate": 0.636
+  },
+  "distance": {
+    "implied_per_90_km": 17.07047783470706,
+    "mean_step_m": 0.12644798396079304,
+    "player_frames": 13467
+  },
+  "frames": 750,
+  "homography": {
+    "age_max_frames": 59,
+    "age_median_frames": 7.5,
+    "available_rate": 1.0,
+    "fit_quality": {
+      "attempts": 50,
+      "held_out_reproj_median_m": 0.5008490749108359,
+      "held_out_reproj_p90_m": 0.7744990290437805,
+      "in_sample_reproj_median_m": 0.30315562175396465,
+      "inlier_ratio_median": 1.0,
+      "landmarks_median": 11.0,
+      "landmarks_min": 5,
+      "longest_stale_frames": 45,
+      "solver_failed": 0,
+      "spread_median": 0.2929565905616621,
+      "spread_p10": 0.16972887987205218,
+      "too_few_points": 3
+    },
+    "fresh_rate": 0.9597222222222223,
+    "mapped_players_per_frame": 18.823611111111113,
+    "propagation": {
+      "enabled": true,
+      "frames": 719,
+      "no_affine": 1,
+      "rejected_as_cut": 0
+    },
+    "stability": {
+      "all": {
+        "max_m": 0.8180736460691571,
+        "median_m": 0.05304753976306575,
+        "n": 717,
+        "p90_m": 0.09322217735107353
+      },
+      "drift_by_hold": {
+        "31-60": {
+          "max_m": 0.8180736460691571,
+          "median_m": 0.8180736460691571,
+          "n": 1,
+          "p90_m": 0.8180736460691571
+        },
+        "<=15": {
+          "max_m": 0.5894376637647715,
+          "median_m": 0.19216700436493328,
+          "n": 43,
+          "p90_m": 0.45483922866186377
+        }
+      },
+      "held_frames": {
+        "max_m": 0.13623071743798815,
+        "median_m": 0.05112499789220748,
+        "n": 673,
+        "p90_m": 0.08174889020799389
+      },
+      "refit_frames": {
+        "max_m": 0.8180736460691571,
+        "median_m": 0.19678331532788818,
+        "n": 44,
+        "p90_m": 0.4738475694015029
+      },
+      "refit_over_held": 3.8490625611914613,
+      "skipped_too_few_tracks": 0
+    },
+    "stale_limit_frames": 30
+  },
+  "imgsz": 640,
+  "play_state": {
+    "dead_frames": 283,
+    "live_frames": 434,
+    "live_speed_threshold": 2.0
+  },
+  "post_warmup": 720,
+  "quality": {
+    "score": 0.964,
+    "verdict": "GOOD"
+  },
+  "src_fps": 25.0,
+  "teams": {
+    "gk_unassigned_unexplained": 0,
+    "gk_with_team_rate": 1.0,
+    "sides_resolved_frame": 35
+  },
+  "tier0": {
+    "near_player_rate": 0.6747720364741642,
+    "scored_frames": 329,
+    "static_rate": 0.0121580547112462,
+    "teleport_rate": 0.0060790273556231
+  },
+  "video": "573e61_0.mp4"
+}

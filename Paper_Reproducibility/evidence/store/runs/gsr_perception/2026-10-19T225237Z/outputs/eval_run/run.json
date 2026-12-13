@@ -1,0 +1,78 @@
+{
+  "config": {
+    "benchmark_version": "v1",
+    "clips": [
+      "gsr_SNGS-116",
+      "gsr_SNGS-117",
+      "gsr_SNGS-118"
+    ],
+    "level": "smoke",
+    "manifest": "D:\\Projects\\University\\footballtactics\\backend\\data\\evidence_work\\gsr_perception\\test_first3\\bench\\manifest.json",
+    "modules": [
+      "detection",
+      "tracking",
+      "projection",
+      "team",
+      "identity",
+      "events",
+      "possession",
+      "stats",
+      "calibration",
+      "value"
+    ],
+    "predictions_dir": "D:\\Projects\\University\\footballtactics\\backend\\data\\evidence_work\\gsr_perception\\test_first3\\predictions",
+    "split": null
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7"
+  },
+  "error": "",
+  "finished_at": "2026-10-20T01:54:11",
+  "git": {
+    "branch": "clean_merge",
+    "commit": "ea5b40f7dc34f28e6e9a3ea14125e35b0da5b159",
+    "dirty": true,
+    "dirty_files": [
+      "gitignore",
+      "Makefile",
+      "backend/training/value_models/fetch_statsbomb.py",
+      "backend/evidence/",
+      "backend/tests/test_evidence.py"
+    ]
+  },
+  "run_id": "2026-10-20_001",
+  "started_at": "2026-10-20T01:53:56",
+  "statuses": {
+    "gsr_SNGS-116.calibration": "no_data",
+    "gsr_SNGS-116.detection": "ok",
+    "gsr_SNGS-116.events": "no_data",
+    "gsr_SNGS-116.identity": "ok",
+    "gsr_SNGS-116.possession": "no_data",
+    "gsr_SNGS-116.projection": "no_data",
+    "gsr_SNGS-116.stats": "no_data",
+    "gsr_SNGS-116.team": "ok",
+    "gsr_SNGS-116.tracking": "ok",
+    "gsr_SNGS-116.value": "no_data",
+    "gsr_SNGS-117.calibration": "no_data",
+    "gsr_SNGS-117.detection": "ok",
+    "gsr_SNGS-117.events": "no_data",
+    "gsr_SNGS-117.identity": "ok",
+    "gsr_SNGS-117.possession": "no_data",
+    "gsr_SNGS-117.projection": "no_data",
+    "gsr_SNGS-117.stats": "no_data",
+    "gsr_SNGS-117.team": "ok",
+    "gsr_SNGS-117.tracking": "ok",
+    "gsr_SNGS-117.value": "no_data",
+    "gsr_SNGS-118.calibration": "no_data",
+    "gsr_SNGS-118.detection": "ok",
+    "gsr_SNGS-118.events": "no_data",
+    "gsr_SNGS-118.identity": "ok",
+    "gsr_SNGS-118.possession": "no_data",
+    "gsr_SNGS-118.projection": "no_data",
+    "gsr_SNGS-118.stats": "no_data",
+    "gsr_SNGS-118.team": "ok",
+    "gsr_SNGS-118.tracking": "ok",
+    "gsr_SNGS-118.value": "no_data"
+  }
+}

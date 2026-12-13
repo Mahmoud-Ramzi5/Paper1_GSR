@@ -1,0 +1,107 @@
+MatchLens performance diagnostic
+Run on both machines and diff the output.
+
+====================================================================
+1 · HOST
+====================================================================
+OS          : Windows-11-10.0.26300-SP0
+Python      : 3.12.7  (C:\Python3.12.7\python.exe)
+CPU         : AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD
+CPU cores   : 16 logical
+Power plan  : Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+GPU         : NVIDIA GeForce RTX 4080 Laptop GPU, 617.42, 80.00 W, 125.00 W, 3105 MHz, 12282 MiB
+              (fields: name, driver, default power limit, max power limit,
+               max SM clock, total memory)
+
+====================================================================
+2 · INFERENCE STACK
+====================================================================
+torch       : 2.13.0+cu130
+torch CUDA  : 13.0
+cuda avail  : True
+device      : NVIDIA GeForce RTX 4080 Laptop GPU
+tensorrt    : 10.16.1.11
+onnxruntime : 1.31.0
+ultralytics : 8.4.116
+
+>> TensorRT IS importable -> engine path will be used.
+
+====================================================================
+3 · MODELS: EXPORTED SIZE vs INFERENCE SIZE
+====================================================================
+MATCHLENS_DETECT_IMGSZ override: <not set>
+Configured detect imgsz        : {'fast': 640, 'stable': 960, 'accurate': 1280}
+Packaged model cache dir       : C:\Users\ROG ZEPHYRUS\AppData\Local\MatchLens\models
+
+  [detection/fast]  base=D:\Projects\University\footballtactics\backend\models\main\small
+    OK .pt         20.4 MB
+    OK .onnx       38.6 MB
+    OK .engine     23.8 MB
+    engine exported at imgsz : [640, 640]
+    app infers at imgsz      : 640
+
+  [detection/stable]  base=D:\Projects\University\footballtactics\backend\models\main\large
+    OK .pt         53.1 MB
+    OK .onnx      100.2 MB
+    OK .engine     55.6 MB
+    engine exported at imgsz : [960, 960]
+    app infers at imgsz      : 960
+
+  [detection/accurate]  base=D:\Projects\University\footballtactics\backend\models\main\l_hr
+    OK .pt         53.2 MB
+    OK .onnx      100.2 MB
+    OK .engine     55.6 MB
+    engine exported at imgsz : [1280, 1280]
+    app infers at imgsz      : 1280
+
+  [keypoints/fast]  base=D:\Projects\University\footballtactics\backend\models\pitch\nano
+    OK .pt          5.5 MB
+    -- .onnx   
+    -- .engine 
+
+  [keypoints/accurate]  base=D:\Projects\University\footballtactics\backend\models\pitch\small
+    OK .pt         20.4 MB
+    OK .onnx       38.5 MB
+    OK .engine     23.9 MB
+    engine exported at imgsz : [640, 640]
+    app infers at imgsz      : 640
+
+====================================================================
+4 · MEASURED DETECTOR COST (real demo frames)
+====================================================================
+frames: 72  shape: (1080, 1920, 3)  device: 0
+
+⚡ Loading cached TensorRT engine: small.engine
+[fast] imgsz=640  loaded=small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-21:44:24] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-21:44:24] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+    full frame @640         :   7.43 ms  (134.5 fps)
+    ball ROI crop @320       :   6.05 ms
+    alternating (both)       :  17.67 ms
+    shape-switch penalty     :  +4.18 ms  <-- dynamic-shape reconfig cost
+
+⚡ Loading cached TensorRT engine: large.engine
+[stable] imgsz=960  loaded=large.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\large.engine for TensorRT inference...
+[10/20/2026-21:44:27] [TRT] [I] Loaded engine size: 52 MiB
+[10/20/2026-21:44:27] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +439, now: CPU 1, GPU 486 (MiB)
+    full frame @960         :  12.02 ms  ( 83.2 fps)
+    ball ROI crop @320       :   6.46 ms
+    alternating (both)       :  24.89 ms
+    shape-switch penalty     :  +6.41 ms  <-- dynamic-shape reconfig cost
+
+⚡ Loading cached TensorRT engine: l_hr.engine
+[accurate] imgsz=1280  loaded=l_hr.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\l_hr.engine for TensorRT inference...
+[10/20/2026-21:44:30] [TRT] [I] Loaded engine size: 52 MiB
+[10/20/2026-21:44:30] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +1684, now: CPU 1, GPU 1731 (MiB)
+    full frame @1280        :  16.91 ms  ( 59.2 fps)
+    ball ROI crop @320       :   6.70 ms
+    alternating (both)       :  31.34 ms
+    shape-switch penalty     :  +7.74 ms  <-- dynamic-shape reconfig cost
+
+
+====================================================================
+DONE — send this whole output for comparison
+====================================================================

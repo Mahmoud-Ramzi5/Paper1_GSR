@@ -1,0 +1,81 @@
+⏳ Loading YOLO Models into GPU...
+🖥️  CPU     : AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD  (vendor: amd)
+🎮 GPU     : NVIDIA GeForce RTX 3050 Laptop GPU
+⚙️  Backend : tensorrt  (device=0, half=True)
+⚡ Loading cached TensorRT engine: small.engine
+⚙️ small: no cached engine — starting on PyTorch GPU now, compiling TensorRT @640 in the background.
+🎯 Tracking: optimized (custom pipeline)
+🎯 Attempting to open Demo Video: D:/University/5th year/Cleaned Graduation project/Paper1_GitHub_Reproducibility/backend/assets/demo_video.mp4
+✅ OpenCV successfully opened the file!
+📹 Source: 1920x1080 @ 25.00 fps (output: stats, display: info)
+✅ Ball interpolation: 30 frames (~1.2s latency, info mode)
+Ultralytics 8.4.7  Python-3.12.7 torch-2.9.1+cu130 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+✅ Eventer initialized — match_id=match_1796182843 @ 25.00 fps
+🗂️  Recording match to D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\matches\match_1796182843
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\small.engine for TensorRT inference...
+[12/02/2026-06:40:43] [TRT] [I] Loaded engine size: 22 MiB
+[12/02/2026-06:40:43] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +87, now: CPU 0, GPU 105 (MiB)
+YOLO26s summary (fused): 122 layers, 9,477,564 parameters, 0 gradients, 20.6 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 300, 6) (19.5 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.19.1 opset 20...
+✅ Team colors locked (HSV H+S)
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  3.9s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx' (37.1 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.14.1.48.post1...
+[12/02/2026-06:40:48] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:40:48] [TRT] [I] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 11006, GPU 1243 (MiB)
+[12/02/2026-06:40:49] [TRT] [I] ----------------------------------------------------------------
+[12/02/2026-06:40:49] [TRT] [I] Input filename:   D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx
+[12/02/2026-06:40:49] [TRT] [I] ONNX IR version:  0.0.9
+[12/02/2026-06:40:49] [TRT] [I] Opset version:    20
+[12/02/2026-06:40:49] [TRT] [I] Producer name:    pytorch
+[12/02/2026-06:40:49] [TRT] [I] Producer version: 2.9.1
+[12/02/2026-06:40:49] [TRT] [I] Domain:           
+[12/02/2026-06:40:49] [TRT] [I] Model version:    0
+[12/02/2026-06:40:49] [TRT] [I] Doc string:       
+[12/02/2026-06:40:49] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.engine
+[12/02/2026-06:40:49] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +328, GPU +2, now: CPU 11651, GPU 1245 (MiB)
+[12/02/2026-06:40:52] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+⏱ PROFILE avg over 100 frames | wait 0.4ms | detect 29.9ms | pitch 13.8ms | track 7.9ms | map 0.0ms | teams 9.6ms | events 0.2ms | draw 0.0ms | total 63.4ms -> 15.8 FPS (excl. wait)
+ℹ️  Referee kit color too close to a team kit (separation 0.17 < 0.25) — player/referee color arbitration disabled.
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 32.0ms | pitch 5.3ms | track 7.0ms | map 0.5ms | teams 1.3ms | events 0.6ms | draw 0.0ms | total 46.8ms -> 21.3 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.6ms | pitch 1.4ms | track 6.5ms | map 0.2ms | teams 0.9ms | events 0.6ms | draw 0.0ms | total 20.4ms -> 49.0 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.8ms | pitch 1.5ms | track 6.5ms | map 0.1ms | teams 0.9ms | events 0.6ms | draw 0.0ms | total 20.7ms -> 48.4 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 11.1ms | pitch 1.5ms | track 6.6ms | map 0.1ms | teams 1.0ms | events 0.7ms | draw 0.0ms | total 21.4ms -> 46.8 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+📹 Video stream ended naturally
+✅ Video capture released
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 12.1ms | pitch 1.3ms | track 6.5ms | map 0.1ms | teams 1.0ms | events 0.6ms | draw 0.0ms | total 22.0ms -> 45.5 FPS (excl. wait)
+⏳ Draining buffered frames before shutdown...
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.8ms | pitch 1.1ms | track 6.5ms | map 0.1ms | teams 1.0ms | events 0.6ms | draw 0.0ms | total 20.3ms -> 49.2 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 1 to Team 2
+📦 Eventer shut down cleanly — match_id=match_1796182843
+💾 Match match_1796182843 saved — 28 events, 2 stats snapshots -> D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\matches\match_1796182843
+🧹 Starting engine cleanup...
+✅ CUDA cache cleared
+✅ Engine cleanup complete
+EVIDENCE_JSON {"video": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\assets\\demo_video.mp4", "output": "stats", "detection_model": "fast", "frames_measured": 659, "seconds_measured": 17.780322790145874, "throughput_fps": 37.06344411054381, "ms_per_frame": 26.980762959250185, "seconds_to_last_frame": 16.779027223587036, "tail_seconds": 1.001295566558838, "throughput_fps_to_last_frame": 39.275220858668966, "ms_per_frame_to_last_frame": 25.461346318037993, "instant_fps_median": 45.15, "instant_fps_p10": 17.5, "instant_fps_p90": 61.2}
+UserWarning: Exporting aten::index operator of advanced indexing in opset 20 is achieved by combination of multiple ONNX operators, including Reshape, Transpose, Concat, and Gather. If indices include negative values, the exported graph will produce incorrect results.

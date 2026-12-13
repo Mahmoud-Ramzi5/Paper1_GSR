@@ -1,0 +1,61 @@
+{
+  "config": {
+    "benchmark_version": "v1",
+    "clips": [
+      "metrica_Sample_Game_1",
+      "metrica_Sample_Game_2"
+    ],
+    "level": "full",
+    "manifest": "D:\\Projects\\University\\footballtactics\\backend\\data\\evidence_work\\metrica_events_at_3394b1a\\bench\\manifest.json",
+    "modules": [
+      "detection",
+      "tracking",
+      "projection",
+      "team",
+      "identity",
+      "events",
+      "possession",
+      "stats",
+      "calibration",
+      "value"
+    ],
+    "predictions_dir": "D:\\Projects\\University\\footballtactics\\backend\\data\\evidence_work\\metrica_events_at_3394b1a\\predictions",
+    "split": null
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7"
+  },
+  "error": "",
+  "finished_at": "2026-10-20T08:52:37",
+  "git": {
+    "branch": "HEAD",
+    "commit": "3394b1a206ace46523a17ba8f6057e768ceebe14",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "2026-10-20_001",
+  "started_at": "2026-10-20T08:52:30",
+  "statuses": {
+    "metrica_Sample_Game_1.calibration": "ok",
+    "metrica_Sample_Game_1.detection": "no_data",
+    "metrica_Sample_Game_1.events": "ok",
+    "metrica_Sample_Game_1.identity": "no_data",
+    "metrica_Sample_Game_1.possession": "ok",
+    "metrica_Sample_Game_1.projection": "no_data",
+    "metrica_Sample_Game_1.stats": "ok",
+    "metrica_Sample_Game_1.team": "no_data",
+    "metrica_Sample_Game_1.tracking": "no_data",
+    "metrica_Sample_Game_1.value": "ok",
+    "metrica_Sample_Game_2.calibration": "ok",
+    "metrica_Sample_Game_2.detection": "no_data",
+    "metrica_Sample_Game_2.events": "ok",
+    "metrica_Sample_Game_2.identity": "no_data",
+    "metrica_Sample_Game_2.possession": "ok",
+    "metrica_Sample_Game_2.projection": "no_data",
+    "metrica_Sample_Game_2.stats": "ok",
+    "metrica_Sample_Game_2.team": "no_data",
+    "metrica_Sample_Game_2.tracking": "no_data",
+    "metrica_Sample_Game_2.value": "ok"
+  }
+}

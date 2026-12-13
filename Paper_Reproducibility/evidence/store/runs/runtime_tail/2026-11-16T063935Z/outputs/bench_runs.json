@@ -1,0 +1,50 @@
+[
+  {
+    "detection_model": "fast",
+    "frames_measured": 653,
+    "instant_fps_median": 37.2,
+    "instant_fps_p10": 24.8,
+    "instant_fps_p90": 51.2,
+    "ms_per_frame": 28.39505435131593,
+    "ms_per_frame_to_last_frame": 27.244621542657498,
+    "output": "stats",
+    "seconds_measured": 18.5419704914093,
+    "seconds_to_last_frame": 17.790737867355347,
+    "tail_seconds": 0.7512326240539551,
+    "throughput_fps": 35.21740045388067,
+    "throughput_fps_to_last_frame": 36.70449224021256,
+    "video": "d:\\Projects\\University\\footballtactics\\backend\\assets\\demo_video.mp4"
+  },
+  {
+    "detection_model": "fast",
+    "frames_measured": 657,
+    "instant_fps_median": 43.4,
+    "instant_fps_p10": 32.1,
+    "instant_fps_p90": 58.8,
+    "ms_per_frame": 24.39181699418949,
+    "ms_per_frame_to_last_frame": 23.24910650151687,
+    "output": "stats",
+    "seconds_measured": 16.025423765182495,
+    "seconds_to_last_frame": 15.274662971496582,
+    "tail_seconds": 0.7507607936859131,
+    "throughput_fps": 40.99735580330959,
+    "throughput_fps_to_last_frame": 43.01240565674022,
+    "video": "d:\\Projects\\University\\footballtactics\\backend\\assets\\demo_video.mp4"
+  },
+  {
+    "detection_model": "fast",
+    "frames_measured": 650,
+    "instant_fps_median": 43.7,
+    "instant_fps_p10": 32.1,
+    "instant_fps_p90": 58.7,
+    "ms_per_frame": 25.54494234231802,
+    "ms_per_frame_to_last_frame": 24.388896501981296,
+    "output": "stats",
+    "seconds_measured": 16.604212522506714,
+    "seconds_to_last_frame": 15.852782726287842,
+    "tail_seconds": 0.7514297962188721,
+    "throughput_fps": 39.146692390195355,
+    "throughput_fps_to_last_frame": 41.0022651053016,
+    "video": "d:\\Projects\\University\\footballtactics\\backend\\assets\\demo_video.mp4"
+  }
+]

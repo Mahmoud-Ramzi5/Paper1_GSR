@@ -1,0 +1,16 @@
+{
+  "detector.classes": "ball,goalkeeper,player,referee",
+  "detector.tier.l_hr.arch": "yolo26l.yaml",
+  "detector.tier.l_hr.imgsz": 1280,
+  "detector.tier.large.arch": "yolo26l.yaml",
+  "detector.tier.large.imgsz": 960,
+  "detector.tier.small.arch": "yolo26s.yaml",
+  "detector.tier.small.imgsz": 640,
+  "detector.tiers": 3,
+  "homography.refit_interval_frames": 15,
+  "pitch.landmarks": 32,
+  "pitch.length_m": 105.0,
+  "pitch.model.nano.landmarks": 32,
+  "pitch.model.small.landmarks": 32,
+  "pitch.width_m": 68.0
+}

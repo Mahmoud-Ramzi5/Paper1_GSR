@@ -1,0 +1,726 @@
+[evidence] run gsr_perception/2026-10-20T083830Z  params={'split': 'test', 'limit': None, 'tracker': 'bytetrack', 'ablate': ''}
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.adapters.soccernet_gsr --root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --bench D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_bytetrack\bench --split test --level smoke --quiet   (cwd=D:\Projects\University\footballtactics\backend)
+
+wrote 49 GSR clip(s) into D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_bytetrack\bench\manifest.json
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.runners.perception --batch-root D:\Projects\University\footballtactics\backend\data\evidence_work\gsr\SoccerNetGS\test --prefix gsr_ --fps 25 --out D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_bytetrack\predictions --redo --tracker bytetrack   (cwd=D:\Projects\University\footballtactics\backend)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-11:39:04] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-11:39:04] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[10/20/2026-11:39:05] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-11:39:05] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-11:39:05] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+✅ Team colors locked (HSV H+S)
+[1/49] gsr_SNGS-116: 750 frames, 0 with H  (0.6 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+[2/49] gsr_SNGS-117: 750 frames, 0 with H  (1.2 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 105 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 22 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 139 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 117 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 22 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 284 from Team 2 to Team 1
+[3/49] gsr_SNGS-118: 750 frames, 0 with H  (1.8 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 222 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 222 from Team 1 to Team 2
+[4/49] gsr_SNGS-119: 750 frames, 0 with H  (2.4 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 326 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 359 from Team 2 to Team 1
+[5/49] gsr_SNGS-120: 750 frames, 571 with H  (3.0 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 36 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 67 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 108 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 113 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 36 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 113 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 156 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 141 from Team 1 to Team 2
+[6/49] gsr_SNGS-121: 750 frames, 0 with H  (3.6 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 90 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 228 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 90 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 224 from Team 1 to Team 2
+[7/49] gsr_SNGS-122: 750 frames, 0 with H  (4.2 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 213 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 227 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 233 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 282 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 296 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 111 from Team 1 to Team 2
+[8/49] gsr_SNGS-123: 750 frames, 0 with H  (4.9 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 211 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 211 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 142 from Team 1 to Team 2
+[9/49] gsr_SNGS-124: 750 frames, 0 with H  (5.5 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+[10/49] gsr_SNGS-125: 750 frames, 0 with H  (6.0 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 153 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 136 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 320 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 290 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+[11/49] gsr_SNGS-126: 750 frames, 391 with H  (6.7 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 44 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 74 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 44 from Team 1 to Team 2
+[12/49] gsr_SNGS-127: 750 frames, 0 with H  (7.3 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 156 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+[13/49] gsr_SNGS-128: 750 frames, 0 with H  (7.9 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 151 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 50 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 80 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 222 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 228 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 238 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 228 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 264 from Team 2 to Team 1
+[14/49] gsr_SNGS-129: 750 frames, 0 with H  (8.6 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 282 from Team 2 to Team 1
+[15/49] gsr_SNGS-130: 750 frames, 0 with H  (9.2 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 39 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 72 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 34 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 76 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+[16/49] gsr_SNGS-131: 750 frames, 0 with H  (9.9 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 27 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 34 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 56 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 34 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 66 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 66 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 104 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 99 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 150 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 67 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 104 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 99 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 253 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 253 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 274 from Team 1 to Team 2
+[17/49] gsr_SNGS-132: 750 frames, 0 with H  (10.4 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 96 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 238 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 320 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 320 from Team 1 to Team 2
+[18/49] gsr_SNGS-133: 750 frames, 0 with H  (11.1 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 297 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 118 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 297 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 349 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 339 from Team 1 to Team 2
+[19/49] gsr_SNGS-134: 750 frames, 0 with H  (11.7 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 625 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 594 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 232 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 272 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 509 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 625 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 232 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 272 from Team 1 to Team 2
+[20/49] gsr_SNGS-135: 750 frames, 0 with H  (12.3 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 191 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 196 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 196 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 114 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 114 from Team 2 to Team 1
+[21/49] gsr_SNGS-136: 750 frames, 0 with H  (12.9 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 399 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 352 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 349 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 346 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 352 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 346 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 459 from Team 2 to Team 1
+[22/49] gsr_SNGS-137: 750 frames, 0 with H  (13.6 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 228 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 228 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 228 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 228 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 463 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 270 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 463 from Team 1 to Team 2
+[23/49] gsr_SNGS-138: 750 frames, 0 with H  (14.4 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 58 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 66 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 58 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 66 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 80 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 82 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 82 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 184 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 123 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 179 from Team 2 to Team 1
+[24/49] gsr_SNGS-139: 750 frames, 0 with H  (15.1 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 148 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 334 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 294 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 331 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 334 from Team 1 to Team 2
+[25/49] gsr_SNGS-140: 750 frames, 0 with H  (15.7 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 150 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 280 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 280 from Team 1 to Team 2
+[26/49] gsr_SNGS-141: 750 frames, 0 with H  (16.4 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 61 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 55 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 61 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 542 from Team 2 to Team 1
+[27/49] gsr_SNGS-142: 750 frames, 0 with H  (17.1 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 39 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 150 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 150 from Team 2 to Team 1
+[28/49] gsr_SNGS-143: 750 frames, 0 with H  (17.7 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 251 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 251 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 293 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 251 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 251 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 251 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 390 from Team 1 to Team 2
+[29/49] gsr_SNGS-144: 750 frames, 0 with H  (18.3 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+[30/49] gsr_SNGS-145: 750 frames, 0 with H  (18.9 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 60 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 37 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 37 from Team 2 to Team 1
+[31/49] gsr_SNGS-146: 750 frames, 0 with H  (19.6 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+[32/49] gsr_SNGS-147: 750 frames, 0 with H  (20.3 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 77 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 77 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 102 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 77 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 88 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 33 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 101 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 33 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 101 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 102 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+[33/49] gsr_SNGS-148: 750 frames, 0 with H  (21.0 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 70 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 138 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 70 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 43 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 196 from Team 1 to Team 2
+[34/49] gsr_SNGS-149: 750 frames, 0 with H  (21.8 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 407 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 586 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 656 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 605 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 656 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 629 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 605 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 659 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 656 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 629 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 659 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 665 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 656 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 586 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 605 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 659 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 656 from Team 2 to Team 1
+[35/49] gsr_SNGS-150: 750 frames, 601 with H  (22.5 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 77 from Team 2 to Team 1
+[36/49] gsr_SNGS-187: 750 frames, 0 with H  (23.2 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 74 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 35 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 69 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+[37/49] gsr_SNGS-188: 750 frames, 720 with H  (24.0 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 52 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 122 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 123 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 123 from Team 2 to Team 1
+[38/49] gsr_SNGS-189: 750 frames, 0 with H  (24.6 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 51 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 60 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 60 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 69 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 28 from Team 2 to Team 1
+[39/49] gsr_SNGS-190: 750 frames, 0 with H  (25.2 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 43 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 86 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 65 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 86 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 65 from Team 2 to Team 1
+[40/49] gsr_SNGS-191: 750 frames, 61 with H  (25.8 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 41 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 41 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 81 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 81 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 81 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 103 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 157 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+[41/49] gsr_SNGS-192: 750 frames, 616 with H  (26.4 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 0 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 166 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 135 from Team 2 to Team 1
+[42/49] gsr_SNGS-193: 750 frames, 331 with H  (27.0 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 33 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 33 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 56 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 40 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 33 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 40 from Team 2 to Team 1
+[43/49] gsr_SNGS-194: 750 frames, 720 with H  (27.6 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+[44/49] gsr_SNGS-195: 750 frames, 661 with H  (28.3 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+[45/49] gsr_SNGS-196: 750 frames, 586 with H  (28.9 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 0 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 61 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 34 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 34 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 34 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 47 from Team 2 to Team 1
+[46/49] gsr_SNGS-197: 750 frames, 661 with H  (29.5 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 59 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 101 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+[47/49] gsr_SNGS-198: 750 frames, 361 with H  (30.1 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 80 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 56 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 80 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 56 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 80 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 135 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 80 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 135 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 176 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 228 from Team 2 to Team 1
+[48/49] gsr_SNGS-199: 750 frames, 136 with H  (30.7 min elapsed)
+INFO     ByteTrack: det_thresh=0.3, max_age=30, max_obs=50, min_hits=3,        
+         iou_threshold=0.3, per_class=None, class_ids=None, asso_func=iou,     
+         min_conf=0.1, track_thresh=0.45, match_thresh=0.8, track_buffer=30,   
+         frame_rate=30                                                         
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 44 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 108 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 108 from Team 2 to Team 1
+[49/49] gsr_SNGS-200: 750 frames, 61 with H  (31.4 min elapsed)
+
+processed 49 clips, 36,750 frames, 6,477 with a homography
+processing wall time 1853 s (19.8 fps, tracker=bytetrack)
+[evidence] $ C:\Python3.12.7\python.exe -m evaluation.run --manifest D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_bytetrack\bench\manifest.json --predictions D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_bytetrack\predictions --level smoke --runs-dir D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_bytetrack\eval_runs --quiet   (cwd=D:\Projects\University\footballtactics\backend)
+
+run written to D:\Projects\University\footballtactics\backend\data\evidence_work\gsr_perception\test_bytetrack\eval_runs\2026-10-20_001

@@ -1,0 +1,91 @@
+{
+  "code_ref": null,
+  "command_line": [
+    "C:\\Python\\Python312\\python.exe",
+    "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\evidence\\__main__.py",
+    "run",
+    "xg_artifact",
+    "--set",
+    "retrain=true"
+  ],
+  "environment": {
+    "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+    "cpu_logical_cores": 16,
+    "git": {
+      "branch": null,
+      "commit": null,
+      "diff_sha256": null,
+      "dirty": null,
+      "dirty_files": [],
+      "untracked_files": []
+    },
+    "gpus": [
+      {
+        "default_power_limit": "60.00 W",
+        "driver": "610.47",
+        "max_sm_clock": "2100 MHz",
+        "memory": "4096 MiB",
+        "name": "NVIDIA GeForce RTX 3050 Laptop GPU"
+      }
+    ],
+    "packages": {
+      "PyYAML": "6.0.3",
+      "SoccerNet": null,
+      "boxmot": "16.0.9",
+      "kloppy": "3.19.1",
+      "numpy": "2.2.6",
+      "onnxruntime": null,
+      "opencv-python": "4.13.0.90",
+      "pandas": "2.3.3",
+      "pyarrow": "22.0.0",
+      "scipy": "1.16.3",
+      "supervision": "0.27.0",
+      "tensorrt": "10.14.1.48.post1",
+      "torch": "2.9.1+cu130",
+      "ultralytics": "8.4.7"
+    },
+    "packages_fingerprint": "3b7374426bbb5ef12627b8b22d46b6bd42c7d309def4f99d149c5c9ed337c98d",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "python_executable": "C:\\Python\\Python312\\python.exe",
+    "torch": {
+      "cuda": "13.0",
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "version": "2.9.1+cu130"
+    }
+  },
+  "error": null,
+  "finished_utc": "2026-12-02T00:00:16.864865+00:00",
+  "inputs": {
+    "xg_dataset.parquet": {
+      "bytes": 8071520,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\xg_dataset.parquet",
+      "sha256": "26c4aaaf361ebabc4ec86335a9833fbf59875531da9de6627565ecc0ee25b62c"
+    },
+    "xg_model.json": {
+      "bytes": 295650,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_retrain\\xg_model.json",
+      "sha256": "dd23e440b54f5ffbcc57aedefc768fbd6545d2b9f7004b1abc081c5826e9c687"
+    },
+    "xt_grid.json": {
+      "bytes": 4386,
+      "path": "D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_retrain\\xt_grid.json",
+      "sha256": "36a931ab1b4633cdf0d872de01a159365d570a2e19dacc987d7a24a7a1f3c8f0"
+    }
+  },
+  "notes": [
+    "command (15576s, rc=0): C:\\Python\\Python312\\python.exe -m training.value_models.fetch_statsbomb --out D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models --workers 16",
+    "command (0s, rc=0): C:\\Python\\Python312\\python.exe -m training.value_models.measure_missingness --out D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\mask_rates.json",
+    "command (6s, rc=0): C:\\Python\\Python312\\python.exe -m training.value_models.build_dataset --shots D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\shots.parquet --matches D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\matches.parquet --out D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\xg_dataset.parquet --mask-rates D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\mask_rates.json",
+    "command (6s, rc=0): C:\\Python\\Python312\\python.exe -m training.value_models.train_xg --dataset D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\xg_dataset.parquet --out D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_retrain\\xg_model.json --report D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_retrain\\xg_training_report.json",
+    "command (8s, rc=0): C:\\Python\\Python312\\python.exe -m training.value_models.train_xt --moves D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\moves.parquet --shots D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\value_models\\xg_dataset.parquet --xg-model D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_retrain\\xg_model.json --out D:\\University\\5th year\\Cleaned Graduation project\\Paper1_GitHub_Reproducibility\\backend\\data\\evidence_work\\xg_retrain\\xt_grid.json"
+  ],
+  "params": {
+    "retrain": true
+  },
+  "recipe": "xg_artifact",
+  "run_id": "2026-12-01T194016Z",
+  "started_utc": "2026-12-01T19:40:16.637402+00:00",
+  "status": "ok"
+}

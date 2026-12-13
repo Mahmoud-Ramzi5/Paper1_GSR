@@ -1,0 +1,132 @@
+{
+  "117092": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 1142,
+      "untracked_detections": 356
+    }
+  },
+  "117093": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2425,
+      "untracked_detections": 657
+    }
+  },
+  "118575": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2311,
+      "untracked_detections": 643
+    }
+  },
+  "118576": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2510,
+      "untracked_detections": 701
+    }
+  },
+  "118577": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 1202,
+      "untracked_detections": 257
+    }
+  },
+  "118578": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 0,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2502,
+      "untracked_detections": 665
+    }
+  },
+  "128057": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2387,
+      "untracked_detections": 663
+    }
+  },
+  "128058": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2495,
+      "untracked_detections": 666
+    }
+  },
+  "132831": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2022,
+      "untracked_detections": 628
+    }
+  },
+  "132877": {
+    "ground_truth": {
+      "boxes": 3300,
+      "frame_shift": 1,
+      "frames": 150,
+      "ids": 22
+    },
+    "prediction": {
+      "frames": 150,
+      "rows": 2541,
+      "untracked_detections": 713
+    }
+  }
+}

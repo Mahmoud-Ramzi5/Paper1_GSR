@@ -1,0 +1,11 @@
+{
+  "xgc.baseline_dist_angle.auc": 0.7405,
+  "xgc.baseline_dist_angle.log_loss": 0.28744,
+  "xgc.n_goals": 1417,
+  "xgc.n_shots": 14298,
+  "xgc.ours.auc": 0.7966,
+  "xgc.ours.log_loss": 0.26303,
+  "xgc.statsbomb.auc": 0.8049,
+  "xgc.statsbomb.log_loss": 0.26013,
+  "xgc.statsbomb_rows": 14298
+}

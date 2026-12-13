@@ -1,0 +1,41 @@
+{
+  "frame_sizes": [
+    "(None, None)"
+  ],
+  "precision_by_pred_size": {
+    "<16px": {
+      "pred": 729,
+      "tp": 16
+    },
+    "<32px": {
+      "pred": 11932,
+      "tp": 7080
+    },
+    "<8px": {
+      "pred": 11,
+      "tp": 0
+    },
+    ">=32px": {
+      "pred": 3861,
+      "tp": 1539
+    }
+  },
+  "recall_by_gt_size": {
+    "<16px": {
+      "detected": 775,
+      "gt": 5695
+    },
+    "<32px": {
+      "detected": 6991,
+      "gt": 23911
+    },
+    "<8px": {
+      "detected": 0,
+      "gt": 37
+    },
+    ">=32px": {
+      "detected": 869,
+      "gt": 4486
+    }
+  }
+}

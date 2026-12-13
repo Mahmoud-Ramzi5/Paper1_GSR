@@ -1,0 +1,79 @@
+⏳ Loading YOLO Models into GPU...
+🖥️  CPU     : AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD  (vendor: amd)
+🎮 GPU     : NVIDIA GeForce RTX 4080 Laptop GPU
+⚙️  Backend : tensorrt  (device=0, half=True)
+⚡ Loading cached TensorRT engine: small.engine
+⚙️ small: no cached engine — starting on PyTorch GPU now, compiling TensorRT @640 in the background.
+🎯 Tracking: optimized (custom pipeline)
+🎯 Attempting to open Demo Video: D:/Projects/University/footballtactics/backend/assets/demo_video.mp4
+✅ OpenCV successfully opened the file!
+📹 Source: 1920x1080 @ 25.00 fps (output: stats, display: info)
+✅ Ball interpolation: 30 frames (~1.2s latency, info mode)
+✅ Eventer initialized — match_id=match_1792441887 @ 25.00 fps
+🗂️  Recording match to D:\Projects\University\footballtactics\backend\matches\match_1792441887
+Ultralytics 8.4.116  Python-3.12.7 torch-2.13.0+cu130 CUDA:0 (NVIDIA GeForce RTX 4080 Laptop GPU, 12282MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/19/2026-23:31:28] [TRT] [I] Loaded engine size: 22 MiB
+[10/19/2026-23:31:28] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+YOLO26s summary (fused): 122 layers, 9,477,564 parameters, 0 gradients, 20.8 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\Projects\University\footballtactics\backend\models\pitch\small.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 300, 6) (19.5 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.22.0 opset 18...
+✅ Team colors locked (HSV H+S)
+⏱ PROFILE avg over 100 frames | wait 0.2ms | detect 16.1ms | pitch 5.2ms | track 5.6ms | map 0.0ms | teams 4.8ms | events 0.2ms | draw 0.0ms | total 33.2ms -> 30.1 FPS (excl. wait)
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  4.9s, saved as 'D:\Projects\University\footballtactics\backend\models\pitch\small.onnx' (36.7 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.16.1.11...
+[10/19/2026-23:31:34] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/19/2026-23:31:34] [TRT] [I] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 25385, GPU 1714 (MiB)
+[10/19/2026-23:31:34] [TRT] [I] ----------------------------------------------------------------
+[10/19/2026-23:31:34] [TRT] [I] Input filename:   D:\Projects\University\footballtactics\backend\models\pitch\small.onnx
+[10/19/2026-23:31:34] [TRT] [I] ONNX IR version:  0.0.8
+[10/19/2026-23:31:34] [TRT] [I] Opset version:    18
+[10/19/2026-23:31:34] [TRT] [I] Producer name:    pytorch
+[10/19/2026-23:31:34] [TRT] [I] Producer version: 2.13.0
+[10/19/2026-23:31:34] [TRT] [I] Domain:           
+[10/19/2026-23:31:34] [TRT] [I] Model version:    0
+[10/19/2026-23:31:34] [TRT] [I] Doc string:       
+[10/19/2026-23:31:34] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\Projects\University\footballtactics\backend\models\pitch\small.engine
+[10/19/2026-23:31:35] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +376, GPU +4, now: CPU 26046, GPU 1718 (MiB)
+[10/19/2026-23:31:39] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+ℹ️  Referee kit color too close to a team kit (separation 0.18 < 0.25) — player/referee color arbitration disabled.
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 29.1ms | pitch 5.6ms | track 21.9ms | map 2.9ms | teams 4.6ms | events 0.7ms | draw 0.1ms | total 65.5ms -> 15.3 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 14.7ms | pitch 1.3ms | track 7.8ms | map 0.2ms | teams 0.9ms | events 0.7ms | draw 0.0ms | total 26.0ms -> 38.5 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.2ms | pitch 1.0ms | track 7.9ms | map 0.1ms | teams 0.9ms | events 0.7ms | draw 0.0ms | total 21.2ms -> 47.1 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 10.3ms | pitch 1.3ms | track 7.9ms | map 0.1ms | teams 1.0ms | events 0.7ms | draw 0.1ms | total 21.6ms -> 46.2 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+📹 Video stream ended naturally
+✅ Video capture released
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 12.9ms | pitch 1.3ms | track 7.7ms | map 0.2ms | teams 1.0ms | events 0.7ms | draw 0.0ms | total 24.1ms -> 41.5 FPS (excl. wait)
+⏳ Draining buffered frames before shutdown...
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 12.7ms | pitch 1.2ms | track 8.0ms | map 0.1ms | teams 1.1ms | events 0.7ms | draw 0.1ms | total 24.3ms -> 41.2 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+📦 Eventer shut down cleanly — match_id=match_1792441887
+💾 Match match_1792441887 saved — 28 events, 2 stats snapshots -> D:\Projects\University\footballtactics\backend\matches\match_1792441887
+🧹 Starting engine cleanup...
+✅ CUDA cache cleared
+✅ Engine cleanup complete
+EVIDENCE_JSON {"video": "D:\\Projects\\University\\footballtactics\\backend\\assets\\demo_video.mp4", "output": "stats", "detection_model": "fast", "frames_measured": 652, "seconds_measured": 20.881330013275146, "throughput_fps": 31.224064730814366, "ms_per_frame": 32.02657977496188, "instant_fps_median": 42.2, "instant_fps_p10": 18.1, "instant_fps_p90": 59.4}

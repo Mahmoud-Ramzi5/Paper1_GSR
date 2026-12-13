@@ -1,0 +1,19 @@
+{
+  "gsr.athletes": 529105,
+  "gsr.dataset_version": "1.3",
+  "gsr.frames": 36750,
+  "gsr.frames_per_sequence_max": 750,
+  "gsr.frames_per_sequence_min": 750,
+  "gsr.images_on_disk": 36750,
+  "gsr.objects.ball": 34129,
+  "gsr.objects.goalkeeper": 19459,
+  "gsr.objects.player": 464689,
+  "gsr.objects.referee": 44957,
+  "gsr.objects_total": 563234,
+  "gsr.sequence_root": "D:\\Projects\\University\\footballtactics\\backend\\data\\evidence_work\\gsr\\SoccerNetGS\\test",
+  "gsr.sequences": 49,
+  "gsr.split": "test",
+  "gsr.with_jersey": 392725,
+  "gsr.with_pitch_xy": 553816,
+  "gsr.with_team": 484148
+}

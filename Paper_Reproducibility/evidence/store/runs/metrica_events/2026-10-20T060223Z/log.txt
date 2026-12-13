@@ -1,0 +1,251 @@
+[evidence] run metrica_events/2026-10-20T060223Z  params={'games': '1,2', 'sportec': False, 'metrica_ref': '', 'at': '224b40b'}
+[evidence] $ C:\Python3.12.7\python.exe -m events.eval.run_benchmark --data D:\Projects\University\footballtactics\backend\data\evidence_work\metrica-sample-data\data --games 1,2 --json D:\Projects\University\footballtactics\backend\data\evidence_work\metrica_events_at_224b40b\events_metrica.json --quiet   (cwd=D:\Projects\University\footballtactics\backend\data\evidence_work\worktrees\224b40b9ff35\backend)
+
+>> replaying Sample_Game_1 (1,745 annotated events)
+⚙️  [Direction] Locked period 1 from goalkeeper: team 1 attacks +x, team 2 attacks -x
+⚙️  [Direction] Locked period 2 from goalkeeper: team 2 attacks +x, team 1 attacks -x
+
+  interception oracle: broad 162 events, narrow 61 (provider norm 20-40)
+    precision  broad 0.326   narrow 0.193
+
+============================================================================================
+  Sample_Game_1   |   145,006 frames   |   103s wall
+============================================================================================
+  matching: same category + same player + |dt| <= 2.0s, greedy one-to-one
+  ground-truth events scored: 1,330   predicted: 1,275
+  emitted but unscoreable (no Metrica ground truth): carry=299
+
+  Open play events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  pass            1026   958  787  171  239   82.2   76.7   80.3    90/94    85/85  FAIL
+  cross             17    11    3    8   14   27.3   17.6   17.6    86/39    70/45  FAIL
+  shot              24    53   13   40   11   24.5   54.2   70.8    78/53    75/65  FAIL
+  interception     162   135   44   91  118   32.6   27.2   30.9        -        -      
+  save               7     5    3    2    4   60.0   42.9   42.9        -        -      
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Set piece events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  kickoff            6     5    5    0    1  100.0   83.3   83.3  100/100  100/100  FAIL
+  penalty            0     0    0    0    0      -      -      -  100/100  100/100  n/a 
+  corner            11     8    8    0    3  100.0   72.7   72.7    97/97    90/90  FAIL
+  throw_in          28    28   27    1    1   96.4   96.4   96.4    95/92    88/88  PASS
+  goal_kick         13    31   10   21    3   32.3   76.9   76.9    95/96    90/90  FAIL
+  free_kick         32    39   30    9    2   76.9   93.8   96.9    82/89    70/80  PASS
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Goals
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  goal               4     2    0    2    4    0.0    0.0    0.0    96/91    95/95  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  attribution ladder (where recall is lost)
+  ----------------------------------------------------------------------------------------
+  category          GT    rec*  rec_team     rec      F1    dup   dt_med   dt_p90
+  pass            1026    80.3      77.7    76.7    79.3     64   +0.20s    0.56s
+  cross             17    17.6      17.6    17.6    21.4      0   +0.16s    0.16s
+  shot              24    70.8      70.8    54.2    33.8      0   +0.04s    1.12s
+  interception     162    30.9      28.4    27.2    29.6      4   +0.00s    1.16s
+  save               7    42.9      42.9    42.9    50.0      0   -0.04s    0.12s
+  goal               4     0.0       0.0     0.0       -      0        -        -
+    rec* type+time   rec_team +team   rec +player   dt signed, + = fired late
+
+  Open play + goals — rows: annotated, cols: predicted
+                         pass        cross         shot interception         save         goal         none
+  pass                    725            3           21           30            0            0          227
+  cross                     6            0            9            1            0            0            1
+  shot                      2            0           10            3            0            0            8
+  interception             38            0            0           38            0            0           83
+  save                      1            0            0            1            3            0            2
+  goal                      0            0            1            1            0            0            2
+  none                    181            8           12           61            2            2            0
+
+  Set pieces — rows: annotated, cols: predicted
+                   kickoff    corner  throw_in goal_kick free_kick      none
+  kickoff                5         0         0         0         0         1
+  corner                 0         8         1         0         0         2
+  throw_in               0         0        25         0         0         3
+  goal_kick              0         0         0         8         0         0
+  free_kick              0         0         0         0        21        11
+  none                   0         0         0        16         3         0
+
+  error buckets
+  ----------------------------------------------------------------------------------------
+    correct                       930  (58.8%)  pass=787, interception=44, free_kick=30, throw_in=27, shot=13
+    no_candidate_generated        254  (16.1%)  pass=160, interception=79, shot=5, goal=2, corner=2
+    false_positive                183  (11.6%)  interception=79, pass=54, shot=23, goal_kick=14, cross=5
+    type_confusion                 85  ( 5.4%)  interception=33, pass=29, cross=13, goal_kick=3, shot=2
+    duplicate_prediction           68  ( 4.3%)  pass=64, interception=4
+    correct_type_wrong_team        43  ( 2.7%)  pass=38, interception=4, free_kick=1
+    correct_type_wrong_actor       18  ( 1.1%)  pass=12, shot=4, interception=2
+
+  interception linkage (can a failed pass explain these?)
+  ----------------------------------------------------------------------------------------
+      window    GT linked by our fail-pass   our ints linked   GT linked by GT pass
+        1.0s                     18.5% (30/162)        38.5%                24.7%
+        2.0s                     41.4% (67/162)        57.0%                63.0%
+        3.0s                     50.6% (82/162)        70.4%                80.2%
+        5.0s                     57.4% (93/162)        79.3%                95.1%
+    Column 1 is the recall ceiling for a pass-confirmed interception rule.
+    Column 3 is detector-independent: low there indicts the oracle, not us.
+
+  ball_in_play — ball absent when dead (Metrica-native — optimistic)
+  ----------------------------------------------------------------------------------------
+    frames scored          145,006
+    frame accuracy          94.2%   gate 95%   FAIL
+    recall  in-play         92.2%
+    recall  dead            97.4%
+    GT transitions         309  (matched 204)
+    median transition err   0.44s   gate 0.5s   PASS
+
+  attacking direction
+  ----------------------------------------------------------------------------------------
+     period  team   locked@   frames   pred   ok
+          1     1        25       24      1   OK
+          1     2        25       24     -1   OK
+          2     1     71293       24     -1   OK
+          2     2     71293       24      1   OK
+    all correct at lock: YES
+    all correct at end:  YES   (p1 t1->1, p1 t2->-1, p2 t1->-1, p2 t2->1)
+    mid-period flips:    0   gate 0   PASS
+
+  possession hygiene (Phase 1 exit criterion)
+  ----------------------------------------------------------------------------------------
+    gains                          1,241
+    losses                         1,241
+    same-player loss->gain <1s   16   (  1.3% of losses)   gate 0   FAIL
+    Non-zero means the paper's loss condition 2 (lookahead to f_c) is missing;
+    a carry is fragmenting into pass-to-self pairs. See plan §1 / Phase 1.
+
+
+>> replaying Sample_Game_2 (1,935 annotated events)
+⚙️  [Direction] Locked period 1 from goalkeeper: team 2 attacks +x, team 1 attacks -x
+⚙️  [Direction] Locked period 2 from goalkeeper: team 1 attacks +x, team 2 attacks -x
+
+  interception oracle: broad 145 events, narrow 43 (provider norm 20-40)
+    precision  broad 0.217   narrow 0.150
+
+============================================================================================
+  Sample_Game_2   |   141,156 frames   |   95s wall
+============================================================================================
+  matching: same category + same player + |dt| <= 2.0s, greedy one-to-one
+  ground-truth events scored: 1,454   predicted: 1,410
+  emitted but unscoreable (no Metrica ground truth): carry=314
+
+  Open play events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  pass            1170  1104  906  198  264   82.1   77.4   82.0    90/94    85/85  FAIL
+  cross             15    15    5   10   10   33.3   33.3   40.0    86/39    70/45  FAIL
+  shot              24    57    8   49   16   14.0   33.3   75.0    78/53    75/65  FAIL
+  interception     145   120   26   94  119   21.7   17.9   26.9        -        -      
+  save               6     5    3    2    3   60.0   50.0   50.0        -        -      
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Set piece events
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  kickoff            7     8    7    1    0   87.5  100.0  100.0  100/100  100/100  FAIL
+  penalty            1     1    1    0    0  100.0  100.0  100.0  100/100  100/100  PASS
+  corner             7     5    5    0    2  100.0   71.4   71.4    97/97    90/90  FAIL
+  throw_in          32    35   31    4    1   88.6   96.9   96.9    95/92    88/88  PASS
+  goal_kick         12    18   11    7    1   61.1   91.7   91.7    95/96    90/90  FAIL
+  free_kick         30    40   25   15    5   62.5   83.3   83.3    82/89    70/80  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  Goals
+  ----------------------------------------------------------------------------------------
+  category          GT  pred   TP   FP   FN   prec    rec   rec*    paper     gate    
+  goal               5     2    1    1    4   50.0   20.0   20.0    96/91    95/95  FAIL
+  ----------------------------------------------------------------------------------------
+  rec* = recall ignoring player identity. The gap rec* - rec is attribution error.
+
+  attribution ladder (where recall is lost)
+  ----------------------------------------------------------------------------------------
+  category          GT    rec*  rec_team     rec      F1    dup   dt_med   dt_p90
+  pass            1170    82.0      79.6    77.4    79.7    100   +0.20s    0.52s
+  cross             15    40.0      40.0    33.3    33.3      0   +0.10s    0.12s
+  shot              24    75.0      75.0    33.3    19.8      0   -0.20s    1.20s
+  interception     145    26.9      24.1    17.9    19.6      5   +0.00s    1.48s
+  save               6    50.0      50.0    50.0    54.5      0   +0.00s    0.08s
+  goal               5    20.0      20.0    20.0    28.6      0   +0.00s    0.00s
+    rec* type+time   rec_team +team   rec +player   dt signed, + = fired late
+
+  Open play + goals — rows: annotated, cols: predicted
+                         pass        cross         shot interception         save         goal         none
+  pass                    849            4           25           12            0            0          261
+  cross                     0            0           11            0            0            0            4
+  shot                      0            0            7            1            0            1           15
+  interception             30            0            0           26            0            0           87
+  save                      2            0            0            0            3            0            1
+  goal                      0            0            1            0            0            0            4
+  none                    221           11           13           81            2            1            0
+
+  Set pieces — rows: annotated, cols: predicted
+                   kickoff   penalty    corner  throw_in goal_kick free_kick      none
+  kickoff                7         0         0         0         0         0         0
+  penalty                0         1         0         0         0         0         0
+  corner                 0         0         5         1         0         0         1
+  throw_in               0         0         0        27         0         1         4
+  goal_kick              0         0         0         0        11         0         0
+  free_kick              0         0         0         0         0        21         8
+  none                   0         0         0         0         2        10         0
+
+  error buckets
+  ----------------------------------------------------------------------------------------
+    correct                      1029  (59.5%)  pass=906, throw_in=31, interception=26, free_kick=25, goal_kick=11
+    no_candidate_generated        265  (15.3%)  pass=170, interception=77, shot=5, goal=4, free_kick=4
+    false_positive                171  ( 9.9%)  interception=76, pass=42, shot=30, free_kick=11, cross=6
+    duplicate_prediction          105  ( 6.1%)  pass=100, interception=5
+    type_confusion                 70  ( 4.0%)  pass=29, interception=28, cross=6, save=2, free_kick=1
+    correct_type_wrong_actor       47  ( 2.7%)  pass=27, shot=10, interception=9, cross=1
+    correct_type_wrong_team        43  ( 2.5%)  pass=38, interception=5
+
+  interception linkage (can a failed pass explain these?)
+  ----------------------------------------------------------------------------------------
+      window    GT linked by our fail-pass   our ints linked   GT linked by GT pass
+        1.0s                     20.7% (30/145)        51.7%                26.2%
+        2.0s                     43.4% (63/145)        72.5%                66.2%
+        3.0s                     54.5% (79/145)        77.5%                87.6%
+        5.0s                     57.9% (84/145)        79.2%                97.2%
+    Column 1 is the recall ceiling for a pass-confirmed interception rule.
+    Column 3 is detector-independent: low there indicts the oracle, not us.
+
+  ball_in_play — ball absent when dead (Metrica-native — optimistic)
+  ----------------------------------------------------------------------------------------
+    frames scored          141,156
+    frame accuracy          97.3%   gate 95%   PASS
+    recall  in-play         97.7%
+    recall  dead            96.7%
+    GT transitions         336  (matched 218)
+    median transition err   0.44s   gate 0.5s   PASS
+
+  attacking direction
+  ----------------------------------------------------------------------------------------
+     period  team   locked@   frames   pred   ok
+          1     1        25       24     -1   OK
+          1     2        25       24      1   OK
+          2     1     67966       24      1   OK
+          2     2     67966       24     -1   OK
+    all correct at lock: YES
+    all correct at end:  YES   (p1 t1->-1, p1 t2->1, p2 t1->1, p2 t2->-1)
+    mid-period flips:    0   gate 0   PASS
+
+  possession hygiene (Phase 1 exit criterion)
+  ----------------------------------------------------------------------------------------
+    gains                          1,373
+    losses                         1,373
+    same-player loss->gain <1s   30   (  2.2% of losses)   gate 0   FAIL
+    Non-zero means the paper's loss condition 2 (lookahead to f_c) is missing;
+    a carry is fragmenting into pass-to-self pairs. See plan §1 / Phase 1.
+
+  wrote D:\Projects\University\footballtactics\backend\data\evidence_work\metrica_events_at_224b40b\events_metrica.json
+[evidence] note: this commit predates the evaluation suite (evaluation/adapters/metrica_replay.py); only the event benchmark was run

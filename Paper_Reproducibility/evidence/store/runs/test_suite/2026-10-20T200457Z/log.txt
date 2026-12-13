@@ -1,0 +1,45 @@
+[evidence] run test_suite/2026-10-20T200457Z  params={}
+[evidence] $ C:\Python3.12.7\python.exe -m pytest -q -p no:cacheprovider   (cwd=D:\Projects\University\footballtactics\backend)
+........................................................................ [  8%]
+........................................................................ [ 16%]
+........................................................................ [ 24%]
+........................................................................ [ 32%]
+........................................................................ [ 40%]
+..................................................sssssss............... [ 48%]
+........................................................................ [ 56%]
+.....................................F.....ss........................... [ 64%]
+........................................................................ [ 72%]
+........................................................................ [ 80%]
+........................................................................ [ 88%]
+........................................................................ [ 96%]
+............................                                             [100%]
+================================== FAILURES ===================================
+_____________________ test_no_foreign_cudnn_left_on_path ______________________
+
+    [source of the failing test withheld]
+E       AssertionError: foreign cuDNN still on PATH: ['C:\\Program Files\\NVIDIA\\CUDNN\\v9.20\\bin\\13.2\\x64']
+E       assert not ['C:\\Program Files\\NVIDIA\\CUDNN\\v9.20\\bin\\13.2\\x64']
+
+tests\test_model_config.py:311: AssertionError
+============================== warnings summary ===============================
+tests/test_api.py::test_health
+tests/test_api.py::test_health
+tests/test_api.py::test_health
+tests/test_api.py::test_health
+  DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+
+tests/test_detection.py: 2 warnings
+tests/test_pipeline.py: 8 warnings
+tests/test_trackers.py: 10 warnings
+  DeprecationWarning: Context managers for TensorRT types are deprecated. Memory will be freed automatically when the reference count reaches 0.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_model_config.py::test_no_foreign_cudnn_left_on_path - Asser...
+1 failed, 882 passed, 9 skipped, 24 warnings in 73.32s (0:01:13)
+[evidence] note: pytest summary: 1 failed, 882 passed, 9 skipped, 24 warnings in 73.32s (0:01:13)
+[evidence] note: some tests fail — the count is still recorded, but claims of a green suite are not

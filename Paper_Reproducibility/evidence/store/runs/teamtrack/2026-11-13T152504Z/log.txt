@@ -1,0 +1,998 @@
+[evidence] run teamtrack/2026-11-13T152504Z  params={'tier': 'accurate', 'imgsz': 4064, 'frames': None, 'trackeval_ref': ''}
+[evidence] $ C:\Python3.12.7\python.exe -m evidence.tactical_runner --clips d:\Projects\University\footballtactics\backend\data\evidence_work\teamtrack\soccer_side\test\videos --out d:\Projects\University\footballtactics\backend\data\evidence_work\teamtrack\soccer_side\runs\accurate_4064\predictions --tier accurate --imgsz 4064 --prefix tt_   (cwd=d:\Projects\University\footballtactics\backend)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+✅ Referee kit color locked (separation 0.43)
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+[1/10] tt_F_20220220_1_1680_1710: 750 frames, 0 with a homography, 74 s (1.2 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+homography failed
+[2/10] tt_F_20220220_1_1710_1740: 750 frames, 0 with a homography, 79 s (2.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+✅ Referee kit color locked (separation 0.52)
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 37 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 32 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 37 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 43 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 46 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 7 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 46 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 1 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 30 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 32 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 43 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 1 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 43 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 37 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 30 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 43 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 48 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+[3/10] tt_F_20220220_1_1740_1770: 750 frames, 0 with a homography, 74 s (3.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+✅ Referee kit color locked (separation 0.26)
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 29 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+[4/10] tt_F_20220220_1_1770_1800: 750 frames, 0 with a homography, 66 s (4.9 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 25 from Team 1 to Team 2
+✅ Referee kit color locked (separation 0.61)
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 25 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+[5/10] tt_F_20220220_1_1800_1830: 750 frames, 0 with a homography, 69 s (6.1 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 25 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 27 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 27 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+[6/10] tt_F_20220220_1_1830_1860: 750 frames, 0 with a homography, 71 s (7.3 min elapsed)
+✅ Team colors locked (HSV H+S)
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 7 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+homography failed
+✅ Referee kit color locked (separation 0.62)
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 9 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 41 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+[7/10] tt_F_20220220_1_1860_1890: 750 frames, 0 with a homography, 76 s (8.6 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 11 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 8 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 8 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 20 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 27 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 11 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 15 from Team 2 to Team 1
+homography failed
+homography failed
+[8/10] tt_F_20220220_1_1890_1920: 750 frames, 0 with a homography, 74 s (9.8 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+✅ Referee kit color locked (separation 0.46)
+homography failed
+🔄 JAILBREAK: Correcting Player 23 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 23 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 2 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 26 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 36 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+[9/10] tt_F_20220220_1_1920_1950: 750 frames, 0 with a homography, 79 s (11.1 min elapsed)
+✅ Team colors locked (HSV H+S)
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 9 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+ℹ️  Referee kit color too close to a team kit (separation 0.23 < 0.25) — player/referee color arbitration disabled.
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 19 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 29 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 24 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 24 from Team 1 to Team 2
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+homography failed
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+homography failed
+🔄 JAILBREAK: Correcting Player 22 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+homography failed
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+homography failed
+homography failed
+homography failed
+homography failed
+[10/10] tt_F_20220220_1_1950_1980: 750 frames, 0 with a homography, 74 s (12.4 min elapsed)
+processed 10 clips, 7500 frames in 736 s (10.2 fps)
+[evidence] $ C:\Python3.12.7\python.exe d:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_mot_challenge.py --GT_FOLDER d:\Projects\University\footballtactics\backend\data\evidence_work\teamtrack\soccer_side\runs\accurate_4064\gt_TTSOCSIDE --TRACKERS_FOLDER d:\Projects\University\footballtactics\backend\data\evidence_work\teamtrack\soccer_side\runs\accurate_4064\trackers_TTSOCSIDE --BENCHMARK TTSOCSIDE --SPLIT_TO_EVAL test --TRACKERS_TO_EVAL matchlens --METRICS HOTA CLEAR Identity --USE_PARALLEL False --PRINT_CONFIG False --PLOT_CURVES False   (cwd=d:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 10 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating matchlens
+
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1680_1710)  0.1766 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1139 sec
+    HOTA.eval_sequence()                                                   0.1606 sec
+    CLEAR.eval_sequence()                                                  0.0284 sec
+    Identity.eval_sequence()                                               0.0093 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(F_20220220_1_1680_1710, matchlens)                       0.4920 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1710_1740)  0.1536 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1192 sec
+    HOTA.eval_sequence()                                                   0.1633 sec
+    CLEAR.eval_sequence()                                                  0.0284 sec
+    Identity.eval_sequence()                                               0.0072 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(F_20220220_1_1710_1740, matchlens)                       0.4746 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1740_1770)  0.1631 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1180 sec
+    HOTA.eval_sequence()                                                   0.1485 sec
+    CLEAR.eval_sequence()                                                  0.0257 sec
+    Identity.eval_sequence()                                               0.0072 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(F_20220220_1_1740_1770, matchlens)                       0.4655 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1770_1800)  0.1462 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1153 sec
+    HOTA.eval_sequence()                                                   0.1541 sec
+    CLEAR.eval_sequence()                                                  0.0273 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+4 eval_sequence(F_20220220_1_1770_1800, matchlens)                       0.4540 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1800_1830)  0.1591 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1172 sec
+    HOTA.eval_sequence()                                                   0.1550 sec
+    CLEAR.eval_sequence()                                                  0.0301 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+5 eval_sequence(F_20220220_1_1800_1830, matchlens)                       0.4718 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1830_1860)  0.1700 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1218 sec
+    HOTA.eval_sequence()                                                   0.1837 sec
+    CLEAR.eval_sequence()                                                  0.0302 sec
+    Identity.eval_sequence()                                               0.0108 sec
+    Count.eval_sequence()                                                  0.0000 sec
+6 eval_sequence(F_20220220_1_1830_1860, matchlens)                       0.5211 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1860_1890)  0.1779 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1156 sec
+    HOTA.eval_sequence()                                                   0.1534 sec
+    CLEAR.eval_sequence()                                                  0.0285 sec
+    Identity.eval_sequence()                                               0.0070 sec
+    Count.eval_sequence()                                                  0.0000 sec
+7 eval_sequence(F_20220220_1_1860_1890, matchlens)                       0.4859 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1890_1920)  0.1601 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1205 sec
+    HOTA.eval_sequence()                                                   0.1603 sec
+    CLEAR.eval_sequence()                                                  0.0282 sec
+    Identity.eval_sequence()                                               0.0084 sec
+    Count.eval_sequence()                                                  0.0000 sec
+8 eval_sequence(F_20220220_1_1890_1920, matchlens)                       0.4812 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1920_1950)  0.1663 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1268 sec
+    HOTA.eval_sequence()                                                   0.1690 sec
+    CLEAR.eval_sequence()                                                  0.0318 sec
+    Identity.eval_sequence()                                               0.0093 sec
+    Count.eval_sequence()                                                  0.0000 sec
+9 eval_sequence(F_20220220_1_1920_1950, matchlens)                       0.5065 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1950_1980)  0.1560 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1206 sec
+    HOTA.eval_sequence()                                                   0.1593 sec
+    CLEAR.eval_sequence()                                                  0.0287 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+10 eval_sequence(F_20220220_1_1950_1980, matchlens)                       0.4746 sec
+
+All sequences for matchlens finished in 4.83 seconds
+
+HOTA: matchlens-pedestrian         HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+F_20220220_1_1680_1710             41.012    51.809    32.624    57.649    62.118    38.539    45.959    72.602    43.354    65.895    64.148    42.27     
+F_20220220_1_1710_1740             34.078    45.388    25.722    51.278    57.643    31.078    37.339    70.847    36.299    56.368    61.607    34.726    
+F_20220220_1_1740_1770             27.888    43.697    17.846    49.056    55.973    22.746    26.689    69.447    29.574    48.913    58.981    28.849    
+F_20220220_1_1770_1800             34.791    46.4      26.122    51.279    56.637    31.935    36.549    68.962    36.58     61.786    58.779    36.317    
+F_20220220_1_1800_1830             38.465    42.421    34.958    48.132    50.078    40.319    44.67     66.319    40.996    76.816    52.787    40.549    
+F_20220220_1_1830_1860             50.573    57.771    44.295    65.725    66.724    50.338    56.986    76.619    53.919    73.908    70.706    52.257    
+F_20220220_1_1860_1890             31.432    39.096    25.407    43.991    47.534    30.481    34.782    65.071    33.385    66.355    49.982    33.165    
+F_20220220_1_1890_1920             38.95     41.637    36.565    47.719    52.691    42.12     46.518    68.3      41.747    70.982    56.98     40.446    
+F_20220220_1_1920_1950             33.947    48.801    23.637    54.907    60.641    29.485    35.847    72.284    35.993    55.223    63.691    35.172    
+F_20220220_1_1950_1980             27.799    44.378    17.438    49.461    56.792    22.968    26.911    69.564    29.34     48.947    59.162    28.958    
+COMBINED                           36.886    45.729    30.194    51.92     56.724    36.244    41.824    70.263    39.496    63.265    59.707    37.773    
+
+CLEAR: matchlens-pedestrian        MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+F_20220220_1_1680_1710             65.267    66.692    65.933    79.37     85.522    50        50        0         38.83     13096     3404      2217      110       11        11        0         449       
+F_20220220_1_1710_1740             57.236    64.131    58.291    73.624    82.763    36.364    63.636    0         30.828    12148     4352      2530      174       8         14        0         640       
+F_20220220_1_1740_1770             43.321    62.893    44.794    66.218    75.555    13.636    86.364    0         18.749    10926     5574      3535      243       3         19        0         1034      
+F_20220220_1_1770_1800             51.345    61.933    52.018    71.279    78.727    22.727    77.273    0         24.212    11761     4739      3178      111       5         17        0         910       
+F_20220220_1_1800_1830             12.006    59.699    12.576    54.345    56.542    0         100       0         -9.8955   8967      7533      6892      94        0         22        0         1279      
+F_20220220_1_1830_1860             76.224    72.046    76.891    87.697    89.03     86.364    13.636    0         51.709    14470     2030      1783      110       19        3         0         286       
+F_20220220_1_1860_1890             -10.364   58.573    -9.7455   41.4      44.735    0         100       0         -27.514   6831      9669      8439      102       0         22        0         1259      
+F_20220220_1_1890_1920             33.812    61.497    34.152    62.358    68.855    22.727    68.182    9.0909    9.8025    10289     6211      4654      56        5         15        2         630       
+F_20220220_1_1920_1950             62.018    66.299    63.115    76.83     84.853    54.545    45.455    0         36.126    12677     3823      2263      181       12        10        0         720       
+F_20220220_1_1950_1980             46.594    63.01     47.782    67.436    77.432    13.636    86.364    0         21.649    11127     5373      3243      196       3         19        0         1036      
+COMBINED                           43.746    64.299    44.581    68.056    74.353    30        69.091    0.90909   19.45     112292    52708     38734     1377      66        152       2         8243      
+
+Identity: matchlens-pedestrian     IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+F_20220220_1_1680_1710             56.298    54.273    58.48     8955      7545      6358      
+F_20220220_1_1710_1740             49.811    47.061    52.902    7765      8735      6913      
+F_20220220_1_1740_1770             35.6      33.4      38.109    5511      10989     8950      
+F_20220220_1_1770_1800             48.748    46.442    51.295    7663      8837      7276      
+F_20220220_1_1800_1830             48.58     47.636    49.562    7860      8640      7999      
+F_20220220_1_1830_1860             72.073    71.533    72.62     11803     4697      4450      
+F_20220220_1_1860_1890             30.016    28.897    31.225    4768      11732     10502     
+F_20220220_1_1890_1920             53.824    51.285    56.629    8462      8038      6481      
+F_20220220_1_1920_1950             47.22     44.988    49.685    7423      9077      7517      
+F_20220220_1_1950_1980             36.832    34.455    39.562    5685      10815     8685      
+COMBINED                           48.031    45.997    50.253    75895     89105     75131     
+
+Count: matchlens-pedestrian        Dets      GT_Dets   IDs       GT_IDs    
+F_20220220_1_1680_1710             15313     16500     27        22        
+F_20220220_1_1710_1740             14678     16500     28        22        
+F_20220220_1_1740_1770             14461     16500     25        22        
+F_20220220_1_1770_1800             14939     16500     25        22        
+F_20220220_1_1800_1830             15859     16500     26        22        
+F_20220220_1_1830_1860             16253     16500     30        22        
+F_20220220_1_1860_1890             15270     16500     26        22        
+F_20220220_1_1890_1920             14943     16500     26        22        
+F_20220220_1_1920_1950             14940     16500     28        22        
+F_20220220_1_1950_1980             14370     16500     25        22        
+COMBINED                           151026    165000    266       220       
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     1.6288 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            1.1889 sec
+HOTA.eval_sequence                                                     1.6072 sec
+CLEAR.eval_sequence                                                    0.2874 sec
+Identity.eval_sequence                                                 0.0809 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          4.8270 sec
+Evaluator.evaluate                                                     4.8359 sec
+[evidence] $ C:\Python3.12.7\python.exe d:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval\scripts\run_mot_challenge.py --GT_FOLDER d:\Projects\University\footballtactics\backend\data\evidence_work\teamtrack\soccer_side\runs\accurate_4064\gt_TTSOCSIDEBALL --TRACKERS_FOLDER d:\Projects\University\footballtactics\backend\data\evidence_work\teamtrack\soccer_side\runs\accurate_4064\trackers_TTSOCSIDEBALL --BENCHMARK TTSOCSIDEBALL --SPLIT_TO_EVAL test --TRACKERS_TO_EVAL matchlens --METRICS HOTA CLEAR Identity --USE_PARALLEL False --PRINT_CONFIG False --PLOT_CURVES False   (cwd=d:\Projects\University\footballtactics\backend\data\evidence_work\tools\sn-trackeval)
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 10 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating matchlens
+
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1680_1710)  0.1643 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1119 sec
+    HOTA.eval_sequence()                                                   0.1604 sec
+    CLEAR.eval_sequence()                                                  0.0256 sec
+    Identity.eval_sequence()                                               0.0070 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(F_20220220_1_1680_1710, matchlens)                       0.4721 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1710_1740)  0.1569 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1127 sec
+    HOTA.eval_sequence()                                                   0.1566 sec
+    CLEAR.eval_sequence()                                                  0.0270 sec
+    Identity.eval_sequence()                                               0.0070 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(F_20220220_1_1710_1740, matchlens)                       0.4631 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1740_1770)  0.1632 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1146 sec
+    HOTA.eval_sequence()                                                   0.1630 sec
+    CLEAR.eval_sequence()                                                  0.0260 sec
+    Identity.eval_sequence()                                               0.0069 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(F_20220220_1_1740_1770, matchlens)                       0.4778 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1770_1800)  0.1834 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1136 sec
+    HOTA.eval_sequence()                                                   0.1575 sec
+    CLEAR.eval_sequence()                                                  0.0263 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+4 eval_sequence(F_20220220_1_1770_1800, matchlens)                       0.4912 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1800_1830)  0.1546 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1172 sec
+    HOTA.eval_sequence()                                                   0.1526 sec
+    CLEAR.eval_sequence()                                                  0.0258 sec
+    Identity.eval_sequence()                                               0.0068 sec
+    Count.eval_sequence()                                                  0.0000 sec
+5 eval_sequence(F_20220220_1_1800_1830, matchlens)                       0.4604 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1830_1860)  0.1698 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1106 sec
+    HOTA.eval_sequence()                                                   0.1694 sec
+    CLEAR.eval_sequence()                                                  0.0264 sec
+    Identity.eval_sequence()                                               0.0071 sec
+    Count.eval_sequence()                                                  0.0000 sec
+6 eval_sequence(F_20220220_1_1830_1860, matchlens)                       0.4869 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1860_1890)  0.1515 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1064 sec
+    HOTA.eval_sequence()                                                   0.1519 sec
+    CLEAR.eval_sequence()                                                  0.0281 sec
+    Identity.eval_sequence()                                               0.0070 sec
+    Count.eval_sequence()                                                  0.0000 sec
+7 eval_sequence(F_20220220_1_1860_1890, matchlens)                       0.4479 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1890_1920)  0.1474 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1114 sec
+    HOTA.eval_sequence()                                                   0.1584 sec
+    CLEAR.eval_sequence()                                                  0.0268 sec
+    Identity.eval_sequence()                                               0.0069 sec
+    Count.eval_sequence()                                                  0.0000 sec
+8 eval_sequence(F_20220220_1_1890_1920, matchlens)                       0.4538 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1920_1950)  0.1597 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1113 sec
+    HOTA.eval_sequence()                                                   0.1588 sec
+    CLEAR.eval_sequence()                                                  0.0295 sec
+    Identity.eval_sequence()                                               0.0073 sec
+    Count.eval_sequence()                                                  0.0000 sec
+9 eval_sequence(F_20220220_1_1920_1950, matchlens)                       0.4701 sec
+    MotChallenge2DBox.get_raw_seq_data(matchlens, F_20220220_1_1950_1980)  0.1493 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1053 sec
+    HOTA.eval_sequence()                                                   0.1545 sec
+    CLEAR.eval_sequence()                                                  0.0254 sec
+    Identity.eval_sequence()                                               0.0066 sec
+    Count.eval_sequence()                                                  0.0000 sec
+10 eval_sequence(F_20220220_1_1950_1980, matchlens)                       0.4439 sec
+
+All sequences for matchlens finished in 4.67 seconds
+
+HOTA: matchlens-pedestrian         HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+F_20220220_1_1680_1710             40.483    50.609    32.546    56.479    61.585    38.438    46.063    72.444    42.861    65.551    63.712    41.764    
+F_20220220_1_1710_1740             33.472    44.107    25.533    49.963    57.221    30.852    37.325    70.799    35.699    55.497    61.381    34.065    
+F_20220220_1_1740_1770             27.907    43.054    18.142    48.425    55.819    23.06     27.383    69.496    29.625    49.029    58.941    28.898    
+F_20220220_1_1770_1800             34.692    45.594    26.434    50.608    56.011    32.229    36.904    68.745    36.556    62.581    58.179    36.409    
+F_20220220_1_1800_1830             37.682    41.065    34.672    46.979    49.246    40.068    44.474    66.175    40.341    75.695    52.332    39.613    
+F_20220220_1_1830_1860             49.313    55.189    44.099    63.613    65.262    50.158    56.863    76.311    52.933    73.254    69.38     50.823    
+F_20220220_1_1860_1890             31.036    38.247    25.313    43.154    47.288    30.356    34.928    65.095    33.008    65.699    49.865    32.761    
+F_20220220_1_1890_1920             38.232    40.526    36.184    46.885    52.08     41.794    46.309    68.403    41.165    69.573    57.027    39.676    
+F_20220220_1_1920_1950             33.208    46.995    23.492    53.323    59.628    29.328    35.749    72.111    35.365    54.443    63.095    34.35     
+F_20220220_1_1950_1980             27.329    43.03     17.384    48.033    56.338    22.869    27.049    69.442    28.871    48.343    58.814    28.433    
+COMBINED                           36.304    44.471    30.075    50.746    56.075    36.113    41.844    70.147    38.97     62.693    59.289    37.17     
+
+CLEAR: matchlens-pedestrian        MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+F_20220220_1_1680_1710             62.261    66.604    62.91     77.31     84.298    47.826    52.174    0         36.443    13336     3914      2484      112       11        12        0         485       
+F_20220220_1_1710_1740             54.539    64.147    55.559    71.438    81.815    34.783    65.217    0         28.927    12323     4927      2739      176       8         15        0         665       
+F_20220220_1_1740_1770             42.122    62.991    43.554    65.154    75.102    13.043    86.957    0         18.009    11239     6011      3726      247       3         20        0         1073      
+F_20220220_1_1770_1800             47.461    61.892    48.104    69.229    76.62     21.739    78.261    0         21.079    11942     5308      3644      111       5         18        0         973       
+F_20220220_1_1800_1830             8.5797    59.686    9.1246    52.261    54.782    0         95.652    4.3478    -12.489   9015      8235      7441      94        0         22        1         1300      
+F_20220220_1_1830_1860             70.099    72.013    70.736    84.104    86.285    82.609    13.043    4.3478    46.56     14508     2742      2306      110       19        3         1         296       
+F_20220220_1_1860_1890             -11.049   58.703    -10.458   40.4      44.27     0         95.652    4.3478    -27.733   6969      10281     8773      102       0         22        1         1285      
+F_20220220_1_1890_1920             32.145    61.658    32.47     61.246    68.034    21.739    69.565    8.6957    8.6619    10565     6685      4964      56        5         16        2         652       
+F_20220220_1_1920_1950             57.519    66.26     58.597    74.012    82.763    52.174    43.478    4.3478    32.547    12767     4483      2659      186       12        10        1         766       
+F_20220220_1_1950_1980             43.629    62.966    44.771    65.014    76.256    13.043    82.609    4.3478    19.552    11215     6035      3492      197       3         19        1         1073      
+COMBINED                           40.73     64.29     41.537    66.017    72.949    28.696    68.261    3.0435    17.156    113879    58621     42228     1391      66        157       7         8568      
+
+Identity: matchlens-pedestrian     IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+F_20220220_1_1680_1710             55.603    53.299    58.116    9194      8056      6626      
+F_20220220_1_1710_1740             49.127    46.012    52.696    7937      9313      7125      
+F_20220220_1_1740_1770             36.083    33.693    38.837    5812      11438     9153      
+F_20220220_1_1770_1800             47.777    45.472    50.327    7844      9406      7742      
+F_20220220_1_1800_1830             46.923    45.843    48.055    7908      9342      8548      
+F_20220220_1_1830_1860             69.522    68.643    70.423    11841     5409      4973      
+F_20220220_1_1860_1890             29.741    28.441    31.165    4906      12344     10836     
+F_20220220_1_1890_1920             53.315    50.655    56.269    8738      8512      6791      
+F_20220220_1_1920_1950             45.942    43.513    48.658    7506      9744      7920      
+F_20220220_1_1950_1980             36.086    33.426    39.206    5766      11484     8941      
+COMBINED                           47.14     44.9      49.615    77452     95048     78655     
+
+Count: matchlens-pedestrian        Dets      GT_Dets   IDs       GT_IDs    
+F_20220220_1_1680_1710             15820     17250     28        23        
+F_20220220_1_1710_1740             15062     17250     29        23        
+F_20220220_1_1740_1770             14965     17250     26        23        
+F_20220220_1_1770_1800             15586     17250     26        23        
+F_20220220_1_1800_1830             16456     17250     27        23        
+F_20220220_1_1830_1860             16814     17250     31        23        
+F_20220220_1_1860_1890             15742     17250     27        23        
+F_20220220_1_1890_1920             15529     17250     27        23        
+F_20220220_1_1920_1950             15426     17250     29        23        
+F_20220220_1_1950_1980             14707     17250     26        23        
+COMBINED                           156107    172500    276       230       
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     1.6000 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            1.1151 sec
+HOTA.eval_sequence                                                     1.5831 sec
+CLEAR.eval_sequence                                                    0.2669 sec
+Identity.eval_sequence                                                 0.0696 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          4.6671 sec
+Evaluator.evaluate                                                     4.6766 sec

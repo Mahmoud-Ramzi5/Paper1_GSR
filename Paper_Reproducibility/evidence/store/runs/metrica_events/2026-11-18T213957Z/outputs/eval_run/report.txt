@@ -1,0 +1,1071 @@
+
+============================================================================================
+  MATCHLENS EVALUATION   2026-11-19_001
+============================================================================================
+  commit ea5b40f7dc34f28e6e9a3ea14125e35b0da5b159  branch clean_merge
+  ** WORKING TREE DIRTY — this run is not reproducible **
+  started 2026-11-19T00:58:25
+
+  ==========================================================================================
+  clip: metrica_Sample_Game_1
+  ==========================================================================================
+
+  CALIBRATION
+  ------------------------------------------------------------------------------------------
+    high_bin_observations=1,170   observations=1,267
+
+    ece                      21.7%  (lower is better)
+    free_kick.ece            14.2%  (lower is better)
+    goal_kick.ece            48.3%  (lower is better)
+    interception.ece         61.7%  (lower is better)
+    max_gap                  60.0%  (lower is better)
+    overconfidence_high_bins  0.22  (lower is better)
+    pass.ece                 15.8%  (lower is better)
+    shot.ece                 50.2%  (lower is better)
+    throw_in.ece              4.8%  (lower is better)
+
+  DETECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+
+  EVENTS
+  ------------------------------------------------------------------------------------------
+    gt_events=1,330   pred_events=1,267   shot.outcomes_compared=13
+
+    corner.duplicate_rate             0.0%  (lower is better)
+    corner.f1                        95.2%
+    corner.precision                100.0%
+    corner.recall                    90.9%
+    corner.recall_team                0.91
+    corner.recall_type_only           0.91
+    corner.timing_median_s            0.12  (lower is better)
+    corner.timing_p90_s               0.20  (lower is better)
+    cross.duplicate_rate              0.0%  (lower is better)
+    cross.f1                         21.4%
+    cross.precision                  27.3%
+    cross.recall                     17.6%
+    cross.recall_team                 0.18
+    cross.recall_type_only            0.18
+    cross.timing_median_s             0.16  (lower is better)
+    cross.timing_p90_s                0.16  (lower is better)
+    free_kick.duplicate_rate          0.0%  (lower is better)
+    free_kick.f1                     91.4%
+    free_kick.precision              84.2%
+    free_kick.recall                100.0%
+    free_kick.recall_team             1.00
+    free_kick.recall_type_only        1.00
+    free_kick.timing_median_s         0.04  (lower is better)
+    free_kick.timing_p90_s            0.28  (lower is better)
+    goal.duplicate_rate               0.0%  (lower is better)
+    goal.f1                          40.0%
+    goal.precision                  100.0%
+    goal.recall                      25.0%
+    goal.recall_team                  0.25
+    goal.recall_type_only             0.25
+    goal.timing_median_s             -0.04  (lower is better)
+    goal.timing_p90_s                 0.04  (lower is better)
+    goal_kick.duplicate_rate          0.0%  (lower is better)
+    goal_kick.f1                     66.7%
+    goal_kick.precision              50.0%
+    goal_kick.recall                100.0%
+    goal_kick.recall_team             1.00
+    goal_kick.recall_type_only        1.00
+    goal_kick.timing_median_s         0.04  (lower is better)
+    goal_kick.timing_p90_s            0.08  (lower is better)
+    interception.duplicate_rate       3.0%  (lower is better)
+    interception.f1                  29.0%
+    interception.precision           31.9%
+    interception.recall              26.5%
+    interception.recall_team          0.28
+    interception.recall_type_only     0.31
+    interception.timing_median_s     -0.04  (lower is better)
+    interception.timing_p90_s         1.24  (lower is better)
+    kickoff.duplicate_rate            0.0%  (lower is better)
+    kickoff.f1                       90.9%
+    kickoff.precision               100.0%
+    kickoff.recall                   83.3%
+    kickoff.recall_team               0.83
+    kickoff.recall_type_only          0.83
+    kickoff.timing_median_s           0.24  (lower is better)
+    kickoff.timing_p90_s              0.32  (lower is better)
+    macro_f1                         64.1%
+    pass.duplicate_rate               5.8%  (lower is better)
+    pass.f1                          78.9%
+    pass.precision                   80.9%
+    pass.recall                      77.0%
+    pass.recall_team                  0.78
+    pass.recall_type_only             0.81
+    pass.timing_median_s              0.20  (lower is better)
+    pass.timing_p90_s                 0.60  (lower is better)
+    save.duplicate_rate               0.0%  (lower is better)
+    save.f1                          54.5%
+    save.precision                   75.0%
+    save.recall                      42.9%
+    save.recall_team                  0.43
+    save.recall_type_only             0.43
+    save.timing_median_s             -0.04  (lower is better)
+    save.timing_p90_s                 0.12  (lower is better)
+    shot.duplicate_rate               0.0%  (lower is better)
+    shot.f1                          45.6%
+    shot.outcome_accuracy_when_known     -
+    shot.outcome_coverage             0.00
+    shot.outcome_macro_f1             0.00
+    shot.precision                   39.4%
+    shot.recall                      54.2%
+    shot.recall_team                  0.62
+    shot.recall_type_only             0.62
+    shot.timing_median_s              0.00  (lower is better)
+    shot.timing_p90_s                 0.68  (lower is better)
+    shot.trigger.strike.precision    39.4%
+    shot.trigger.strike.recall_share  1.00
+    throw_in.duplicate_rate           0.0%  (lower is better)
+    throw_in.f1                      90.9%
+    throw_in.precision               92.6%
+    throw_in.recall                  89.3%
+    throw_in.recall_team              0.89
+    throw_in.recall_type_only         0.93
+    throw_in.timing_median_s          0.08  (lower is better)
+    throw_in.timing_p90_s             0.16  (lower is better)
+    tolerance_s                       2.00  (lower is better)
+
+    failures (596): no_candidate_generated=293, false_positive=169, type_confusion=73, duplicate_prediction=61
+
+  confusion — rows: annotated, cols: predicted
+                 interception         pass     throw_in         shot    free_kick       corner        cross    goal_kick         save         goal      kickoff         none
+  interception             37           41            0            0            2            0            0            1            0            0            0           81
+  pass                     29          727            3           14           11            0            6            8            0            0            0          228
+  throw_in                  0            1           23            0            0            0            0            0            0            0            0            4
+  shot                      2            5            0            9            0            0            0            0            0            1            0            7
+  free_kick                 0            0            0            0           23            0            0            0            0            0            0            9
+  corner                    0            0            0            0            0           10            0            0            0            0            0            1
+  cross                     2           10            0            2            0            0            1            0            0            0            0            2
+  goal_kick                 0            0            0            0            0            0            0           13            0            0            0            0
+  save                      1            1            0            0            0            0            0            0            3            0            0            2
+  goal                      0            0            0            2            0            0            0            0            0            0            0            2
+  kickoff                   0            0            0            0            0            0            0            0            0            0            5            1
+  none                     64          192            1            6            2            0            4            4            1            0            0            0
+
+  shot outcome — rows: annotated, cols: predicted
+                 off_target      saved       post       goal       none
+  off_target              0          0          0          0          6
+  saved                   0          0          0          0          5
+  post                    0          0          0          0          1
+  goal                    0          0          0          0          1
+  none                    0          0          0          0          0
+
+  IDENTITY
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+
+  POSSESSION
+  ------------------------------------------------------------------------------------------
+    frames_scored=145,006   gt_transitions=401   matched_transitions=322
+
+    accuracy_when_known         0.85
+    coverage                   88.6%
+    frame_accuracy              0.75
+    macro_f1                   61.1%
+    share_error_pp              3.56  (lower is better)
+    share_error_signed_pp      -3.56
+    team1_share_pred            0.51
+    team1_share_truth           0.54
+    transition_match_rate      80.3%
+    transition_timing_median_s  0.14  (lower is better)
+    transition_timing_p95_s     2.32  (lower is better)
+    unknown_rate               11.4%  (lower is better)
+
+    failures (30): possession_wrong=30
+
+  confusion — rows: annotated, cols: predicted
+                    team_2   unknown contested    team_1      dead      none
+  team_2             26564      5653         0      1811      1032         0
+  unknown                0         0         0         0         0         0
+  contested           3528      3843         0      3833        37         0
+  team_1              2019      6449         0     27589      5893         0
+  dead                 407       562         0       493     55293         0
+  none                   0         0         0         0         0         0
+
+  PROJECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+
+  STATS
+  ------------------------------------------------------------------------------------------
+    statistics_compared=13
+
+    corners.absolute_error         1.00  (lower is better)
+    corners.relative_error         0.09  (lower is better)
+    corners.signed_error          -1.00
+    cross.absolute_error           6.00  (lower is better)
+    cross.relative_error           0.35  (lower is better)
+    cross.signed_error            -6.00
+    free_kicks.absolute_error      6.00  (lower is better)
+    free_kicks.relative_error      0.19  (lower is better)
+    free_kicks.signed_error        6.00
+    goal_kicks.absolute_error     13.00  (lower is better)
+    goal_kicks.relative_error      1.00  (lower is better)
+    goal_kicks.signed_error       13.00
+    goals.absolute_error           3.00  (lower is better)
+    goals.relative_error           0.75  (lower is better)
+    goals.signed_error            -3.00
+    interceptions.absolute_error  27.00  (lower is better)
+    interceptions.relative_error   0.17  (lower is better)
+    interceptions.signed_error   -27.00
+    kickoffs.absolute_error        1.00  (lower is better)
+    kickoffs.relative_error        0.17  (lower is better)
+    kickoffs.signed_error         -1.00
+    mean_absolute_relative_error   0.33  (lower is better)
+    pass.absolute_error           49.00  (lower is better)
+    pass.relative_error            0.05  (lower is better)
+    pass.signed_error            -49.00
+    penaltys.absolute_error        0.00  (lower is better)
+    penaltys.signed_error          0.00
+    possession_pct.absolute_error  3.56  (lower is better)
+    possession_pct.signed_error   -3.56
+    saves.absolute_error           3.00  (lower is better)
+    saves.relative_error           0.43  (lower is better)
+    saves.signed_error            -3.00
+    shots.absolute_error           9.00  (lower is better)
+    shots.relative_error           0.38  (lower is better)
+    shots.signed_error             9.00
+    throw_ins.absolute_error       1.00  (lower is better)
+    throw_ins.relative_error       0.04  (lower is better)
+    throw_ins.signed_error        -1.00
+
+    failures (10): stat_error=10
+
+  TEAM
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+
+  TRACKING
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; tracking needs frames.jsonl with track_id set on each box
+
+  VALUE
+  ------------------------------------------------------------------------------------------
+    moves=1,290   moves_scored=1,289   shots=33   shots_scored=33
+
+    features.max_drift_iqr      1.60  (lower is better)
+    features.mean_missing_rate  5.9%  (lower is better)
+    xa.key_pass_rate           12.1%
+    xg.coverage               100.0%
+    xg.max                      0.82
+    xg.mean_per_shot            0.07
+    xg.total                    2.30
+    xt.coverage                99.9%
+    xt.mean_per_move          0.00076
+    xt.total_positive           1.57
+
+    failures (1): feature_drift=1
+
+  ==========================================================================================
+  clip: metrica_Sample_Game_2
+  ==========================================================================================
+
+  CALIBRATION
+  ------------------------------------------------------------------------------------------
+    high_bin_observations=1,313   observations=1,409
+
+    ece                      19.1%  (lower is better)
+    free_kick.ece             5.1%  (lower is better)
+    goal_kick.ece            38.3%  (lower is better)
+    interception.ece         64.5%  (lower is better)
+    max_gap                  60.0%  (lower is better)
+    overconfidence_high_bins  0.20  (lower is better)
+    pass.ece                 14.5%  (lower is better)
+    shot.ece                 28.1%  (lower is better)
+    throw_in.ece              1.5%  (lower is better)
+
+  DETECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+
+  EVENTS
+  ------------------------------------------------------------------------------------------
+    gt_events=1,454   pred_events=1,409   shot.outcomes_compared=16
+
+    corner.duplicate_rate             0.0%  (lower is better)
+    corner.f1                       100.0%
+    corner.precision                100.0%
+    corner.recall                   100.0%
+    corner.recall_team                1.00
+    corner.recall_type_only           1.00
+    corner.timing_median_s            0.12  (lower is better)
+    corner.timing_p90_s               0.16  (lower is better)
+    cross.duplicate_rate              0.0%  (lower is better)
+    cross.f1                         27.6%
+    cross.precision                  28.6%
+    cross.recall                     26.7%
+    cross.recall_team                 0.33
+    cross.recall_type_only            0.33
+    cross.timing_median_s             0.12  (lower is better)
+    cross.timing_p90_s                1.36  (lower is better)
+    free_kick.duplicate_rate          0.0%  (lower is better)
+    free_kick.f1                     78.3%
+    free_kick.precision              69.2%
+    free_kick.recall                 90.0%
+    free_kick.recall_team             0.90
+    free_kick.recall_type_only        0.93
+    free_kick.timing_median_s         0.04  (lower is better)
+    free_kick.timing_p90_s            0.16  (lower is better)
+    goal.duplicate_rate               0.0%  (lower is better)
+    goal.f1                          57.1%
+    goal.precision                  100.0%
+    goal.recall                      40.0%
+    goal.recall_team                  0.40
+    goal.recall_type_only             0.40
+    goal.timing_median_s              0.00  (lower is better)
+    goal.timing_p90_s                 0.00  (lower is better)
+    goal_kick.duplicate_rate          0.0%  (lower is better)
+    goal_kick.f1                     75.0%
+    goal_kick.precision              60.0%
+    goal_kick.recall                100.0%
+    goal_kick.recall_team             1.00
+    goal_kick.recall_type_only        1.00
+    goal_kick.timing_median_s         0.04  (lower is better)
+    goal_kick.timing_p90_s            0.08  (lower is better)
+    interception.duplicate_rate       4.7%  (lower is better)
+    interception.f1                  20.4%
+    interception.precision           21.7%
+    interception.recall              19.3%
+    interception.recall_team          0.27
+    interception.recall_type_only     0.30
+    interception.timing_median_s      0.00  (lower is better)
+    interception.timing_p90_s         1.52  (lower is better)
+    kickoff.duplicate_rate            0.0%  (lower is better)
+    kickoff.f1                       93.3%
+    kickoff.precision                87.5%
+    kickoff.recall                  100.0%
+    kickoff.recall_team               1.00
+    kickoff.recall_type_only          1.00
+    kickoff.timing_median_s           0.24  (lower is better)
+    kickoff.timing_p90_s              0.24  (lower is better)
+    macro_f1                         71.4%
+    pass.duplicate_rate               8.9%  (lower is better)
+    pass.f1                          79.6%
+    pass.precision                   81.1%
+    pass.recall                      78.1%
+    pass.recall_team                  0.80
+    pass.recall_type_only             0.83
+    pass.timing_median_s              0.20  (lower is better)
+    pass.timing_p90_s                 0.60  (lower is better)
+    penalty.duplicate_rate            0.0%  (lower is better)
+    penalty.f1                      100.0%
+    penalty.precision               100.0%
+    penalty.recall                  100.0%
+    penalty.recall_team               1.00
+    penalty.recall_type_only          1.00
+    penalty.timing_median_s           0.00  (lower is better)
+    penalty.timing_p90_s              0.00  (lower is better)
+    save.duplicate_rate               0.0%  (lower is better)
+    save.f1                          66.7%
+    save.precision                  100.0%
+    save.recall                      50.0%
+    save.recall_team                  0.50
+    save.recall_type_only             0.50
+    save.timing_median_s             -0.08  (lower is better)
+    save.timing_p90_s                 0.24  (lower is better)
+    shot.duplicate_rate               0.0%  (lower is better)
+    shot.f1                          65.3%
+    shot.outcome_accuracy_when_known     -
+    shot.outcome_coverage             0.00
+    shot.outcome_macro_f1             0.00
+    shot.precision                   64.0%
+    shot.recall                      66.7%
+    shot.recall_team                  0.71
+    shot.recall_type_only             0.71
+    shot.timing_median_s              0.04  (lower is better)
+    shot.timing_p90_s                 0.04  (lower is better)
+    shot.trigger.strike.precision    64.0%
+    shot.trigger.strike.recall_share  1.00
+    throw_in.duplicate_rate           0.0%  (lower is better)
+    throw_in.f1                      93.9%
+    throw_in.precision               91.2%
+    throw_in.recall                  96.9%
+    throw_in.recall_team              1.00
+    throw_in.recall_type_only         1.00
+    throw_in.timing_median_s          0.04  (lower is better)
+    throw_in.timing_p90_s             0.24  (lower is better)
+    tolerance_s                       2.00  (lower is better)
+
+    failures (609): no_candidate_generated=300, false_positive=149, duplicate_prediction=106, type_confusion=54
+
+  confusion — rows: annotated, cols: predicted
+                      kickoff         pass    goal_kick interception         goal         shot     throw_in    free_kick        cross         save      penalty       corner         none
+  kickoff                   7            0            0            0            0            0            0            0            0            0            0            0            0
+  pass                      1          868            6           17            0            4            4           10            6            0            0            0          254
+  goal_kick                 0            0           12            0            0            0            0            0            0            0            0            0            0
+  interception              0           31            0           27            0            0            0            0            0            0            0            0           87
+  goal                      0            0            0            0            0            3            0            0            0            0            0            0            2
+  shot                      0            2            0            1            2           12            0            0            0            0            0            0            7
+  throw_in                  0            0            0            0            0            0           28            0            0            0            0            0            4
+  free_kick                 0            1            0            0            0            0            0           23            0            0            0            0            6
+  cross                     0            1            0            1            0            1            0            0            4            0            0            0            8
+  save                      0            1            0            0            0            0            0            0            0            3            0            0            2
+  penalty                   0            0            0            0            0            0            0            0            0            0            1            0            0
+  corner                    0            0            0            0            0            0            0            0            0            0            0            7            0
+  none                      0          223            2           83            0            5            2            6            4            0            0            0            0
+
+  shot outcome — rows: annotated, cols: predicted
+                 off_target       goal      saved       none
+  off_target              0          0          0          9
+  goal                    0          0          0          2
+  saved                   0          0          0          5
+  none                    0          0          0          0
+
+  IDENTITY
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+
+  POSSESSION
+  ------------------------------------------------------------------------------------------
+    frames_scored=141,156   gt_transitions=399   matched_transitions=334
+
+    accuracy_when_known         0.89
+    coverage                   87.7%
+    frame_accuracy              0.78
+    macro_f1                   63.6%
+    share_error_pp              0.73  (lower is better)
+    share_error_signed_pp      -0.73
+    team1_share_pred            0.52
+    team1_share_truth           0.52
+    transition_match_rate      83.7%
+    transition_timing_median_s  0.40  (lower is better)
+    transition_timing_p95_s     2.44  (lower is better)
+    unknown_rate               12.3%  (lower is better)
+
+    failures (30): possession_wrong=30
+
+  confusion — rows: annotated, cols: predicted
+                      dead   unknown    team_2 contested    team_1      none
+  dead               55852       728       776         0       528         0
+  unknown                0         0         0         0         0         0
+  team_2               965      6118     25919         0      1502         0
+  contested            360      4064      3342         0      3264         0
+  team_1               664      6482      1928         0     28664         0
+  none                   0         0         0         0         0         0
+
+  PROJECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+
+  STATS
+  ------------------------------------------------------------------------------------------
+    statistics_compared=13
+
+    corners.absolute_error         0.00  (lower is better)
+    corners.relative_error         0.00  (lower is better)
+    corners.signed_error           0.00
+    cross.absolute_error           1.00  (lower is better)
+    cross.relative_error           0.07  (lower is better)
+    cross.signed_error            -1.00
+    free_kicks.absolute_error      9.00  (lower is better)
+    free_kicks.relative_error      0.30  (lower is better)
+    free_kicks.signed_error        9.00
+    goal_kicks.absolute_error      8.00  (lower is better)
+    goal_kicks.relative_error      0.67  (lower is better)
+    goal_kicks.signed_error        8.00
+    goals.absolute_error           3.00  (lower is better)
+    goals.relative_error           0.60  (lower is better)
+    goals.signed_error            -3.00
+    interceptions.absolute_error  16.00  (lower is better)
+    interceptions.relative_error   0.11  (lower is better)
+    interceptions.signed_error   -16.00
+    kickoffs.absolute_error        1.00  (lower is better)
+    kickoffs.relative_error        0.14  (lower is better)
+    kickoffs.signed_error          1.00
+    mean_absolute_relative_error   0.21  (lower is better)
+    pass.absolute_error           43.00  (lower is better)
+    pass.relative_error            0.04  (lower is better)
+    pass.signed_error            -43.00
+    penaltys.absolute_error        0.00  (lower is better)
+    penaltys.relative_error        0.00  (lower is better)
+    penaltys.signed_error          0.00
+    possession_pct.absolute_error  0.73  (lower is better)
+    possession_pct.signed_error   -0.73
+    saves.absolute_error           3.00  (lower is better)
+    saves.relative_error           0.50  (lower is better)
+    saves.signed_error            -3.00
+    shots.absolute_error           1.00  (lower is better)
+    shots.relative_error           0.04  (lower is better)
+    shots.signed_error             1.00
+    throw_ins.absolute_error       2.00  (lower is better)
+    throw_ins.relative_error       0.06  (lower is better)
+    throw_ins.signed_error         2.00
+
+    failures (9): stat_error=9
+
+  TEAM
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+
+  TRACKING
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; tracking needs frames.jsonl with track_id set on each box
+
+  VALUE
+  ------------------------------------------------------------------------------------------
+    moves=1,455   moves_scored=1,454   shots=25   shots_scored=25
+
+    features.max_drift_iqr      1.60  (lower is better)
+    features.mean_missing_rate  5.9%  (lower is better)
+    xa.key_pass_rate           12.0%
+    xg.coverage               100.0%
+    xg.max                      0.47
+    xg.mean_per_shot            0.09
+    xg.total                    2.35
+    xt.coverage                99.9%
+    xt.mean_per_move          0.000425
+    xt.total_positive           1.32
+
+    failures (1): feature_drift=1
+
+  ==========================================================================================
+  clip: metrica_Sample_Game_3
+  ==========================================================================================
+
+  CALIBRATION
+  ------------------------------------------------------------------------------------------
+    high_bin_observations=1,563   observations=1,651
+
+    ece                      20.0%  (lower is better)
+    free_kick.ece             1.3%  (lower is better)
+    interception.ece         74.5%  (lower is better)
+    max_gap                  20.9%  (lower is better)
+    overconfidence_high_bins  0.21  (lower is better)
+    pass.ece                 13.0%  (lower is better)
+    shot.ece                  8.1%  (lower is better)
+    throw_in.ece              8.1%  (lower is better)
+
+  DETECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+
+  EVENTS
+  ------------------------------------------------------------------------------------------
+    gt_events=1,652   pred_events=1,651   shot.outcomes_compared=16
+
+    corner.duplicate_rate             0.0%  (lower is better)
+    corner.f1                        94.1%
+    corner.precision                 88.9%
+    corner.recall                   100.0%
+    corner.recall_team                1.00
+    corner.recall_type_only           1.00
+    corner.timing_median_s            0.04  (lower is better)
+    corner.timing_p90_s               0.12  (lower is better)
+    cross.duplicate_rate              0.0%  (lower is better)
+    cross.f1                         16.0%
+    cross.precision                  15.4%
+    cross.recall                     16.7%
+    cross.recall_team                 0.17
+    cross.recall_type_only            0.17
+    cross.timing_median_s             0.16  (lower is better)
+    cross.timing_p90_s                0.16  (lower is better)
+    free_kick.duplicate_rate          0.0%  (lower is better)
+    free_kick.f1                     65.5%
+    free_kick.precision              61.3%
+    free_kick.recall                 70.4%
+    free_kick.recall_team             0.81
+    free_kick.recall_type_only        0.81
+    free_kick.timing_median_s         0.04  (lower is better)
+    free_kick.timing_p90_s            0.12  (lower is better)
+    goal.duplicate_rate               0.0%  (lower is better)
+    goal.f1                         100.0%
+    goal.precision                  100.0%
+    goal.recall                     100.0%
+    goal.recall_team                  1.00
+    goal.recall_type_only             1.00
+    goal.timing_median_s              0.02  (lower is better)
+    goal.timing_p90_s                 0.04  (lower is better)
+    goal_kick.duplicate_rate          0.0%  (lower is better)
+    goal_kick.f1                     72.7%
+    goal_kick.precision              57.1%
+    goal_kick.recall                100.0%
+    goal_kick.recall_team             1.00
+    goal_kick.recall_type_only        1.00
+    goal_kick.timing_median_s         0.06  (lower is better)
+    goal_kick.timing_p90_s            0.12  (lower is better)
+    interception.duplicate_rate       2.2%  (lower is better)
+    interception.f1                  17.0%
+    interception.precision           14.5%
+    interception.recall              20.5%
+    interception.recall_team          0.24
+    interception.recall_type_only     0.34
+    interception.timing_median_s      0.00  (lower is better)
+    interception.timing_p90_s         1.64  (lower is better)
+    kickoff.duplicate_rate            0.0%  (lower is better)
+    kickoff.f1                       75.0%
+    kickoff.precision                75.0%
+    kickoff.recall                   75.0%
+    kickoff.recall_team               1.00
+    kickoff.recall_type_only          1.00
+    kickoff.timing_median_s           0.26  (lower is better)
+    kickoff.timing_p90_s              0.32  (lower is better)
+    macro_f1                         65.4%
+    pass.duplicate_rate               7.8%  (lower is better)
+    pass.f1                          75.2%
+    pass.precision                   77.2%
+    pass.recall                      73.4%
+    pass.recall_team                  0.80
+    pass.recall_type_only             0.83
+    pass.timing_median_s              0.20  (lower is better)
+    pass.timing_p90_s                 0.60  (lower is better)
+    penalty.duplicate_rate            0.0%  (lower is better)
+    penalty.f1                           -
+    penalty.precision                 0.0%
+    penalty.recall                       -
+    penalty.recall_team                  -
+    penalty.recall_type_only             -
+    penalty.timing_median_s              -  (lower is better)
+    penalty.timing_p90_s                 -  (lower is better)
+    save.duplicate_rate               0.0%  (lower is better)
+    save.f1                          40.0%
+    save.precision                   50.0%
+    save.recall                      33.3%
+    save.recall_team                  0.33
+    save.recall_type_only             0.33
+    save.timing_median_s             -0.10  (lower is better)
+    save.timing_p90_s                 0.12  (lower is better)
+    shot.duplicate_rate               0.0%  (lower is better)
+    shot.f1                          75.0%
+    shot.outcome_accuracy_when_known     -
+    shot.outcome_coverage             0.00
+    shot.outcome_macro_f1             0.00
+    shot.precision                   75.0%
+    shot.recall                      75.0%
+    shot.recall_team                  0.80
+    shot.recall_type_only             0.80
+    shot.timing_median_s              0.02  (lower is better)
+    shot.timing_p90_s                 1.28  (lower is better)
+    shot.trigger.strike.precision    80.0%
+    shot.trigger.strike.recall_share  1.00
+    throw_in.duplicate_rate           0.0%  (lower is better)
+    throw_in.f1                      89.1%
+    throw_in.precision               86.5%
+    throw_in.recall                  91.8%
+    throw_in.recall_team              0.94
+    throw_in.recall_type_only         0.94
+    throw_in.timing_median_s          0.04  (lower is better)
+    throw_in.timing_p90_s             0.12  (lower is better)
+    tolerance_s                       2.00  (lower is better)
+
+    failures (683): no_candidate_generated=316, false_positive=208, duplicate_prediction=107, type_confusion=52
+
+  confusion — rows: annotated, cols: predicted
+                    free_kick         pass     throw_in interception         shot         goal    goal_kick       corner        cross         save      kickoff      penalty         none
+  free_kick                19            1            1            0            0            0            2            1            0            0            0            0            3
+  pass                      7          945            4           43            3            0            4            0            9            0            0            0          374
+  throw_in                  0            0           45            0            0            0            0            0            0            0            0            0            4
+  interception              0           30            0           25            1            0            0            0            0            0            0            0           71
+  shot                      0            1            0            0           13            1            0            0            0            0            0            0            5
+  goal                      0            0            0            0            1            1            0            0            0            0            0            0            0
+  goal_kick                 0            0            0            0            0            0            8            0            0            0            0            0            0
+  corner                    0            0            0            0            0            0            0            8            0            0            0            0            0
+  cross                     0            6            0            0            0            0            0            0            2            0            0            0            4
+  save                      0            3            0            1            0            0            0            0            0            1            0            0            1
+  kickoff                   0            0            0            0            0            0            0            0            0            0            3            0            1
+  penalty                   0            0            0            0            0            0            0            0            0            0            0            0            0
+  none                      5          336            2          110            2            0            0            0            2            3            1            1            0
+
+  shot outcome — rows: annotated, cols: predicted
+                       post off_target       goal      saved    blocked       none
+  post                    0          0          0          0          0          2
+  off_target              0          0          0          0          0          4
+  goal                    0          0          0          0          0          2
+  saved                   0          0          0          0          0          6
+  blocked                 0          0          0          0          0          2
+  none                    0          0          0          0          0          0
+
+  IDENTITY
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+
+  POSSESSION
+  ------------------------------------------------------------------------------------------
+    frames_scored=143,761   gt_transitions=448   matched_transitions=369
+
+    accuracy_when_known         0.88
+    coverage                   84.4%
+    frame_accuracy              0.75
+    macro_f1                   62.3%
+    share_error_pp              1.68  (lower is better)
+    share_error_signed_pp       1.68
+    team1_share_pred            0.53
+    team1_share_truth           0.51
+    transition_match_rate      82.4%
+    transition_timing_median_s  0.08  (lower is better)
+    transition_timing_p95_s     2.40  (lower is better)
+    unknown_rate               15.6%  (lower is better)
+
+    failures (30): possession_wrong=30
+
+  confusion — rows: annotated, cols: predicted
+                      dead   unknown    team_1 contested    team_2      none
+  dead               44273       570       568         0       914         0
+  unknown                0         0         0         0         0         0
+  team_1              1002      8756     33415         0      2639         0
+  contested              1      3251      2729         0      2177         0
+  team_2               771      9805      3208         0     29682         0
+  none                   0         0         0         0         0         0
+
+  PROJECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+
+  STATS
+  ------------------------------------------------------------------------------------------
+    statistics_compared=13
+
+    corners.absolute_error         1.00  (lower is better)
+    corners.relative_error         0.12  (lower is better)
+    corners.signed_error           1.00
+    cross.absolute_error           1.00  (lower is better)
+    cross.relative_error           0.08  (lower is better)
+    cross.signed_error             1.00
+    free_kicks.absolute_error      4.00  (lower is better)
+    free_kicks.relative_error      0.15  (lower is better)
+    free_kicks.signed_error        4.00
+    goal_kicks.absolute_error      6.00  (lower is better)
+    goal_kicks.relative_error      0.75  (lower is better)
+    goal_kicks.signed_error        6.00
+    goals.absolute_error           0.00  (lower is better)
+    goals.relative_error           0.00  (lower is better)
+    goals.signed_error             0.00
+    interceptions.absolute_error  52.00  (lower is better)
+    interceptions.relative_error   0.41  (lower is better)
+    interceptions.signed_error    52.00
+    kickoffs.absolute_error        0.00  (lower is better)
+    kickoffs.relative_error        0.00  (lower is better)
+    kickoffs.signed_error          0.00
+    mean_absolute_relative_error   0.18  (lower is better)
+    pass.absolute_error           67.00  (lower is better)
+    pass.relative_error            0.05  (lower is better)
+    pass.signed_error            -67.00
+    penaltys.absolute_error        1.00  (lower is better)
+    penaltys.signed_error          1.00
+    possession_pct.absolute_error  1.68  (lower is better)
+    possession_pct.signed_error    1.68
+    saves.absolute_error           2.00  (lower is better)
+    saves.relative_error           0.33  (lower is better)
+    saves.signed_error            -2.00
+    shots.absolute_error           0.00  (lower is better)
+    shots.relative_error           0.00  (lower is better)
+    shots.signed_error             0.00
+    throw_ins.absolute_error       3.00  (lower is better)
+    throw_ins.relative_error       0.06  (lower is better)
+    throw_ins.signed_error         3.00
+
+    failures (8): stat_error=8
+
+  TEAM
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+
+  TRACKING
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; tracking needs frames.jsonl with track_id set on each box
+
+  VALUE
+  ------------------------------------------------------------------------------------------
+    moves=1,693   moves_scored=1,693   shots=20   shots_scored=20
+
+    features.max_drift_iqr      1.60  (lower is better)
+    features.mean_missing_rate  5.9%  (lower is better)
+    xa.key_pass_rate            0.0%
+    xg.coverage               100.0%
+    xg.max                      0.26
+    xg.mean_per_shot            0.08
+    xg.total                    1.62
+    xt.coverage               100.0%
+    xt.mean_per_move          0.000246
+    xt.total_positive           1.28
+
+    failures (1): feature_drift=1
+
+  ==========================================================================================
+  clip: sportec_Sportec_J03WMX
+  ==========================================================================================
+
+  CALIBRATION
+  ------------------------------------------------------------------------------------------
+    high_bin_observations=1,381   observations=1,441
+
+    ece                      39.6%  (lower is better)
+    free_kick.ece            18.1%  (lower is better)
+    interception.ece        100.0%  (lower is better)
+    max_gap                  40.8%  (lower is better)
+    overconfidence_high_bins  0.41  (lower is better)
+    pass.ece                 30.5%  (lower is better)
+    shot.ece                 62.2%  (lower is better)
+    throw_in.ece             15.7%  (lower is better)
+
+  DETECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+
+  EVENTS
+  ------------------------------------------------------------------------------------------
+    gt_events=1,007   pred_events=1,441   shot.outcomes_compared=8
+
+    corner.duplicate_rate             0.0%  (lower is better)
+    corner.f1                        95.2%
+    corner.precision                 90.9%
+    corner.recall                   100.0%
+    corner.recall_team                1.00
+    corner.recall_type_only           1.00
+    corner.timing_median_s            0.55  (lower is better)
+    corner.timing_p90_s               1.49  (lower is better)
+    cross.duplicate_rate              0.0%  (lower is better)
+    cross.f1                             -
+    cross.precision                   0.0%
+    cross.recall                         -
+    cross.recall_team                    -
+    cross.recall_type_only               -
+    cross.timing_median_s                -  (lower is better)
+    cross.timing_p90_s                   -  (lower is better)
+    free_kick.duplicate_rate          0.0%  (lower is better)
+    free_kick.f1                     53.7%
+    free_kick.precision              52.4%
+    free_kick.recall                 55.0%
+    free_kick.recall_team             0.55
+    free_kick.recall_type_only        0.55
+    free_kick.timing_median_s        -0.62  (lower is better)
+    free_kick.timing_p90_s            1.49  (lower is better)
+    goal.duplicate_rate               0.0%  (lower is better)
+    goal.f1                          66.7%
+    goal.precision                  100.0%
+    goal.recall                      50.0%
+    goal.recall_team                  0.50
+    goal.recall_type_only             0.50
+    goal.timing_median_s             -1.53  (lower is better)
+    goal.timing_p90_s                 1.53  (lower is better)
+    goal_kick.duplicate_rate          0.0%  (lower is better)
+    goal_kick.f1                     34.5%
+    goal_kick.precision              33.3%
+    goal_kick.recall                 35.7%
+    goal_kick.recall_team             0.36
+    goal_kick.recall_type_only        0.36
+    goal_kick.timing_median_s        -0.34  (lower is better)
+    goal_kick.timing_p90_s            0.84  (lower is better)
+    interception.duplicate_rate       0.0%  (lower is better)
+    interception.f1                      -
+    interception.precision            0.0%
+    interception.recall                  -
+    interception.recall_team             -
+    interception.recall_type_only        -
+    interception.timing_median_s         -  (lower is better)
+    interception.timing_p90_s            -  (lower is better)
+    kickoff.duplicate_rate            0.0%  (lower is better)
+    kickoff.f1                       80.0%
+    kickoff.precision                80.0%
+    kickoff.recall                   80.0%
+    kickoff.recall_team               0.80
+    kickoff.recall_type_only          0.80
+    kickoff.timing_median_s           0.62  (lower is better)
+    kickoff.timing_p90_s              0.69  (lower is better)
+    macro_f1                         56.7%
+    pass.duplicate_rate              13.8%  (lower is better)
+    pass.f1                          65.2%
+    pass.precision                   58.4%
+    pass.recall                      73.7%
+    pass.recall_team                  0.80
+    pass.recall_type_only             0.85
+    pass.timing_median_s             -0.06  (lower is better)
+    pass.timing_p90_s                 1.25  (lower is better)
+    penalty.duplicate_rate               -  (lower is better)
+    penalty.f1                           -
+    penalty.precision                    -
+    penalty.recall                    0.0%
+    penalty.recall_team               0.00
+    penalty.recall_type_only          0.00
+    penalty.timing_median_s              -  (lower is better)
+    penalty.timing_p90_s                 -  (lower is better)
+    save.duplicate_rate               0.0%  (lower is better)
+    save.f1                              -
+    save.precision                    0.0%
+    save.recall                          -
+    save.recall_team                     -
+    save.recall_type_only                -
+    save.timing_median_s                 -  (lower is better)
+    save.timing_p90_s                    -  (lower is better)
+    shot.duplicate_rate               3.8%  (lower is better)
+    shot.f1                          39.1%
+    shot.outcome_accuracy_when_known     -
+    shot.outcome_coverage             0.00
+    shot.outcome_macro_f1             0.00
+    shot.precision                   34.6%
+    shot.recall                      45.0%
+    shot.recall_team                  0.45
+    shot.recall_type_only             0.45
+    shot.timing_median_s             -0.97  (lower is better)
+    shot.timing_p90_s                 1.58  (lower is better)
+    shot.trigger.strike.precision    30.8%
+    shot.trigger.strike.recall_share  1.00
+    throw_in.duplicate_rate           0.0%  (lower is better)
+    throw_in.f1                      76.2%
+    throw_in.precision               75.5%
+    throw_in.recall                  76.9%
+    throw_in.recall_team              0.81
+    throw_in.recall_type_only         0.81
+    throw_in.timing_median_s         -0.24  (lower is better)
+    throw_in.timing_p90_s             1.17  (lower is better)
+    tolerance_s                       2.00  (lower is better)
+
+    failures (750): false_positive=428, duplicate_prediction=155, no_candidate_generated=149, type_confusion=18
+
+  confusion — rows: annotated, cols: predicted
+                      kickoff         pass     throw_in        cross    free_kick         shot interception    goal_kick       corner         goal      penalty         save         none
+  kickoff                   4            0            0            0            0            0            0            0            0            0            0            0            1
+  pass                      0          642            0            3            4            5           13            0            0            0            0            0          216
+  throw_in                  0            2           40            0            1            0            0            0            0            0            0            0            9
+  cross                     0            0            0            0            0            0            0            0            0            0            0            0            0
+  free_kick                 0            0            2            0           11            0            0            1            0            0            0            0            6
+  shot                      0            2            0            0            0            7            0            0            0            1            0            0           10
+  interception              0            0            0            0            0            0            0            0            0            0            0            0            0
+  goal_kick                 0            0            0            0            0            0            0            5            0            0            0            0            9
+  corner                    0            0            0            0            0            0            0            0           10            0            0            0            0
+  goal                      0            0            0            0            0            2            0            0            0            0            0            0            0
+  penalty                   0            0            0            0            0            0            0            0            0            0            0            0            1
+  save                      0            0            0            0            0            0            0            0            0            0            0            0            0
+  none                      1          468           11           10            5           12          167            9            1            0            0            2            0
+
+  shot outcome — rows: annotated, cols: predicted
+                 off_target       goal    blocked      saved       none
+  off_target              0          0          0          0          5
+  goal                    0          0          0          0          1
+  blocked                 0          0          0          0          1
+  saved                   0          0          0          0          1
+  none                    0          0          0          0          0
+
+  IDENTITY
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+
+  POSSESSION
+  ------------------------------------------------------------------------------------------
+    frames_scored=145,967   gt_transitions=257   matched_transitions=192
+
+    accuracy_when_known         0.87
+    coverage                   88.6%
+    frame_accuracy              0.77
+    macro_f1                   78.5%
+    share_error_pp              0.36  (lower is better)
+    share_error_signed_pp      -0.36
+    team1_share_pred            0.46
+    team1_share_truth           0.46
+    transition_match_rate      74.7%
+    transition_timing_median_s  0.60  (lower is better)
+    transition_timing_p95_s     2.36  (lower is better)
+    unknown_rate               11.4%  (lower is better)
+
+    failures (30): possession_wrong=30
+
+  confusion — rows: annotated, cols: predicted
+                   team_2  unknown     dead   team_1     none
+  team_2            29957     8104      524     7297        0
+  unknown               0        0        0        0        0
+  dead                819      553    58361      865        0
+  team_1             6901     8021      768    23797        0
+  none                  0        0        0        0        0
+
+  PROJECTION
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+
+  STATS
+  ------------------------------------------------------------------------------------------
+    statistics_compared=13
+
+    corners.absolute_error         1.00  (lower is better)
+    corners.relative_error         0.10  (lower is better)
+    corners.signed_error           1.00
+    cross.absolute_error          13.00  (lower is better)
+    cross.signed_error            13.00
+    free_kicks.absolute_error      1.00  (lower is better)
+    free_kicks.relative_error      0.05  (lower is better)
+    free_kicks.signed_error        1.00
+    goal_kicks.absolute_error      1.00  (lower is better)
+    goal_kicks.relative_error      0.07  (lower is better)
+    goal_kicks.signed_error        1.00
+    goals.absolute_error           1.00  (lower is better)
+    goals.relative_error           0.50  (lower is better)
+    goals.signed_error            -1.00
+    interceptions.absolute_error 180.00  (lower is better)
+    interceptions.signed_error   180.00
+    kickoffs.absolute_error        0.00  (lower is better)
+    kickoffs.relative_error        0.00  (lower is better)
+    kickoffs.signed_error          0.00
+    mean_absolute_relative_error   0.26  (lower is better)
+    pass.absolute_error          231.00  (lower is better)
+    pass.relative_error            0.26  (lower is better)
+    pass.signed_error            231.00
+    penaltys.absolute_error        1.00  (lower is better)
+    penaltys.relative_error        1.00  (lower is better)
+    penaltys.signed_error         -1.00
+    possession_pct.absolute_error  0.36  (lower is better)
+    possession_pct.signed_error   -0.36
+    saves.absolute_error           2.00  (lower is better)
+    saves.signed_error             2.00
+    shots.absolute_error           6.00  (lower is better)
+    shots.relative_error           0.30  (lower is better)
+    shots.signed_error             6.00
+    throw_ins.absolute_error       1.00  (lower is better)
+    throw_ins.relative_error       0.02  (lower is better)
+    throw_ins.signed_error         1.00
+
+    failures (8): stat_error=8
+
+  TEAM
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+
+  TRACKING
+  ------------------------------------------------------------------------------------------
+    NOT MEASURED — no per-frame annotations; tracking needs frames.jsonl with track_id set on each box
+
+  VALUE
+  ------------------------------------------------------------------------------------------
+    moves=1,423   moves_scored=1,422   shots=26   shots_scored=26
+
+    features.max_drift_iqr      1.60  (lower is better)
+    features.mean_missing_rate  4.8%  (lower is better)
+    xa.key_pass_rate            7.7%
+    xg.coverage               100.0%
+    xg.max                      0.49
+    xg.mean_per_shot            0.06
+    xg.total                    1.43
+    xt.coverage                99.9%
+    xt.mean_per_move          0.000231
+    xt.total_positive           1.03
+
+    failures (1): feature_drift=1
+
+============================================================================================
+  COVERAGE OF THIS RUN
+============================================================================================
+    measured      20
+    not measured  20
+
+    Modules with no ground truth yet (these are annotation work items,
+    not scores of zero):
+      metrica_Sample_Game_1.detection         no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+      metrica_Sample_Game_1.identity          no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+      metrica_Sample_Game_1.projection        no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+      metrica_Sample_Game_1.team              no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+      metrica_Sample_Game_1.tracking          no per-frame annotations; tracking needs frames.jsonl with track_id set on each box
+      metrica_Sample_Game_2.detection         no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+      metrica_Sample_Game_2.identity          no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+      metrica_Sample_Game_2.projection        no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+      metrica_Sample_Game_2.team              no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+      metrica_Sample_Game_2.tracking          no per-frame annotations; tracking needs frames.jsonl with track_id set on each box
+      metrica_Sample_Game_3.detection         no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+      metrica_Sample_Game_3.identity          no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+      metrica_Sample_Game_3.projection        no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+      metrica_Sample_Game_3.team              no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+      metrica_Sample_Game_3.tracking          no per-frame annotations; tracking needs frames.jsonl with track_id set on each box
+      sportec_Sportec_J03WMX.detection        no per-frame box annotations; expected frames.jsonl in the clip's annotation directory
+      sportec_Sportec_J03WMX.identity         no per-frame annotations; identity scoring needs frames.jsonl with `player_ref` set on each box
+      sportec_Sportec_J03WMX.projection       no pitch landmark annotations (pitch.jsonl) and no annotated athlete pitch positions to fall back on
+      sportec_Sportec_J03WMX.team             no per-frame annotations; team scoring needs frames.jsonl with `team` set on each player box
+      sportec_Sportec_J03WMX.tracking         no per-frame annotations; tracking needs frames.jsonl with track_id set on each box

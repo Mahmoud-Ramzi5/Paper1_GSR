@@ -1,0 +1,302 @@
+[evidence] run homography_drift/2026-12-02T034109Z  params={'clip': 'demo', 'video': '', 'frames': 3000, 'start_frame': 0}
+[evidence] $ C:\Python\Python312\python.exe tools\diagnose_perception.py D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\assets\demo_video.mp4 --frames 3000 --start-frame 0 --json D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\homography_drift\demo\propagate.json   (cwd=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend)
+device=0 half=True backend=cuda
+⚡ Loading cached TensorRT engine: small.engine
+⚙️ small: no cached engine — starting on PyTorch GPU now, compiling TensorRT @640 in the background.
+video fps=25.00  imgsz=640  frames requested=3000  start=0
+
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\small.engine for TensorRT inference...
+[12/02/2026-06:41:18] [TRT] [I] Loaded engine size: 22 MiB
+Ultralytics 8.4.7  Python-3.12.7 torch-2.9.1+cu130 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+[12/02/2026-06:41:18] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +87, now: CPU 0, GPU 105 (MiB)
+YOLO26s summary (fused): 122 layers, 9,477,564 parameters, 0 gradients, 20.6 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 300, 6) (19.5 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.19.1 opset 20...
+UserWarning: Exporting aten::index operator of advanced indexing in opset 20 is achieved by combination of multiple ONNX operators, including Reshape, Transpose, Concat, and Gather. If indices include negative values, the exported graph will produce incorrect results.
+✅ Team colors locked (HSV H+S)
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  3.7s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx' (37.2 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.14.1.48.post1...
+[12/02/2026-06:41:23] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:41:23] [TRT] [I] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 9584, GPU 1243 (MiB)
+[12/02/2026-06:41:23] [TRT] [I] ----------------------------------------------------------------
+[12/02/2026-06:41:23] [TRT] [I] Input filename:   D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx
+[12/02/2026-06:41:23] [TRT] [I] ONNX IR version:  0.0.9
+[12/02/2026-06:41:23] [TRT] [I] Opset version:    20
+[12/02/2026-06:41:23] [TRT] [I] Producer name:    pytorch
+[12/02/2026-06:41:23] [TRT] [I] Producer version: 2.9.1
+[12/02/2026-06:41:23] [TRT] [I] Domain:           
+[12/02/2026-06:41:23] [TRT] [I] Model version:    0
+[12/02/2026-06:41:23] [TRT] [I] Doc string:       
+[12/02/2026-06:41:23] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.engine
+[12/02/2026-06:41:24] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +321, GPU +2, now: CPU 10236, GPU 1245 (MiB)
+[12/02/2026-06:41:27] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+ℹ️  Referee kit color too close to a team kit (separation 0.18 < 0.25) — player/referee color arbitration disabled.
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+======================================================================
+  PERCEPTION DIAGNOSTIC
+======================================================================
+  frames read              750
+  post-warmup frames       720
+
+  --- ball, RAW (misleading on its own — see segmented block below) ---
+  These count every frame, including dead-ball time when the ball
+  legitimately need not be found. Judge on the live-play rate instead.
+  raw detector saw ball      517 / 750  (68.9%)
+  tracked, real (conf)       483 / 720  (67.1%)
+  tracked, GHOST (coasted)   109 / 720  (15.1%)
+  no ball at all             128 / 720  (17.8%)
+  detection gaps           n=28  median=4f  p90=15f  max=86f
+
+  --- ball, segmented by ball-INDEPENDENT play state ---
+  proxy: median player speed >= 2.0 m/s == live play
+  live-play frames           538  (75.0% of scored)
+  dead-ball frames           179  (25.0% of scored)
+  BALL FOUND IN LIVE PLAY    423 / 538  (78.6%)   <-- the number that matters
+  ball missing in live       115 / 538  (21.4%)
+  ball found during dead     169 / 179  (94.4%)   (absence here is expected)
+
+  --- Tier 0 ball-track sanity (no labels required) ---
+  Cannot prove the track is right; catches the ways it is wrong.
+    static (<0.5 m/s in play)       0 / 423  (  0.0%)   lower is better
+    teleports (>4 m in 1 frame)     3 / 423  (  0.7%)   lower is better
+    within 2 m of a player        150 / 423  ( 35.5%)   higher is better
+
+  --- homography ---
+  H available                720 / 720  (100.0%)   <-- 'not None', true forever after the first fit
+  H FRESH (<=30f old)       720 / 720  (100.0%)   <-- the honest one
+  H age                    median 7f  p90 13f  max 14f  (0.6s)
+  mean mapped players/frm  19.0
+
+  --- homography FIT QUALITY (per solve) ---
+  fit attempts             50   (too few landmarks 0, solver failed 0)
+  landmarks used           median 12.0  min 9   (fit needs >= 6)
+  RANSAC inlier ratio      median 1.000
+  landmark spread          median 0.319  p10 0.252   (0 = collinear, 1 = isotropic)
+  reproj error, in-sample  median 0.286m        (optimistic — the point helped fit H)
+  reproj error, HELD OUT   median 0.447m  p90 0.574m   <-- the fidelity number
+  longest H staleness      0 frames  (0.0s since a re-solve)
+  H propagated between fits 719 / 720 frames   (no affine 1, rejected as a cut 0)
+
+  --- projection STABILITY (common-mode shift) ---
+  Displacement shared by every mapped player at once. Real players
+  disperse and cancel; a homography that moved does not.
+    all frames   n=  717  median 0.076m  p90 0.142m  max 0.657m
+    H replaced   n=   47  median 0.259m  p90 0.459m  max 0.657m
+    H held       n=  670  median 0.073m  p90 0.129m  max 0.186m
+
+    correction at the refit, by how long H was held:
+    (the step IS the drift accumulated over that hold)
+      held   <=15f  n=  47  median 0.259m  p90 0.459m  max 0.657m
+    refit / held ratio  3.55x
+    VERDICT: the remaining step is already SMALLER than the fit's own
+             held-out error (0.447m), so two consecutive solves simply
+             disagree by that much. Going lower needs the FIT stabilised
+             (a filtered reference quad), not more propagation.
+
+  --- distance covered (the stat jitter inflates fastest) ---
+  mean step / player-frame 0.1473 m   (3.68 m/s)
+  implied distance per 90  19.88 km   (outfield norm 9-12 km)
+    ABOVE the norm. events/aggregates.py integrates this same rectified
+    sum, so whatever inflates it here inflates the published stat.
+
+  --- team assignment ---
+  colours initialised at   frame 30
+  team_sides resolved at   frame 38
+  team_sides final         {1: 'Right', 2: 'Left'}
+  first GK with a team     frame 151
+  GK instances with team   453 / 453  (100.0%)
+  GK missing map_position  0
+  GK team values seen      {'2': 90, '1': 363}
+  unassigned GK, by cause:
+    sides not yet resolved 0
+    no map_position        0
+    UNEXPLAINED            0
+
+  VERDICT: goalkeeper team assignment is healthy in this clip.
+  NOTE: the detector saw the ball on only 69% of frames. Ball conf is already 0.10 (high-recall), so this is a model/resolution ceiling, not a threshold to tune.
+
+  --- footage quality ---
+  --------------------------------------------------------------------
+    ball found in live play    0.79   (weak<0.85, poor<0.5)   WEAK
+    homography freshness       1.00   (weak<0.9, poor<0.7)   OK  
+    mapped players / frame     18.98   (weak<14.0, poor<8.0)   OK  
+    SCORE                      0.97   -> GOOD
+    Event statistics can be published as-is.
+
+  wrote D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\homography_drift\demo\propagate.json
+[evidence] $ C:\Python\Python312\python.exe tools\diagnose_perception.py D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\assets\demo_video.mp4 --frames 3000 --start-frame 0 --json D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\homography_drift\demo\hold.json --no-propagate   (cwd=D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend)
+device=0 half=True backend=cuda
+⚡ Loading cached TensorRT engine: small.engine
+⚙️ small: no cached engine — starting on PyTorch GPU now, compiling TensorRT @640 in the background.
+video fps=25.00  imgsz=640  frames requested=3000  start=0  PROPAGATION OFF
+
+Loading D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\main\small.engine for TensorRT inference...
+[12/02/2026-06:41:50] [TRT] [I] Loaded engine size: 22 MiB
+Ultralytics 8.4.7  Python-3.12.7 torch-2.9.1+cu130 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+WARNING 'dynamic=True' model with 'format=engine' requires max batch size, i.e. 'batch=16'
+[12/02/2026-06:41:50] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +87, now: CPU 0, GPU 105 (MiB)
+YOLO26s summary (fused): 122 layers, 9,477,564 parameters, 0 gradients, 20.6 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 300, 6) (19.5 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.19.1 opset 20...
+UserWarning: Exporting aten::index operator of advanced indexing in opset 20 is achieved by combination of multiple ONNX operators, including Reshape, Transpose, Concat, and Gather. If indices include negative values, the exported graph will produce incorrect results.
+✅ Team colors locked (HSV H+S)
+[34m[1mONNX:[0m slimming with onnxslim 0.1.95...
+[34m[1mONNX:[0m export success  3.6s, saved as 'D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx' (37.2 MB)
+
+[34m[1mTensorRT:[0m starting export with TensorRT 10.14.1.48.post1...
+[12/02/2026-06:41:55] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[12/02/2026-06:41:55] [TRT] [I] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 9808, GPU 1243 (MiB)
+[12/02/2026-06:41:55] [TRT] [I] ----------------------------------------------------------------
+[12/02/2026-06:41:55] [TRT] [I] Input filename:   D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.onnx
+[12/02/2026-06:41:55] [TRT] [I] ONNX IR version:  0.0.9
+[12/02/2026-06:41:55] [TRT] [I] Opset version:    20
+[12/02/2026-06:41:55] [TRT] [I] Producer name:    pytorch
+[12/02/2026-06:41:55] [TRT] [I] Producer version: 2.9.1
+[12/02/2026-06:41:55] [TRT] [I] Domain:           
+[12/02/2026-06:41:55] [TRT] [I] Model version:    0
+[12/02/2026-06:41:55] [TRT] [I] Doc string:       
+[12/02/2026-06:41:55] [TRT] [I] ----------------------------------------------------------------
+[34m[1mTensorRT:[0m input "images" with shape(-1, 3, -1, -1) DataType.FLOAT
+[34m[1mTensorRT:[0m output "output0" with shape(-1, 300, 6) DataType.FLOAT
+[34m[1mTensorRT:[0m building FP16 engine as D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\models\pitch\small.engine
+[12/02/2026-06:41:55] [TRT] [I] [MemUsageChange] Init builder kernel library: CPU +333, GPU +2, now: CPU 10471, GPU 1245 (MiB)
+[12/02/2026-06:41:58] [TRT] [I] Local timing cache in use. Profiling results in this builder pass will not be stored.
+ℹ️  Referee kit color too close to a team kit (separation 0.18 < 0.25) — player/referee color arbitration disabled.
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 6 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 5 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 18 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 16 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 16 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 20 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 14 from Team 1 to Team 2
+======================================================================
+  PERCEPTION DIAGNOSTIC
+======================================================================
+  frames read              750
+  post-warmup frames       720
+
+  --- ball, RAW (misleading on its own — see segmented block below) ---
+  These count every frame, including dead-ball time when the ball
+  legitimately need not be found. Judge on the live-play rate instead.
+  raw detector saw ball      517 / 750  (68.9%)
+  tracked, real (conf)       483 / 720  (67.1%)
+  tracked, GHOST (coasted)   109 / 720  (15.1%)
+  no ball at all             128 / 720  (17.8%)
+  detection gaps           n=28  median=4f  p90=15f  max=86f
+
+  --- ball, segmented by ball-INDEPENDENT play state ---
+  proxy: median player speed >= 2.0 m/s == live play
+  live-play frames           567  (79.1% of scored)
+  dead-ball frames           150  (20.9% of scored)
+  BALL FOUND IN LIVE PLAY    442 / 567  (78.0%)   <-- the number that matters
+  ball missing in live       125 / 567  (22.0%)
+  ball found during dead     150 / 150  (100.0%)   (absence here is expected)
+
+  --- Tier 0 ball-track sanity (no labels required) ---
+  Cannot prove the track is right; catches the ways it is wrong.
+    static (<0.5 m/s in play)       1 / 442  (  0.2%)   lower is better
+    teleports (>4 m in 1 frame)     6 / 442  (  1.4%)   lower is better
+    within 2 m of a player        176 / 442  ( 39.8%)   higher is better
+
+  --- homography ---
+  H available                720 / 720  (100.0%)   <-- 'not None', true forever after the first fit
+  H FRESH (<=30f old)       720 / 720  (100.0%)   <-- the honest one
+  H age                    median 7f  p90 13f  max 14f  (0.6s)
+  mean mapped players/frm  19.0
+
+  --- homography FIT QUALITY (per solve) ---
+  fit attempts             50   (too few landmarks 0, solver failed 0)
+  landmarks used           median 12.0  min 9   (fit needs >= 6)
+  RANSAC inlier ratio      median 1.000
+  landmark spread          median 0.319  p10 0.252   (0 = collinear, 1 = isotropic)
+  reproj error, in-sample  median 0.286m        (optimistic — the point helped fit H)
+  reproj error, HELD OUT   median 0.447m  p90 0.574m   <-- the fidelity number
+  longest H staleness      0 frames  (0.0s since a re-solve)
+  H propagated between fits 0 / 0 frames   (no affine 0, rejected as a cut 0)
+
+  --- projection STABILITY (common-mode shift) ---
+  Displacement shared by every mapped player at once. Real players
+  disperse and cancel; a homography that moved does not.
+    all frames   n=  717  median 0.076m  p90 0.172m  max 3.269m
+    H replaced   n=   47  median 0.932m  p90 2.526m  max 3.269m
+    H held       n=  670  median 0.072m  p90 0.148m  max 0.295m
+
+    correction at the refit, by how long H was held:
+    (the step IS the drift accumulated over that hold)
+      held   <=15f  n=  47  median 0.932m  p90 2.526m  max 3.269m
+    refit / held ratio  12.87x
+    VERDICT: the refit STEP dominates. Carrying H forward between
+             re-solves is the fix (see PitchMapper.propagate); filtering the
+             fit would delay the correction and make this worse.
+
+  --- distance covered (the stat jitter inflates fastest) ---
+  mean step / player-frame 0.1989 m   (4.97 m/s)
+  implied distance per 90  26.85 km   (outfield norm 9-12 km)
+    ABOVE the norm. events/aggregates.py integrates this same rectified
+    sum, so whatever inflates it here inflates the published stat.
+
+  --- team assignment ---
+  colours initialised at   frame 30
+  team_sides resolved at   frame 38
+  team_sides final         {1: 'Right', 2: 'Left'}
+  first GK with a team     frame 151
+  GK instances with team   453 / 453  (100.0%)
+  GK missing map_position  0
+  GK team values seen      {'2': 90, '1': 363}
+  unassigned GK, by cause:
+    sides not yet resolved 0
+    no map_position        0
+    UNEXPLAINED            0
+
+  VERDICT: goalkeeper team assignment is healthy in this clip.
+  NOTE: the detector saw the ball on only 69% of frames. Ball conf is already 0.10 (high-recall), so this is a model/resolution ceiling, not a threshold to tune.
+
+  --- footage quality ---
+  --------------------------------------------------------------------
+    ball found in live play    0.78   (weak<0.85, poor<0.5)   WEAK
+    homography freshness       1.00   (weak<0.9, poor<0.7)   OK  
+    mapped players / frame     18.98   (weak<14.0, poor<8.0)   OK  
+    SCORE                      0.97   -> GOOD
+    Event statistics can be published as-is.
+
+  wrote D:\University\5th year\Cleaned Graduation project\Paper1_GitHub_Reproducibility\backend\data\evidence_work\homography_drift\demo\hold.json

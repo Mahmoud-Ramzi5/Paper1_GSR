@@ -1,0 +1,187 @@
+[evidence] run runtime/2026-10-20T055836Z  params={'engine_seconds': 180, 'precision_frames': 60}
+[evidence] $ C:\Python3.12.7\python.exe -m tools.diagnose_perf
+MatchLens performance diagnostic
+Run on both machines and diff the output.
+
+====================================================================
+1 · HOST
+====================================================================
+OS          : Windows-11-10.0.26300-SP0
+Python      : 3.12.7  (C:\Python3.12.7\python.exe)
+CPU         : AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD
+CPU cores   : 16 logical
+Power plan  : Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+GPU         : NVIDIA GeForce RTX 4080 Laptop GPU, 617.42, 80.00 W, 125.00 W, 3105 MHz, 12282 MiB
+              (fields: name, driver, default power limit, max power limit,
+               max SM clock, total memory)
+
+====================================================================
+2 · INFERENCE STACK
+====================================================================
+torch       : 2.13.0+cu130
+torch CUDA  : 13.0
+cuda avail  : True
+device      : NVIDIA GeForce RTX 4080 Laptop GPU
+tensorrt    : 10.16.1.11
+onnxruntime : 1.31.0
+ultralytics : 8.4.116
+
+>> TensorRT IS importable -> engine path will be used.
+
+====================================================================
+3 · MODELS: EXPORTED SIZE vs INFERENCE SIZE
+====================================================================
+MATCHLENS_DETECT_IMGSZ override: <not set>
+Configured detect imgsz        : {'fast': 640, 'stable': 960, 'accurate': 1280}
+Packaged model cache dir       : C:\Users\ROG ZEPHYRUS\AppData\Local\MatchLens\models
+
+  [detection/fast]  base=D:\Projects\University\footballtactics\backend\models\main\small
+    OK .pt         20.4 MB
+    OK .onnx       38.6 MB
+    OK .engine     23.8 MB
+    engine exported at imgsz : [640, 640]
+    app infers at imgsz      : 640
+
+  [detection/stable]  base=D:\Projects\University\footballtactics\backend\models\main\large
+    OK .pt         53.1 MB
+    OK .onnx      100.2 MB
+    OK .engine     55.6 MB
+    engine exported at imgsz : [960, 960]
+    app infers at imgsz      : 960
+
+  [detection/accurate]  base=D:\Projects\University\footballtactics\backend\models\main\l_hr
+    OK .pt         53.2 MB
+    OK .onnx      100.2 MB
+    OK .engine     55.6 MB
+    engine exported at imgsz : [1280, 1280]
+    app infers at imgsz      : 1280
+
+  [keypoints/fast]  base=D:\Projects\University\footballtactics\backend\models\pitch\nano
+    OK .pt          5.5 MB
+    -- .onnx   
+    -- .engine 
+
+  [keypoints/accurate]  base=D:\Projects\University\footballtactics\backend\models\pitch\small
+    OK .pt         20.4 MB
+    OK .onnx       38.5 MB
+    OK .engine     23.9 MB
+    engine exported at imgsz : [640, 640]
+    app infers at imgsz      : 640
+
+====================================================================
+4 · MEASURED DETECTOR COST (real demo frames)
+====================================================================
+frames: 72  shape: (1080, 1920, 3)  device: 0
+
+⚡ Loading cached TensorRT engine: small.engine
+[fast] imgsz=640  loaded=small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-08:58:58] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-08:58:58] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+    full frame @640         :   9.90 ms  (101.0 fps)
+    ball ROI crop @320       :   7.91 ms
+    alternating (both)       :  25.35 ms
+    shape-switch penalty     :  +7.54 ms  <-- dynamic-shape reconfig cost
+
+⚡ Loading cached TensorRT engine: large.engine
+[stable] imgsz=960  loaded=large.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\large.engine for TensorRT inference...
+[10/20/2026-08:59:02] [TRT] [I] Loaded engine size: 52 MiB
+[10/20/2026-08:59:02] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +439, now: CPU 1, GPU 486 (MiB)
+    full frame @960         :  16.01 ms  ( 62.5 fps)
+    ball ROI crop @320       :   9.78 ms
+    alternating (both)       :  34.61 ms
+    shape-switch penalty     :  +8.83 ms  <-- dynamic-shape reconfig cost
+
+⚡ Loading cached TensorRT engine: l_hr.engine
+[accurate] imgsz=1280  loaded=l_hr.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\l_hr.engine for TensorRT inference...
+[10/20/2026-08:59:06] [TRT] [I] Loaded engine size: 52 MiB
+[10/20/2026-08:59:07] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +1, GPU +1684, now: CPU 1, GPU 1731 (MiB)
+    full frame @1280        :  21.02 ms  ( 47.6 fps)
+    ball ROI crop @320       :  11.01 ms
+    alternating (both)       :  44.95 ms
+    shape-switch penalty     : +12.93 ms  <-- dynamic-shape reconfig cost
+
+
+====================================================================
+DONE — send this whole output for comparison
+====================================================================
+
+[evidence] $ C:\Python3.12.7\python.exe -m tools.diagnose_precision --frames 60
+frames=60  model=fast  imgsz=640  backend=tensorrt  conf=0.1  iou=0.5
+
+⚡ Loading cached TensorRT engine: small.engine
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-08:59:28] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-08:59:29] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+class         pytorch   engine  matched   recall  precision    Δconf
+--------------------------------------------------------------------
+ball               20       20       20    1.000      1.000   +0.000
+goalkeeper         10       10       10    1.000      1.000   +0.000
+player           1289     1289     1288    0.999      0.999   +0.000
+referee           185      185      185    1.000      1.000   -0.000
+--------------------------------------------------------------------
+ALL              1504     1504     1503    0.999      0.999
+
+recall    = engine found this fraction of the PyTorch detections
+precision = this fraction of engine detections exist in PyTorch
+Δconf     = mean confidence shift on matched boxes (engine - pytorch)
+
+[evidence] $ C:\Python3.12.7\python.exe -m evidence.bench_engine --output stats --seconds 180
+⏳ Loading YOLO Models into GPU...
+🖥️  CPU     : AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD  (vendor: amd)
+🎮 GPU     : NVIDIA GeForce RTX 4080 Laptop GPU
+⚙️  Backend : tensorrt  (device=0, half=True)
+⚡ Loading cached TensorRT engine: small.engine
+⚡ Loading cached TensorRT engine: small.engine
+🎯 Tracking: optimized (custom pipeline)
+🎯 Attempting to open Demo Video: D:/Projects/University/footballtactics/backend/assets/demo_video.mp4
+✅ OpenCV successfully opened the file!
+📹 Source: 1920x1080 @ 25.00 fps (output: stats, display: info)
+✅ Ball interpolation: 30 frames (~1.2s latency, info mode)
+✅ Eventer initialized — match_id=match_1792475980 @ 25.00 fps
+🗂️  Recording match to D:\Projects\University\footballtactics\backend\matches\match_1792475980
+Loading D:\Projects\University\footballtactics\backend\models\main\small.engine for TensorRT inference...
+[10/20/2026-08:59:41] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-08:59:41] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +153, now: CPU 0, GPU 171 (MiB)
+Loading D:\Projects\University\footballtactics\backend\models\pitch\small.engine for TensorRT inference...
+[10/20/2026-08:59:42] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+[10/20/2026-08:59:42] [TRT] [I] Loaded engine size: 22 MiB
+[10/20/2026-08:59:42] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +154, now: CPU 1, GPU 343 (MiB)
+✅ Team colors locked (HSV H+S)
+⏱ PROFILE avg over 100 frames | wait 0.6ms | detect 28.9ms | pitch 5.3ms | track 5.5ms | map 0.0ms | teams 1.4ms | events 0.3ms | draw 0.0ms | total 43.1ms -> 23.2 FPS (excl. wait)
+ℹ️  Referee kit color too close to a team kit (separation 0.18 < 0.25) — player/referee color arbitration disabled.
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 15.1ms | pitch 0.9ms | track 13.5ms | map 0.8ms | teams 2.1ms | events 1.0ms | draw 0.1ms | total 33.9ms -> 29.5 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 10 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 15.6ms | pitch 0.8ms | track 13.9ms | map 0.4ms | teams 1.9ms | events 1.2ms | draw 0.1ms | total 34.4ms -> 29.1 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 3 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 13 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 18.1ms | pitch 0.9ms | track 13.8ms | map 0.2ms | teams 1.8ms | events 1.2ms | draw 0.1ms | total 36.5ms -> 27.4 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 4 from Team 2 to Team 1
+🔄 JAILBREAK: Correcting Player 17 from Team 2 to Team 1
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 19.8ms | pitch 1.4ms | track 13.7ms | map 0.2ms | teams 2.0ms | events 1.2ms | draw 0.1ms | total 38.8ms -> 25.8 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 4 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 12 from Team 2 to Team 1
+📹 Video stream ended naturally
+✅ Video capture released
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 21.2ms | pitch 1.4ms | track 13.4ms | map 0.4ms | teams 1.9ms | events 1.2ms | draw 0.1ms | total 40.0ms -> 25.0 FPS (excl. wait)
+⏳ Draining buffered frames before shutdown...
+🔄 JAILBREAK: Correcting Player 17 from Team 1 to Team 2
+⏱ PROFILE avg over 100 frames | wait 0.0ms | detect 21.4ms | pitch 1.2ms | track 11.9ms | map 0.1ms | teams 1.6ms | events 1.3ms | draw 0.1ms | total 38.0ms -> 26.3 FPS (excl. wait)
+🔄 JAILBREAK: Correcting Player 13 from Team 1 to Team 2
+🔄 JAILBREAK: Correcting Player 21 from Team 2 to Team 1
+📦 Eventer shut down cleanly — match_id=match_1792475980
+💾 Match match_1792475980 saved — 28 events, 2 stats snapshots -> D:\Projects\University\footballtactics\backend\matches\match_1792475980
+🧹 Starting engine cleanup...
+✅ CUDA cache cleared
+✅ Engine cleanup complete
+EVIDENCE_JSON {"video": "D:\\Projects\\University\\footballtactics\\backend\\assets\\demo_video.mp4", "output": "stats", "detection_model": "fast", "frames_measured": 654, "seconds_measured": 26.14513063430786, "throughput_fps": 25.0142181023114, "ms_per_frame": 39.97726396683159, "instant_fps_median": 24.8, "instant_fps_p10": 18.7, "instant_fps_p90": 36.1}
+
